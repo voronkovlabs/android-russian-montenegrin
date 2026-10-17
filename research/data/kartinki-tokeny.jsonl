@@ -1,0 +1,7 @@
+{"at": "2026-10-17 12:06", "kind": "baseline", "note": "начало учёта по просьбе владельца", "budget_left": 14920681, "context_used": 288837, "limit_5h_pct": 65, "limit_week_pct": 57}
+{"at": "2026-10-17 11:50", "kind": "before_baseline", "step": "метки en, 4 субагента Sonnet по 923 слова", "subagent_tokens": 798487, "note": "потрачено до начала учёта, для справки"}
+{"at": "2026-10-17 11:20", "kind": "before_baseline", "step": "метки en для 973 слов с картинками, 1 субагент Sonnet", "subagent_tokens": 204962, "note": "потрачено до начала учёта, для справки"}
+{"at": "2026-10-17 16:00", "kind": "subagent", "step": "промпты, часть 1 (913 слов), Sonnet", "subagent_tokens": 230254}
+{"at": "2026-10-17 16:56", "kind": "subagent", "step": "промпты, часть 4, дописывание (270 слов), Sonnet", "subagent_tokens": 196929}
+{"at": "2026-10-17 16:57", "kind": "subagent", "step": "промпты, часть 2, дописывание (213 слов), Sonnet", "subagent_tokens": 201789}
+{"at": "2026-10-17 17:05", "kind": "subagent", "step": "промпты, часть 3, дописывание (433 слова) и починка 105 лемм, Sonnet", "subagent_tokens": 209461}
