@@ -1,0 +1,974 @@
+lemma	gloss	class	p_dark	p_light	rank_dark	rank_light	sigmoid_dark	sigmoid_light	top_dark
+admiral	адмирал	an admiral	0.0001	0.0001	66	93	0.4745	0.5184	a bus conductor 0.707; a policeman 0.118; a policewoman 0.032; a film director 0.023; an engineer 0.019
+adut	козырь	a trump card	0.9886	0.9785	1	1	0.9989	0.9998	a trump card 0.989; a heart 0.003; a business card 0.002; playing 0.001; a match 0.000
+aerobik	аэробика	aerobics	0.5079	0.4135	1	2	1.0000	1.0000	aerobics 0.508; exercising 0.470; getting up 0.006; playing 0.001; waving 0.001
+aerodrom	аэродром, аэропорт	an airport	0.9928	0.9936	1	1	0.9999	1.0000	an airport 0.993; an airplane 0.006; a helicopter 0.000; cargo 0.000; a hotel 0.000
+ajkula	акула	a shark	0.9980	0.9971	1	1	0.9997	0.9998	a shark 0.998; an ocean 0.001; diving 0.000; a cod 0.000; chewing 0.000
+akumulator	аккумулятор	a car battery	0.9669	0.9584	1	1	1.0000	1.0000	a car battery 0.967; a battery 0.031; an engine 0.000; cargo 0.000; a crate 0.000
+alarm	тревога	an alarm	0.4182	0.4296	2	2	0.9987	0.9998	an alarm clock 0.545; an alarm 0.418; getting up 0.007; buzzing 0.004; a small bell 0.003
+albatros	альбатрос	an albatross	0.3850	0.1434	2	2	0.9997	0.9851	a seagull 0.609; an albatross 0.385; a duck 0.001; a beak 0.001; a pigeon 0.001
+album	альбом	an album	0.0452	0.0359	5	5	0.9974	0.9980	a magazine 0.523; an encyclopedia 0.225; a notebook 0.078; a book 0.048; an album 0.045
+alga	водоросль	seaweed	0.9911	0.9835	1	1	1.0000	1.0000	seaweed 0.991; an ocean 0.003; grass 0.002; a plant 0.001; leaves 0.001
+alhemičar	алхимик	an alchemist	0.0065	0.0030	12	20	0.9791	0.9637	a wizard 0.449; a magician 0.113; a chemist 0.092; a scientist 0.076; a pharmacist 0.056
+aligator	аллигатор	an alligator	0.7180	0.6773	1	1	0.9994	0.9977	an alligator 0.718; a crocodile 0.198; a dinosaur 0.016; a swamp 0.007; rustling 0.006
+alva	халва	halva	0.0056	0.0127	10	9	0.9767	0.9845	tofu 0.387; cheese 0.125; a cookie 0.111; butter 0.107; a sandwich 0.096
+ananas	ананас (растение); ананас (плод)	a pineapple	0.9981	0.9965	1	1	1.0000	1.0000	a pineapple 0.998; fruit 0.001; a berry 0.000; a raspberry 0.000; a watermelon 0.000
+antena	антенна	an antenna	0.8834	0.8000	1	1	0.9999	0.9999	an antenna 0.883; a drill 0.020; a periscope 0.015; a screwdriver 0.012; a door handle 0.008
+antilopa	антилопа	an antelope	0.4427	0.3012	1	1	0.9989	0.9979	an antelope 0.443; a deer 0.162; hunting 0.077; rustling 0.035; buzzing 0.009
+anđeo	ангел	an angel	0.2292	0.1539	1	1	0.8487	0.7301	an angel 0.229; snow 0.064; a doll 0.037; night 0.035; fog 0.018
+apoteka	аптека	a pharmacy	0.3581	0.2014	2	2	1.0000	1.0000	a clinic 0.446; a pharmacy 0.358; a hospital 0.178; medicine 0.004; a shop 0.003
+apotekar	аптекарь	a pharmacist	0.8399	0.8395	1	1	1.0000	1.0000	a pharmacist 0.840; a pediatrician 0.036; a doctor 0.035; medicine 0.030; a pharmacy 0.026
+apsorbovati	поглощать, абсорбировать	absorbing	0.0246	0.0215	5	8	0.9713	0.9668	wiping 0.441; playing 0.044; a toddler 0.034; caring for 0.033; absorbing 0.025
+ara	ара	a macaw	0.6336	0.5326	1	1	0.9984	0.9956	a macaw 0.634; a parrot 0.291; a bird 0.021; a beak 0.015; a sparrow 0.005
+arena	арена	an arena	0.9875	0.9815	1	1	1.0000	1.0000	an arena 0.988; a theater 0.006; a playground 0.001; a mine 0.001; a tunnel 0.001
+arhitekt	архитектор	an architect	0.0031	0.0033	3	5	0.7697	0.7330	an engineer 0.967; a worker 0.003; an architect 0.003; a driver 0.002; a customer 0.001
+arhitekta	архитектор	an architect	0.0029	0.0024	2	2	0.8895	0.9459	an engineer 0.979; an architect 0.003; a worker 0.002; a driver 0.001; a film director 0.001
+asteroid	астероид	an asteroid	0.6495	0.9294	1	1	0.9976	0.9999	an asteroid 0.650; a galaxy 0.309; an eclipse 0.034; a meteorite 0.002; night 0.001
+atom	атом	an atom	0.9415	0.9672	1	1	0.9994	1.0000	an atom 0.941; a galaxy 0.048; a scientist 0.001; an asteroid 0.001; shaking 0.001
+auto	автомобиль	a car	0.9159	0.9389	1	1	1.0000	1.0000	a car 0.916; a minivan 0.043; a driver 0.012; a truck 0.008; a garage 0.005
+autobus	автобус	a bus	0.9514	0.9543	1	1	0.9999	0.9999	a bus 0.951; a minivan 0.023; a bus conductor 0.020; a car 0.002; a truck 0.001
+automobil	автомобиль	a car	0.0468	0.0362	3	3	1.0000	1.0000	a minivan 0.712; a bus 0.230; a car 0.047; a truck 0.005; a caravan 0.002
+avion	самолёт	an airplane	0.8858	0.8231	1	1	0.9907	0.9839	an airplane 0.886; an airport 0.090; a helicopter 0.011; cargo 0.006; an engine 0.001
+avokado	авокадо	an avocado	0.9973	0.9972	1	1	0.9998	0.9999	an avocado 0.997; fruit 0.001; a melon 0.000; a pear 0.000; a berry 0.000
+baba	бабушка; пожилая женщина	a grandmother	0.0207	0.0363	9	7	0.9938	0.9925	a nanny 0.228; a cashier 0.074; a female teacher 0.069; a pharmacist 0.048; a housewife 0.042
+babica	акушерка	a midwife	0.0235	0.0213	7	8	0.9952	0.9901	a pediatrician 0.542; a nurse 0.212; a clinic 0.042; caring for 0.032; a pharmacist 0.029
+bacati	бросать	throwing	0.0003	0.0003	33	50	0.6322	0.8418	volleyball 0.548; a soccer player 0.177; soccer 0.086; playing 0.072; catching 0.038
+baka	бабушка	a grandmother	0.1374	0.1299	2	1	0.9943	0.9956	a nanny 0.154; a grandmother 0.137; sewing 0.051; a customer 0.038; a female teacher 0.032
+bakalar	треска	a cod	0.5646	0.5824	1	1	0.9993	0.9988	a cod 0.565; a fish 0.266; a catfish 0.039; a salmon 0.032; an ocean 0.028
+baklja	факел	a torch	0.9411	0.9650	1	1	1.0000	1.0000	a torch 0.941; a spark 0.029; a fire 0.013; a campfire 0.006; a match 0.005
+balerina	балерина	a ballerina	0.6380	0.3349	1	2	0.9999	0.9996	a ballerina 0.638; ballet 0.340; dancing 0.005; aerobics 0.003; a doll 0.003
+balet	балет	ballet	0.5515	0.4977	1	1	1.0000	1.0000	ballet 0.551; a ballerina 0.432; dancing 0.006; aerobics 0.003; a dancer 0.002
+balkon	балкон	a balcony	0.9450	0.9231	1	1	1.0000	1.0000	a balcony 0.945; a room 0.011; a building facade 0.010; a hallway 0.004; a kiosk 0.004
+balon	воздушный шар; аэростат	a balloon	0.9955	0.9966	1	1	0.9952	0.9995	a balloon 0.995; a parachute 0.002; a ball 0.001; celebrating 0.000; a loop 0.000
+bambus	бамбук	bamboo	0.9915	0.9933	1	1	0.9997	0.9999	bamboo 0.992; a plant 0.001; grass 0.001; a jungle 0.000; a forest 0.000
+banana	банан	a banana	0.9975	0.9965	1	1	0.9990	0.9982	a banana 0.998; fruit 0.001; spending 0.000; rustling 0.000; a cucumber 0.000
+bankar	банкир	a banker	0.2732	0.1786	1	1	0.9982	0.9977	a banker 0.273; a salesman 0.171; a bus conductor 0.117; a film director 0.061; an engineer 0.047
+barka	лодка	a boat	0.1250	0.0899	3	3	0.9999	0.9999	a raft 0.612; a small boat 0.177; a boat 0.125; a yacht 0.031; an oar 0.018
+barmen	бармен	a bartender	0.9575	0.9342	1	1	1.0000	1.0000	a bartender 0.957; shaking 0.028; a bar counter 0.003; a driver 0.001; a delivery man 0.001
+baterija	батарея; фонарик	a battery	0.9733	0.9683	1	1	0.9996	1.0000	a battery 0.973; a car battery 0.022; a spark 0.001; a laser 0.000; a power plant 0.000
+bašta	огород, сад	a vegetable garden	0.9389	0.9063	1	1	1.0000	1.0000	a vegetable garden 0.939; a carrot 0.022; cabbage 0.011; a garden 0.008; growing 0.001
+beba	младенец	a baby	0.6565	0.6311	1	1	0.9964	0.9959	a baby 0.657; a toddler 0.180; a newborn 0.099; a doll 0.019; pajamas 0.010
+bedro	бедро	a thigh	0.2233	0.0860	2	3	0.9997	0.9988	a leg 0.610; a thigh 0.223; an ankle 0.070; an elbow 0.029; a sock 0.014
+bejzbol	бейсбол	baseball	0.9794	0.9680	1	1	0.9573	0.9917	baseball 0.979; catching 0.009; a ball 0.005; a bat 0.002; basketball 0.001
+biblija	библия	a Bible	0.0004	0.0002	176	255	0.0185	0.2005	an encyclopedia 0.268; a book 0.185; a magazine 0.074; a dictionary 0.045; an album 0.031
+biblioteka	библиотека; книжный шкаф	a library	0.7757	0.8158	1	1	0.9994	1.0000	a library 0.776; an encyclopedia 0.149; a bookstore 0.056; a book 0.006; a magazine 0.004
+bibliotekar	библиотекарь	a librarian	0.0601	0.0421	2	2	0.9909	0.9945	reading 0.702; a librarian 0.060; a library 0.056; a bookstore 0.051; an encyclopedia 0.035
+bicikl	велосипед	a bicycle	0.9955	0.9964	1	1	1.0000	0.9998	a bicycle 0.995; a cyclist 0.003; an engine 0.000; a steering wheel 0.000; cargo 0.000
+biciklist	велосипедист	a cyclist	0.7995	0.7339	1	1	0.9997	0.9997	a cyclist 0.799; a bicycle 0.168; a driver 0.005; exercising 0.005; a delivery man 0.004
+biftek	бифштекс	a beefsteak	0.9710	0.9680	1	1	1.0000	1.0000	a beefsteak 0.971; a hamburger patty 0.009; a roast 0.007; a schnitzel 0.006; meat 0.002
+bik	бык	a bull	0.1458	0.0986	3	3	0.9882	0.9884	a cow 0.245; beef 0.184; a bull 0.146; a calf 0.027; a snout 0.026
+bikini	бикини	a bikini	0.9999	0.9997	1	1	1.0000	1.0000	a bikini 1.000; pajamas 0.000; a blouse 0.000; a wardrobe 0.000; a navel 0.000
+bilijar	бильярд	billiards	0.9809	0.9628	1	1	0.8685	0.9921	billiards 0.981; a ball 0.013; a match 0.000; playing 0.000; basketball 0.000
+biljka	растение	a plant	0.1905	0.1540	2	2	1.0000	1.0000	growing 0.697; a plant 0.191; grass 0.020; leaves 0.013; a bush 0.008
+biolog	биолог	a biologist	0.5110	0.4825	1	1	1.0000	1.0000	a biologist 0.511; a scientist 0.380; a microscope 0.032; a chemist 0.024; an engineer 0.013
+bioskop	кинотеатр	a cinema	0.3896	0.3974	1	1	1.0000	1.0000	a cinema 0.390; a hotel 0.230; a theater 0.127; a bookstore 0.052; a shop 0.023
+biser	жемчуг	a pearl	0.9988	0.9975	1	1	0.9979	0.9990	a pearl 0.999; a gemstone 0.001; a mollusk 0.000; an ocean 0.000; coral 0.000
+biskup	епископ	a bishop	0.0035	0.0019	72	111	0.7567	0.6620	a doll 0.136; celebrating 0.030; a ruby 0.022; tofu 0.021; inviting 0.016
+blagajnik	кассир	a cashier	0.9037	0.8704	1	1	1.0000	1.0000	a cashier 0.904; a bus conductor 0.019; a pharmacist 0.009; a salesman 0.007; a banker 0.007
+blizanac	близнец	a twin	0.8890	0.8831	1	1	0.9999	0.9999	a twin 0.889; a toddler 0.021; copying 0.012; pajamas 0.007; a teenager 0.005
+bluza	блузка	a blouse	0.2641	0.2873	2	2	0.9999	0.9993	a shirt 0.322; a blouse 0.264; a t-shirt 0.171; pajamas 0.085; a jacket 0.083
+bobica	ягода	a berry	0.8369	0.8164	1	1	1.0000	1.0000	a berry 0.837; a sour cherry 0.094; blueberries 0.047; a raspberry 0.015; fruit 0.003
+boca	бутыль, бутылка	a bottle	0.3245	0.4047	2	1	0.9464	0.9672	water 0.397; a bottle 0.325; a water heater 0.051; filling 0.044; spilling 0.024
+bodež	кинжал	a dagger	0.1982	0.2041	2	2	0.9999	0.9999	a knife 0.705; a dagger 0.198; a sword 0.079; rustling 0.002; a needle 0.001
+bodlja	шип; жало	a thorn	0.0146	0.0123	9	9	0.9474	0.4805	biting 0.243; a claw 0.154; a spark 0.094; rustling 0.047; a crowbar 0.042
+bojler	бойлер, водонагреватель	a water heater	0.9830	0.9894	1	1	0.9995	0.9998	a water heater 0.983; a tank 0.010; a battery 0.001; a vacuum cleaner 0.001; a mixer 0.000
+bokal	кувшин, графин	a pitcher	0.1213	0.0991	2	3	0.9865	0.8117	milk 0.651; a pitcher 0.121; a jug 0.109; water 0.038; a glass 0.019
+bokser	боксёр	a boxer	0.2131	0.1409	1	1	0.9831	0.9759	a boxer 0.213; kicking 0.195; a champion 0.103; exercising 0.082; catching 0.032
+bolnica	больница	a hospital	0.6669	0.6218	1	1	1.0000	0.9999	a hospital 0.667; a clinic 0.311; a pharmacy 0.011; medicine 0.003; an intersection 0.001
+bolničarka	медсестра	a nurse	0.9146	0.8703	1	1	1.0000	1.0000	a nurse 0.915; a pharmacist 0.026; a pediatrician 0.020; a doctor 0.014; a clinic 0.007
+bombona	конфета	a candy	0.9938	0.9933	1	1	0.9993	0.9998	a candy 0.994; sugar 0.002; chocolate 0.000; ice cream 0.000; chewing 0.000
+borovnica	черника	blueberries	0.9786	0.9716	1	1	1.0000	1.0000	blueberries 0.979; a berry 0.020; fruit 0.001; a raspberry 0.000; a sour cherry 0.000
+brada	борода	a beard	0.7781	0.7418	1	1	0.9999	0.9999	a beard 0.778; a face 0.020; a mustache 0.016; a film director 0.015; a lumberjack 0.014
+brat	брат	a brother	0.0019	0.0012	65	91	0.8253	0.5718	a toddler 0.173; a boy 0.103; a customer 0.075; a teenager 0.058; playing 0.038
+brašno	мука́	flour	0.4669	0.5137	1	1	1.0000	1.0000	flour 0.467; sugar 0.350; sand 0.079; spending 0.017; snow 0.008
+brdo	гора	a mountain	0.0269	0.0356	8	6	0.9987	0.9979	a bush 0.274; a forest 0.115; a park 0.074; grass 0.046; a jungle 0.036
+breskva	персик	a peach	0.9927	0.9878	1	1	0.9992	0.9953	a peach 0.993; a plum 0.003; fruit 0.002; an apple 0.000; an orange 0.000
+brijati	брить	shaving	0.9801	0.9639	1	1	1.0000	1.0000	shaving 0.980; a hairstyle 0.002; a customer 0.001; hair 0.001; a beard 0.001
+brisati	стирать, вытирать	wiping	0.6553	0.7022	1	1	0.9997	0.9998	wiping 0.655; sweeping 0.034; a rag 0.014; playing 0.012; a window 0.011
+brk	усы	a mustache	0.9987	0.9995	1	1	1.0000	1.0000	a mustache 0.999; a beard 0.001; a nostril 0.000; a nose 0.000; a hairstyle 0.000
+brod	корабль	a ship	0.0368	0.0327	5	6	1.0000	1.0000	a sail 0.381; a yacht 0.291; sailing 0.115; cargo 0.096; a ship 0.037
+brodić	лодочка, маленькая лодка	a small boat	0.2373	0.2170	2	2	1.0000	0.9995	a raft 0.481; a small boat 0.237; a boat 0.115; a yacht 0.088; an oar 0.028
+brojati	считать, насчитывать	counting	0.0243	0.0189	9	10	0.9714	0.9866	spending 0.310; a cashier 0.096; paying 0.076; money 0.057; playing 0.056
+broš	брошь, брошка	a brooch	0.0012	0.0006	43	53	0.1135	0.5567	a gemstone 0.359; a ruby 0.278; a pearl 0.059; a button 0.053; an asteroid 0.027
+bubanj	барабан	a drum	0.8097	0.8685	1	1	0.9390	0.9928	a drum 0.810; a drummer 0.121; marching 0.014; a concert 0.008; playing 0.004
+bubašvaba	таракан	a cockroach	0.9804	0.9776	1	1	1.0000	1.0000	a cockroach 0.980; a flea 0.008; an insect 0.007; a cricket 0.001; buzzing 0.001
+bubnjar	барабанщик	a drummer	0.8973	0.7944	1	1	0.9989	0.9993	a drummer 0.897; playing 0.035; a drum 0.032; a concert 0.013; buzzing 0.002
+bubreg	почка	a kidney	0.9973	0.9960	1	1	0.9973	0.9997	a kidney 0.997; a liver 0.001; an intestine 0.000; medicine 0.000; a clinic 0.000
+budilnik	будильник	an alarm clock	0.9247	0.9234	1	1	0.9997	0.9999	an alarm clock 0.925; an alarm 0.074; getting up 0.000; hurrying 0.000; shaking 0.000
+buldog	бульдог	a bulldog	0.9440	0.9085	1	1	0.9999	0.9997	a bulldog 0.944; a puppy 0.046; a dog 0.005; a boxer 0.001; a snout 0.001
+bunar	колодец	a well	0.9441	0.9318	1	1	1.0000	1.0000	a well 0.944; a bucket 0.012; a mine 0.003; filling 0.002; a small pond 0.002
+bunda	шуба	a fur coat	0.7738	0.7936	1	1	1.0000	0.8778	a fur coat 0.774; a jacket 0.142; a coat 0.083; pajamas 0.000; a blouse 0.000
+bundeva	тыква	a pumpkin	0.9756	0.9503	1	1	0.9881	0.9975	a pumpkin 0.976; a melon 0.009; an orange 0.003; autumn 0.002; an onion 0.001
+bura	буря	a storm	0.1175	0.0735	2	2	0.9998	1.0000	a thunderstorm 0.741; a storm 0.117; a downpour 0.044; rain 0.044; thunder 0.023
+burger	бургер	a burger	0.7212	0.6932	1	1	0.9995	0.9999	a burger 0.721; a hamburger 0.226; a hamburger patty 0.040; a sandwich 0.011; lunch 0.000
+buva	блоха	a flea	0.2276	0.1852	2	2	1.0000	1.0000	a fly 0.306; a flea 0.228; an insect 0.124; a wasp 0.071; buzzing 0.059
+bušilica	дрель	a drill	0.9290	0.9233	1	1	0.9995	0.9999	a drill 0.929; a screwdriver 0.070; a laser 0.000; a driver 0.000; an engineer 0.000
+carica	императрица	an empress	0.0012	0.0006	88	164	0.9244	0.8480	a princess 0.306; a kimono 0.100; a doll 0.050; a queen 0.029; an actor 0.021
+celer	сельдерей	celery	0.9993	0.9996	1	1	1.0000	1.0000	celery 0.999; a cucumber 0.000; cabbage 0.000; a carrot 0.000; a turnip 0.000
+cesta	дорога; улица	a road	0.9987	0.9991	1	1	1.0000	1.0000	a road 0.999; an intersection 0.000; a tunnel 0.000; a rail 0.000; a driver 0.000
+cigla	кирпич	a brick	0.7712	0.8326	1	1	0.9995	0.9998	a brick 0.771; a laser 0.021; a mine 0.017; a crate 0.015; a cube 0.012
+cimet	корица	cinnamon	0.9271	0.9267	1	1	1.0000	1.0000	cinnamon 0.927; a twine 0.038; a bow 0.007; a candy 0.002; tickling 0.002
+cirkus	цирк	a circus	0.5494	0.5004	1	1	0.9999	0.9999	a circus 0.549; a tent 0.407; a kiosk 0.009; a playground 0.007; a fair 0.005
+crevo	кишка	an intestine	0.9954	0.9949	1	1	1.0000	1.0000	an intestine 0.995; a stomach 0.003; a worm 0.000; a kidney 0.000; a sausage 0.000
+crkva	церковь	a church	0.0929	0.0498	3	6	0.9989	0.9943	snow 0.107; a building 0.097; a church 0.093; a clinic 0.071; a hospital 0.067
+crv	червь, червяк	a worm	0.9278	0.8716	1	1	1.0000	1.0000	a worm 0.928; a caterpillar 0.064; an intestine 0.001; a loop 0.000; a freckle 0.000
+cunami	цунами	a tsunami	0.9461	0.9440	1	1	1.0000	1.0000	a tsunami 0.946; a wave 0.023; an ocean 0.014; a typhoon 0.010; a storm 0.003
+cvijet	цветок	a flower	0.9258	0.9018	1	1	0.9998	0.9998	a flower 0.926; a plant 0.016; a violet 0.016; a tulip 0.010; a poppy 0.007
+cvrčak	сверчок	a cricket	0.2218	0.3870	2	2	1.0000	1.0000	a grasshopper 0.769; a cricket 0.222; an insect 0.004; a cockroach 0.002; a flea 0.001
+dabar	бобр, бобёр	a beaver	0.8810	0.8368	1	1	0.9999	0.9999	a beaver 0.881; an otter 0.041; a hamster 0.031; a mole 0.018; a bear 0.005
+dadilja	няня	a nanny	0.3088	0.2130	1	2	0.9995	0.9993	a nanny 0.309; a nurse 0.219; caring for 0.091; a doll 0.049; a pediatrician 0.044
+dati	дать	giving	0.0384	0.0403	2	5	0.9606	0.9878	a gift 0.491; giving 0.038; a delivery man 0.036; handing over 0.036; delivering 0.035
+deda	дедушка	a grandfather	0.3816	0.3532	1	1	0.9991	0.9990	a grandfather 0.382; a film director 0.054; an old man 0.039; a bus conductor 0.037; a customer 0.025
+dekan	декан (руководитель факультета)	a dean	0.0009	0.0008	92	113	0.2512	0.2922	a student 0.160; a scientist 0.078; an engineer 0.076; a university 0.069; a film director 0.043
+delfin	дельфин	a dolphin	0.8758	0.8834	1	1	0.9950	0.9954	a dolphin 0.876; a shark 0.053; an ocean 0.033; a whale 0.016; diving 0.007
+deliti	делить	dividing	0.0003	0.0002	195	214	0.1752	0.2460	a cake 0.235; making happy 0.078; eating breakfast 0.064; celebrating 0.053; playing 0.052
+desnica	От ст.-слав. "десн"- "правый"	the right hand	0.0019	0.0018	11	9	0.2109	0.0268	a palm of the hand 0.403; a glove 0.254; a hand 0.191; a finger 0.068; waving 0.042
+devojka	девушка	a girl	0.1347	0.0963	2	2	0.9966	0.9964	a doll 0.253; a girl 0.135; a toddler 0.069; a female student 0.069; a teenager 0.052
+dečak	мальчик	a boy	0.1941	0.1873	2	2	0.9984	0.9988	a toddler 0.431; a boy 0.194; a teenager 0.046; pajamas 0.023; a doll 0.021
+dijamant	алмаз	a diamond	0.6261	0.6086	1	1	0.9937	0.9879	a diamond 0.626; a gemstone 0.359; a ruby 0.013; spending 0.000; a mine 0.000
+dim	дым	smoke	0.9003	0.9190	1	1	1.0000	1.0000	smoke 0.900; a cloud 0.042; smelling 0.018; fog 0.011; breathing 0.005
+dinamit	динамит	dynamite	0.9896	0.9931	1	1	0.9997	1.0000	dynamite 0.990; a mine 0.005; a spark 0.003; a rocket 0.000; smoke 0.000
+dinja	дыня	a melon	0.9821	0.9806	1	1	0.9972	0.9983	a melon 0.982; fruit 0.009; a watermelon 0.005; a peach 0.001; a cucumber 0.000
+dinosaurus	динозавр	a dinosaur	0.9573	0.9593	1	1	0.9998	0.9994	a dinosaur 0.957; playing 0.004; finding 0.002; rustling 0.002; showing 0.002
+diplomat	дипломат	a diplomat	0.0022	0.0014	41	70	0.6699	0.6602	a banker 0.349; a salesman 0.154; spending 0.046; a customer 0.045; a film director 0.030
+dirigent	дирижёр	a conductor	0.9883	0.9797	1	1	1.0000	1.0000	a conductor 0.988; a bus conductor 0.004; a film director 0.003; a concert 0.002; an actor 0.000
+disati	дышать	breathing	0.0017	0.0015	91	95	0.7338	0.6512	a toddler 0.097; getting up 0.094; waving 0.068; a boy 0.033; pajamas 0.030
+dizalo	лифт	an elevator	0.9996	0.9993	1	1	1.0000	1.0000	an elevator 1.000; a hallway 0.000; a door handle 0.000; a switch 0.000; a wardrobe 0.000
+dizati	поднимать	lifting	0.0945	0.0564	5	5	0.9971	0.9971	carrying 0.272; cargo 0.116; delivering 0.100; a delivery man 0.097; lifting 0.094
+dlan	ладонь	a palm of the hand	0.7127	0.6242	1	1	0.9868	0.9113	a palm of the hand 0.713; a hand 0.154; a finger 0.050; a glove 0.034; waving 0.021
+dodati	добавить	adding	0.0094	0.0112	23	24	0.9016	0.8951	an apple 0.114; autumn 0.103; a delivery man 0.029; fruit 0.028; playing 0.028
+dodirivati	касаться	touching	0.0097	0.0078	20	23	0.9229	0.9395	a toddler 0.132; a boy 0.085; playing 0.077; a butterfly 0.076; a biologist 0.035
+dolina	долина	a valley	0.2037	0.1539	2	3	0.9999	0.9999	a river 0.362; a valley 0.204; a lake 0.137; a park 0.054; a lagoon 0.033
+domaćica	домохозяйка	a housewife	0.3868	0.3558	1	1	0.9999	0.9998	a housewife 0.387; a nanny 0.148; a cook 0.074; a nurse 0.033; cooking 0.031
+dopisnik	корреспондент, репортёр	a reporter	0.8015	0.8582	1	1	0.9999	0.9999	a reporter 0.801; a film director 0.101; a journalist 0.013; a bus conductor 0.008; talking 0.005
+doručak	завтрак	breakfast	0.5301	0.4677	1	2	0.9998	0.9998	breakfast 0.530; eating breakfast 0.460; a cafe 0.002; lunch 0.002; a sandwich 0.001
+doručkovati	завтракать	eating breakfast	0.9756	0.9734	1	1	1.0000	1.0000	eating breakfast 0.976; eating 0.016; breakfast 0.003; chewing 0.001; lunch 0.001
+dostavljati	доставлять	delivering	0.1440	0.2109	3	2	0.9918	0.9989	a delivery man 0.450; a bicycle 0.184; delivering 0.144; a cyclist 0.082; cargo 0.039
+dostavljač	доставщик	a delivery man	0.8913	0.8683	1	1	0.9998	0.9999	a delivery man 0.891; delivering 0.079; a postman 0.009; cargo 0.009; a driver 0.003
+dragulj	драгоценный камень	a gemstone	0.2186	0.1184	2	2	0.9670	0.9689	a ruby 0.768; a gemstone 0.219; a diamond 0.012; an asteroid 0.000; a spark 0.000
+drvo	дерево (растение)	a tree	0.3264	0.4304	1	1	0.9830	0.9982	a tree 0.326; a bush 0.185; a forest 0.179; a park 0.078; an oak tree 0.048
+drvoseča	дровосек	a lumberjack	0.9911	0.9911	1	1	1.0000	1.0000	a lumberjack 0.991; an engineer 0.001; a firefighter 0.000; a driver 0.000; a worker 0.000
+držati	держать	holding	0.0014	0.0020	26	38	0.5687	0.7478	a balloon 0.771; a toddler 0.054; a boy 0.024; celebrating 0.016; making happy 0.009
+dugme	пуговица	a button	0.9205	0.9688	1	1	0.9955	0.9936	a button 0.920; sewing 0.039; a thread 0.012; a switch 0.002; a pocket 0.002
+dvogled	бинокль	binoculars	0.9325	0.9852	1	1	1.0000	0.9999	binoculars 0.933; a telescope 0.064; searching 0.001; a periscope 0.001; looking 0.000
+džamija	мечеть	a mosque	0.5465	0.5372	1	1	0.7741	0.7776	a mosque 0.546; a dome 0.084; building 0.061; a building 0.060; a tower 0.029
+džep	карман	a pocket	0.4345	0.5068	1	1	0.9935	0.9981	a pocket 0.435; spending 0.226; cash 0.140; money 0.088; saving up 0.029
+džungla	джунгли	a jungle	0.9193	0.9338	1	1	0.9999	1.0000	a jungle 0.919; a monkey 0.040; a chimpanzee 0.017; a forest 0.006; a gorilla 0.002
+ekran	экран	a screen	0.0706	0.0544	3	3	0.9903	0.9968	a monitor 0.753; a computer 0.135; a screen 0.071; a television set 0.030; television 0.009
+ekvator	экватор	the equator	0.0221	0.0063	3	3	0.0478	0.1964	a globe 0.847; a galaxy 0.046; the equator 0.022; an eclipse 0.021; a magazine 0.004
+elektrana	электростанция	a power plant	0.8607	0.7873	1	1	1.0000	1.0000	a power plant 0.861; a factory 0.131; a mine 0.001; a tower 0.001; crude oil 0.001
+enciklopedija	энциклопедия	an encyclopedia	0.5719	0.5228	1	1	0.9997	0.9997	an encyclopedia 0.572; a library 0.312; a bookstore 0.067; a book 0.018; a dictionary 0.013
+fabrika	фабрика	a factory	0.9052	0.9276	1	1	1.0000	1.0000	a factory 0.905; a power plant 0.084; smoke 0.001; an engine 0.001; building 0.001
+farba	краска	paint	0.8421	0.7725	1	1	1.0000	1.0000	paint 0.842; a bucket 0.035; glue 0.024; spilling 0.014; filling 0.014
+fasada	фасад	a building facade	0.2011	0.1787	4	4	0.9987	0.9991	a hotel 0.277; building 0.258; a building 0.204; a building facade 0.201; a bookstore 0.007
+film	кинофильм	a movie	0.6192	0.5604	1	1	0.9960	0.9998	a movie 0.619; a cinema 0.308; a film director 0.052; showing 0.002; a laser 0.002
+fioka	выдвижной ящик	a drawer	0.9388	0.9104	1	1	0.9998	0.9999	a drawer 0.939; a wardrobe 0.057; a table 0.001; a chest 0.000; a hallway 0.000
+flamingo	фламинго	a flamingo	0.9993	0.9992	1	1	1.0000	0.9999	a flamingo 0.999; a beak 0.000; an albatross 0.000; a swan 0.000; a lagoon 0.000
+flauta	флейта	a flute	0.8226	0.8022	1	1	0.9976	0.9971	a flute 0.823; a clarinet 0.169; a crowbar 0.001; a saxophone 0.001; a periscope 0.001
+foka	тюлень	a seal	0.1163	0.1235	3	3	0.8499	0.8358	an otter 0.173; an ocean 0.168; a seal 0.116; a shark 0.023; a bay 0.020
+fontana	фонтан	a fountain	0.9354	0.9161	1	1	0.9999	0.9999	a fountain 0.935; a waterfall 0.010; a park 0.009; water 0.008; a small pond 0.005
+fotelja	кресло	an armchair	0.9855	0.9860	1	1	0.9999	0.9999	an armchair 0.986; a chair 0.014; a room 0.000; a wardrobe 0.000; a pillow 0.000
+fotograf	фотограф	a photographer	0.5121	0.4630	1	1	0.9998	0.9999	a photographer 0.512; taking a photo 0.262; taking a picture 0.179; a film director 0.027; a reporter 0.006
+fotografija	фотография	a photograph	0.0364	0.0302	7	11	0.9979	0.9989	a mountain 0.102; snow 0.088; a valley 0.075; an album 0.051; taking a photo 0.047
+fotografisati	фотографировать	taking a photo	0.4934	0.5214	1	1	0.9999	1.0000	taking a photo 0.493; taking a picture 0.355; a photographer 0.124; a film director 0.010; a camera lens 0.003
+frizura	причёска, стрижка	a hairstyle	0.0423	0.0461	6	5	0.9915	0.9958	a blonde woman 0.172; a customer 0.103; a female student 0.067; a female teacher 0.060; a girl 0.046
+frižider	холодильник	a refrigerator	0.9984	0.9967	1	1	1.0000	0.9999	a refrigerator 0.998; a wardrobe 0.001; a water heater 0.000; a kitchen 0.000; a drawer 0.000
+fudbal	футбол	soccer	0.8016	0.8891	1	1	0.9997	0.9999	soccer 0.802; a soccer player 0.098; a ball 0.058; kicking 0.025; playing 0.002
+fudbaler	футболист	a soccer player	0.6692	0.5711	1	1	1.0000	1.0000	a soccer player 0.669; soccer 0.268; kicking 0.045; playing 0.012; a ball 0.001
+galaksija	галактика	a galaxy	0.9983	0.9990	1	1	1.0000	1.0000	a galaxy 0.998; an eclipse 0.001; an asteroid 0.000; a whirlpool 0.000; night 0.000
+galeb	чайка	a seagull	0.8705	0.8897	1	1	0.9996	0.9992	a seagull 0.870; an albatross 0.111; a chick 0.004; a duck 0.003; a beak 0.002
+gangster	бандит, гангстер	a gangster	0.9905	0.9855	1	1	1.0000	1.0000	a gangster 0.991; a film director 0.004; a bodyguard 0.001; a movie 0.001; an actor 0.001
+garaža	гараж	a garage	0.9995	0.9994	1	1	1.0000	1.0000	a garage 1.000; a car 0.000; a driver 0.000; a shop 0.000; a minivan 0.000
+gavran	ворон	a raven	0.1553	0.1303	2	2	0.9917	0.9976	a crow 0.709; a raven 0.155; a sparrow 0.063; a bird 0.024; a beak 0.016
+gitara	гитара	a guitar	0.9915	0.9920	1	1	0.9987	0.9998	a guitar 0.992; a violin 0.001; a concert 0.001; a piano 0.001; an album 0.001
+glava	голова	a head	0.0437	0.0514	5	3	0.9256	0.9641	a hairstyle 0.118; a toddler 0.070; a teenager 0.046; a face 0.046; a head 0.044
+glavobolja	головная боль	a headache	0.9973	0.9927	1	1	1.0000	1.0000	a headache 0.997; thinking 0.000; snoring 0.000; shaking 0.000; a brain 0.000
+gledati	смотреть; присматривать	looking	0.0983	0.1046	3	3	0.9993	0.9997	searching 0.349; binoculars 0.327; looking 0.098; a telescope 0.091; finding 0.053
+gležanj	лодыжка, щиколотка	an ankle	0.1511	0.0642	2	3	0.9825	0.7759	a leg 0.669; an ankle 0.151; a heel 0.072; tickling 0.024; kicking 0.023
+gljiva	гриб	a mushroom	0.9850	0.9598	1	1	0.9978	0.9962	a mushroom 0.985; growing 0.001; rustling 0.001; a freckle 0.000; autumn 0.000
+globus	глобус	a globe	0.9440	0.9772	1	1	0.9994	0.9999	a globe 0.944; the equator 0.022; a map 0.009; an encyclopedia 0.004; showing 0.002
+glumac	актёр	an actor	0.0798	0.1023	3	2	0.9998	0.9998	a film director 0.302; a conductor 0.201; an actor 0.080; a concert 0.056; a bartender 0.045
+glumica	актриса	an actress	0.0377	0.0365	4	5	0.9990	0.9989	an actor 0.393; a theater 0.375; a film director 0.056; an actress 0.038; a movie 0.018
+golicati	щекотать	tickling	0.2143	0.1489	1	1	0.9750	0.9794	tickling 0.214; a hug 0.087; making happy 0.072; touching 0.070; playing 0.056
+golub	голубь	a pigeon	0.8568	0.8241	1	1	0.9986	0.9984	a pigeon 0.857; a dove 0.021; a bird 0.012; a beak 0.007; a sparrow 0.007
+golubica	голубка	a dove	0.3223	0.3239	2	2	0.9986	0.9979	a pigeon 0.481; a dove 0.322; a bird 0.059; a seagull 0.022; a sparrow 0.018
+gong	гонг	a gong	0.9935	0.9872	1	1	0.9995	1.0000	a gong 0.993; an alarm 0.002; an alarm clock 0.001; an album 0.000; a drum 0.000
+gorila	горилла	a gorilla	0.9686	0.9638	1	1	0.9998	0.9997	a gorilla 0.969; a chimpanzee 0.021; a jungle 0.003; a monkey 0.002; rustling 0.000
+gotovina	готовина (готівка)	cash	0.6535	0.6196	1	1	0.9999	1.0000	cash 0.654; money 0.166; spending 0.101; a banknote 0.045; paying 0.009
+govedina	говядина	beef	0.0027	0.0045	6	5	0.9991	0.9990	a beefsteak 0.970; a schnitzel 0.010; meat 0.006; a roast 0.005; a hamburger patty 0.003
+graditi	строить	building	0.0188	0.0208	3	3	0.9869	0.9854	an engineer 0.799; a worker 0.066; building 0.019; a delivery man 0.009; a driver 0.008
+gradonačelnik	бургомистр, градоначальник, мэр	a mayor	0.0000	0.0000	91	103	0.4300	0.4623	a bus conductor 0.902; a conductor 0.035; a postman 0.008; a policeman 0.008; a film director 0.008
+gramofon	граммофон	a gramophone	0.9253	0.9070	1	1	0.9999	1.0000	a gramophone 0.925; an album 0.032; a magazine 0.002; a telephone 0.002; a periscope 0.002
+grašak	горох	peas	0.9950	0.9938	1	1	1.0000	1.0000	peas 0.995; a cucumber 0.001; fruit 0.000; lentils 0.000; a melon 0.000
+grb	спина	a back	0.6297	0.9010	1	1	0.9997	0.9998	a back 0.630; a robot 0.038; a film director 0.028; a swimmer 0.019; a customer 0.017
+grlo	горло	a throat	0.0015	0.0022	60	68	0.1393	0.0231	a toddler 0.381; a baby 0.156; a newborn 0.038; a cheek 0.026; a doll 0.023
+grm	куст	a bush	0.9258	0.9460	1	1	1.0000	1.0000	a bush 0.926; a plant 0.017; growing 0.011; a cactus 0.009; grass 0.007
+grmljavina	гроза	thunder	0.0164	0.0079	5	6	0.9624	0.9988	a thunderstorm 0.701; a downpour 0.104; rain 0.086; a storm 0.073; thunder 0.016
+grob	могила	a grave	0.1021	0.0792	2	3	0.9958	0.9938	a cemetery 0.111; a grave 0.102; a lawn 0.061; grass 0.055; fog 0.044
+groblje	кладбище	a cemetery	0.1509	0.1135	2	3	0.9997	0.9995	a park 0.280; a cemetery 0.151; a lawn 0.119; grass 0.035; a forest 0.035
+grof	граф (дворянский титул)	a count	0.0167	0.0117	11	12	0.9660	0.9698	a puppy 0.270; a champion 0.090; a trump card 0.061; a dog 0.033; a coat 0.031
+grožđe	виноград	grapes	0.0229	0.0187	5	6	0.9129	0.9770	fruit 0.329; blueberries 0.318; a berry 0.195; a plum 0.072; grapes 0.023
+gubica	морда	a snout	0.0568	0.0664	3	2	0.9971	0.9965	a puppy 0.823; a dog 0.071; a snout 0.057; a bulldog 0.006; a freckle 0.003
+gusar	пират	a pirate	0.8715	0.8643	1	1	0.9999	0.9999	a pirate 0.871; rustling 0.007; a bay 0.005; a movie 0.005; finding 0.005
+gusenica	гусеница	a caterpillar	0.9838	0.9863	1	1	1.0000	1.0000	a caterpillar 0.984; a worm 0.014; an insect 0.001; a grasshopper 0.000; a cricket 0.000
+guska	гусыня	a goose	0.4550	0.3269	2	2	0.9955	0.9958	a duck 0.482; a goose 0.455; a drake 0.049; a swan 0.006; a chick 0.001
+gutati	глотать	swallowing	0.0046	0.0038	33	38	0.9646	0.9659	eating breakfast 0.185; chewing 0.105; eating 0.090; drinking 0.065; a toddler 0.042
+gušter	ящерица	a lizard	0.7835	0.7499	1	1	0.9999	0.9989	a lizard 0.783; a chameleon 0.124; an alligator 0.015; a grasshopper 0.012; a dinosaur 0.008
+haljina	платье	a dress	0.9090	0.8831	1	1	0.9951	0.9991	a dress 0.909; a wardrobe 0.049; a skirt 0.029; a blouse 0.004; a coat 0.002
+hamburger	гамбургер	a hamburger	0.2185	0.2517	2	2	0.9999	0.9999	a burger 0.722; a hamburger 0.219; a hamburger patty 0.045; a sandwich 0.014; lunch 0.000
+harfa	арфа	a harp	0.8444	0.7134	1	1	0.9887	0.9983	a harp 0.844; a piano 0.056; a concert 0.025; a guitar 0.012; playing 0.010
+harmonika	аккордеон	an accordion	0.9949	0.9911	1	1	0.9995	1.0000	an accordion 0.995; a piano 0.002; playing 0.001; an album 0.000; a concert 0.000
+helikopter	вертолёт, геликоптер	a helicopter	0.9980	0.9938	1	1	1.0000	1.0000	a helicopter 0.998; an airplane 0.001; cargo 0.000; a parachute 0.000; a typhoon 0.000
+hemičar	химик	a chemist	0.3356	0.2738	2	2	0.9999	0.9998	a scientist 0.506; a chemist 0.336; a biologist 0.125; a pharmacist 0.013; an engineer 0.009
+hijena	гиена	a hyena	0.8557	0.7118	1	1	0.9982	0.9983	a hyena 0.856; rustling 0.015; a freckle 0.010; spending 0.008; playing 0.007
+hirurg	хирург	a surgeon	0.1951	0.1382	2	2	0.9939	0.9957	a doctor 0.390; a surgeon 0.195; a pediatrician 0.101; a nurse 0.089; a pharmacist 0.045
+hladnjak	холодильник	a refrigerator	0.9988	0.9973	1	1	1.0000	0.9999	a refrigerator 0.999; a wardrobe 0.000; a kitchen 0.000; a water heater 0.000; a magnet 0.000
+hlače	штаны	trousers	0.9881	0.9806	1	1	0.9998	0.9994	trousers 0.988; pajamas 0.009; a wardrobe 0.001; a t-shirt 0.000; a shirt 0.000
+hleb	хлеб	bread	0.0183	0.0079	2	5	0.6751	0.4356	a sandwich 0.825; bread 0.018; breakfast 0.012; eating breakfast 0.011; a cookie 0.009
+hobotnica	осьминог	an octopus	0.3376	0.2711	2	2	0.9979	0.9808	a squid 0.575; an octopus 0.338; a jellyfish 0.018; an ocean 0.012; a mollusk 0.011
+hodnik	коридор	a hallway	0.9995	0.9995	1	1	1.0000	1.0000	a hallway 0.999; a tunnel 0.000; a room 0.000; a door handle 0.000; an elevator 0.000
+hor	хор	a choir	0.7944	0.7105	1	1	1.0000	1.0000	a choir 0.794; a concert 0.091; reading 0.037; singing 0.034; showing 0.003
+hotel	отель, гостиница	a hotel	0.2044	0.1947	2	2	1.0000	1.0000	a shop 0.366; a hotel 0.204; a bookstore 0.162; a restaurant 0.091; a cafe 0.085
+hram	храм	a temple	0.0003	0.0002	64	53	0.9012	0.8744	a library 0.359; a university 0.127; a building 0.094; a kiosk 0.078; a museum 0.064
+hrast	дуб	an oak tree	0.3674	0.2686	1	1	0.9997	0.9997	an oak tree 0.367; a tree 0.266; a forest 0.136; a park 0.048; a bush 0.035
+hrkati	храпеть	snoring	0.6681	0.5882	1	1	0.9997	0.9998	snoring 0.668; sleeping 0.160; pajamas 0.048; getting up 0.047; a bed 0.040
+hrčak	хомяк	a hamster	0.9853	0.9800	1	1	1.0000	0.9999	a hamster 0.985; a mouse 0.008; a rat 0.001; a mole 0.001; a beaver 0.000
+hvatati	ловить	catching	0.0087	0.0083	4	4	0.9676	0.9904	basketball 0.924; playing 0.026; a soccer player 0.009; catching 0.009; exercising 0.004
+igla	игла, иголка	a needle	0.0425	0.0517	4	3	0.9998	0.9998	a thread 0.660; sewing 0.235; a twine 0.053; a needle 0.043; a rope 0.001
+igralište	детская площадка, игровая площадка	a playground	0.9936	0.9904	1	1	0.9999	1.0000	a playground 0.994; a park 0.004; playing 0.001; a rail 0.000; a loop 0.000
+igrati	играть; танцевать, плясать	playing	0.2176	0.2539	2	2	0.9968	0.9975	a toddler 0.396; playing 0.218; a boy 0.036; a driver 0.023; a baby 0.019
+ikona	икона	an icon	0.0451	0.0393	4	5	0.9997	0.9995	a teenager 0.075; a doll 0.065; a blonde woman 0.051; an icon 0.045; a toddler 0.042
+imam	имам	an imam	0.0023	0.0019	48	39	0.4655	0.5471	reading 0.620; showing 0.027; shaking 0.012; a film director 0.008; explaining 0.007
+insekt	насекомое	an insect	0.2834	0.3055	1	1	0.9999	0.9999	an insect 0.283; a fly 0.236; buzzing 0.133; a cricket 0.077; a wasp 0.061
+inženjer	инженер	an engineer	0.9916	0.9916	1	1	0.9999	1.0000	an engineer 0.992; an architect 0.002; a worker 0.001; a driver 0.001; a film director 0.000
+iskra	искра	a spark	0.0390	0.0857	3	3	0.9790	0.9898	a galaxy 0.562; a star 0.314; a spark 0.039; an asteroid 0.032; a freckle 0.013
+ispravljati	выпрямлять	straightening	0.0000	0.0000	596	520	0.1646	0.4112	taking a photo 0.147; a pupil 0.131; taking a picture 0.095; a toddler 0.077; waving 0.048
+izlaziti	выходить	going out	0.3344	0.4845	2	1	0.9987	0.9996	a hallway 0.374; going out 0.334; a door handle 0.024; a toddler 0.019; a room 0.019
+ići	идти	walking	0.1283	0.1246	3	2	0.9997	0.9996	a pupil 0.263; a walk 0.148; walking 0.128; going out 0.074; strolling 0.064
+jabuka	яблоко	an apple	0.9753	0.9455	1	1	0.9985	0.9998	an apple 0.975; a peach 0.008; fruit 0.007; a tomato 0.003; a berry 0.002
+jagnje	ягнёнок	a lamb	0.0375	0.0377	4	4	0.9139	0.9247	a sheep 0.333; rustling 0.083; cotton 0.071; a lamb 0.038; buzzing 0.032
+jaguar	ягуар	a jaguar	0.1344	0.1231	2	2	0.9843	0.9880	a tiger 0.255; a jaguar 0.134; a tomcat 0.130; a jungle 0.103; playing 0.029
+jahač	всадник, наездник	a horse rider	0.1421	0.0712	2	3	0.9956	0.9887	jumping 0.176; a horse rider 0.142; playing 0.104; a driver 0.035; catching 0.028
+jahta	яхта	a yacht	0.8095	0.7897	1	1	1.0000	1.0000	a yacht 0.810; a sail 0.156; sailing 0.019; a boat 0.006; a small boat 0.005
+jaje	яйцо	an egg	0.9953	0.9911	1	1	0.8403	0.9787	an egg 0.995; a pearl 0.001; an eclipse 0.001; a chick 0.000; a drake 0.000
+jakna	куртка	a jacket	0.9288	0.9272	1	1	0.9995	0.9964	a jacket 0.929; a coat 0.065; a fur coat 0.004; a wardrobe 0.000; a shirt 0.000
+jarac	козёл	a billy goat	0.0484	0.0385	3	4	0.9809	0.9589	a ram 0.154; rustling 0.076; a billy goat 0.048; a galaxy 0.038; a sheep 0.035
+jarbol	мачта; флагшток	a mast	0.0045	0.0066	8	7	0.9979	0.9994	a yacht 0.560; a sail 0.332; sailing 0.061; a boat 0.014; a small boat 0.010
+jasmin	жасмин	jasmine	0.5524	0.2963	1	2	0.9987	0.9983	jasmine 0.552; a flower 0.178; an orchid 0.090; a plant 0.065; a violet 0.043
+jastog	омар; лобстер	a lobster	0.9829	0.9874	1	1	1.0000	1.0000	a lobster 0.983; a claw 0.005; a mollusk 0.001; a squid 0.001; an ocean 0.001
+jastreb	ястреб	a hawk	0.4861	0.3825	1	1	0.9977	0.9928	a hawk 0.486; a sparrow 0.071; a beak 0.051; an eagle 0.047; a chick 0.039
+jastuk	подушка	a pillow	0.9652	0.8891	1	1	0.9998	0.9975	a pillow 0.965; pajamas 0.006; a blanket 0.003; tickling 0.001; snoring 0.001
+jazavac	барсук	a badger	0.8836	0.8291	1	1	0.9997	0.9995	a badger 0.884; a raccoon 0.059; rustling 0.006; a mole 0.005; an otter 0.004
+jednorog	единорог	a unicorn	0.9767	0.9465	1	1	0.9997	0.9991	a unicorn 0.977; rustling 0.001; playing 0.001; glue 0.001; a movie 0.001
+jedro	парус	a sail	0.9693	0.9688	1	1	1.0000	1.0000	a sail 0.969; a yacht 0.017; sailing 0.005; a mast 0.004; a raft 0.003
+jegulja	угорь	an eel	0.0058	0.0034	6	7	0.6412	0.1732	a salmon 0.765; a cod 0.079; a fish 0.055; a catfish 0.034; a shark 0.016
+jelen	олень	a deer	0.4922	0.3405	1	1	0.9977	0.9939	a deer 0.492; a moose 0.066; hunting 0.041; snow 0.028; rustling 0.014
+jesen	осень	autumn	0.8073	0.7755	1	1	0.9992	0.9988	autumn 0.807; leaves 0.045; a tree 0.032; a bush 0.021; a forest 0.017
+jesti	есть, кушать	eating	0.1879	0.1419	2	2	1.0000	1.0000	eating breakfast 0.781; eating 0.188; lunch 0.008; chewing 0.004; dinner 0.004
+jetra	печень	a liver	0.9990	0.9973	1	1	0.9991	1.0000	a liver 0.999; a kidney 0.000; a stomach 0.000; a navel 0.000; an intestine 0.000
+jezerce	пруд	a small pond	0.6916	0.6994	1	1	1.0000	1.0000	a small pond 0.692; a swamp 0.129; a lake 0.095; a lagoon 0.065; a park 0.003
+jezero	озеро	a lake	0.6116	0.7336	1	1	1.0000	1.0000	a lake 0.612; a mountain 0.081; a lagoon 0.073; a river 0.063; an ocean 0.035
+jogurt	йогурт	yogurt	0.8901	0.6713	1	1	1.0000	1.0000	yogurt 0.890; a sauce 0.097; soup 0.003; ketchup 0.002; glue 0.001
+juriti	мчаться	rushing	0.1393	0.0638	2	4	0.9944	0.9955	a runner 0.346; rushing 0.139; hurrying 0.077; exercising 0.067; playing 0.057
+kafana	кафе, кофейня	a cafe	0.8617	0.7518	1	1	1.0000	1.0000	a cafe 0.862; a shop 0.078; a bookstore 0.022; a kiosk 0.016; a restaurant 0.016
+kaktus	кактус	a cactus	0.9767	0.9570	1	1	0.9996	0.9998	a cactus 0.977; a plant 0.010; a flower 0.001; a desert 0.001; growing 0.001
+kalendar	календарь	a calendar	0.9707	0.9686	1	1	0.9995	0.9999	a calendar 0.971; a magazine 0.003; signing up 0.002; spending 0.002; showing 0.001
+kameleon	хамелеон	a chameleon	0.9611	0.9633	1	1	0.9999	0.9999	a chameleon 0.961; a lizard 0.013; a dinosaur 0.003; a jungle 0.003; a caterpillar 0.001
+kamen	камень	a stone	0.0000	0.0026	33	15	0.1241	0.6408	an asteroid 0.989; a galaxy 0.003; a droplet 0.002; a cloud 0.002; a meteorite 0.001
+kamila	верблюд	a camel	0.9136	0.8824	1	1	0.9999	0.9996	a camel 0.914; a desert 0.010; a caravan 0.008; sand 0.007; an oasis 0.004
+kamin	камин	a fireplace	0.8797	0.8329	1	1	0.9996	0.9999	a fireplace 0.880; a campfire 0.044; a fire 0.027; smoke 0.008; a stove 0.005
+kamion	грузовой автомобиль, грузовик	a truck	0.7428	0.7662	1	1	0.9997	0.9999	a truck 0.743; cargo 0.206; delivering 0.019; a minivan 0.012; a delivery man 0.005
+kanap	шпагат	a twine	0.0365	0.0437	2	2	1.0000	1.0000	a rope 0.961; a twine 0.037; a loop 0.001; a thread 0.000; a chain 0.000
+kandža	коготь	a claw	0.9798	0.9664	1	1	0.9999	0.9999	a claw 0.980; a paw 0.011; a fingernail 0.001; a leg 0.001; kicking 0.001
+kanjon	каньон	a canyon	0.9532	0.9513	1	1	1.0000	1.0000	a canyon 0.953; a river 0.031; a valley 0.008; a desert 0.002; a lagoon 0.001
+kanta	ведро	a bucket	0.9972	0.9980	1	1	1.0000	1.0000	a bucket 0.997; a basket 0.000; spilling 0.000; filling 0.000; wiping 0.000
+kap	капля	a drop	0.4077	0.4874	2	1	0.9971	0.9951	a droplet 0.500; a drop 0.408; rain 0.032; water 0.024; a tear 0.016
+kapljica	капля	a droplet	0.4522	0.4321	2	2	0.9998	0.9998	a drop 0.478; a droplet 0.452; rain 0.024; a tear 0.023; water 0.011
+kapuljača	капюшон	a hood	0.4272	0.3381	2	2	0.9670	0.9403	a jacket 0.444; a hood 0.427; a coat 0.057; pajamas 0.022; a wardrobe 0.013
+kaput	пиджак; пальто	a coat	0.4855	0.3142	1	2	1.0000	0.9999	a coat 0.486; a jacket 0.328; a fur coat 0.174; pajamas 0.004; a wardrobe 0.003
+karavan	караван	a caravan	0.4628	0.2852	1	2	0.9997	0.9987	a caravan 0.463; a desert 0.347; an oasis 0.040; a camel 0.036; sand 0.028
+katanac	замок	a padlock	0.9947	0.9951	1	1	0.9988	0.9999	a padlock 0.995; a door handle 0.001; a key 0.001; signing up 0.000; a pocket 0.000
+kavana	кафе, кофейня	a cafe	0.8166	0.7570	1	1	1.0000	1.0000	a cafe 0.817; a shop 0.091; a kiosk 0.036; a restaurant 0.027; a bookstore 0.019
+kaša	каша (кушанье); каша (месиво, полужидкая масса) (перен.)	porridge	0.2824	0.2625	2	2	0.9998	0.9998	yogurt 0.652; porridge 0.282; soup 0.030; a sauce 0.009; eating breakfast 0.009
+kašika	ложка	a spoon	0.9952	0.9957	1	1	0.9967	0.9986	a spoon 0.995; a fork 0.001; soup 0.000; rustling 0.000; a racket 0.000
+kašljati	кашлять	coughing	0.3948	0.4340	1	1	0.9951	0.9976	coughing 0.395; snoring 0.138; getting up 0.107; pajamas 0.086; a toddler 0.056
+keks	кекс	a cookie	0.9942	0.9951	1	1	0.9821	0.9987	a cookie 0.994; a freckle 0.001; a galaxy 0.000; an eclipse 0.000; a button 0.000
+kečap	кетчуп	ketchup	0.8332	0.8620	1	1	1.0000	1.0000	ketchup 0.833; a sauce 0.136; glue 0.014; a bottle 0.010; mustard 0.001
+kimono	кимоно	a kimono	0.9950	0.9921	1	1	1.0000	1.0000	a kimono 0.995; pajamas 0.004; a wardrobe 0.001; a coat 0.000; a dress 0.000
+kiosk	киоск	a kiosk	0.9410	0.9167	1	1	1.0000	1.0000	a kiosk 0.941; a shop 0.029; a bookstore 0.013; a ticket window 0.003; a bar counter 0.003
+kit	кит	a whale	0.8787	0.8330	1	1	0.9976	0.9957	a whale 0.879; an ocean 0.055; a shark 0.043; a dolphin 0.008; diving 0.002
+kičma	позвоночник	a spine	0.9971	0.9948	1	1	0.9999	1.0000	a spine 0.997; a rib 0.001; a bone 0.001; a shoulder 0.000; a back 0.000
+kiša	дождь	rain	0.5773	0.5333	1	1	0.9892	0.9994	rain 0.577; a downpour 0.317; a cloud 0.076; a thunderstorm 0.011; a storm 0.004
+klarinet	кларнет	a clarinet	0.9977	0.9978	1	1	1.0000	1.0000	a clarinet 0.998; a saxophone 0.001; a flute 0.001; a periscope 0.000; playing 0.000
+klavir	фортепиано (фортепьяно)	a piano	0.9908	0.9956	1	1	1.0000	1.0000	a piano 0.991; a pianist 0.007; a concert 0.000; playing 0.000; an album 0.000
+klin	гвоздь	a nail	0.9172	0.6437	1	1	0.9992	0.9642	a nail 0.917; a fingernail 0.050; a screwdriver 0.013; a needle 0.005; a drill 0.003
+klinika	клиника	a clinic	0.5539	0.6027	1	1	1.0000	1.0000	a clinic 0.554; a hospital 0.404; a pharmacy 0.032; medicine 0.003; a post office 0.001
+kljun	клюв	a beak	0.5998	0.5245	1	1	0.9929	0.9939	a beak 0.600; a flamingo 0.042; a penguin 0.015; a claw 0.014; a macaw 0.013
+ključ	ключ	a key	0.9844	0.9904	1	1	0.9998	0.9999	a key 0.984; a door handle 0.004; a padlock 0.003; signing up 0.000; a loop 0.000
+klovn	печень	a clown	0.9392	0.9304	1	1	0.9999	0.9998	a clown 0.939; a circus 0.024; making happy 0.004; playing 0.003; laughter 0.003
+knjiga	книга	a book	0.2541	0.2595	2	2	0.9962	0.9983	an encyclopedia 0.308; a book 0.254; a notebook 0.198; a magazine 0.131; a dictionary 0.064
+knjižara	книжный магазин	a bookstore	0.9863	0.9823	1	1	1.0000	1.0000	a bookstore 0.986; a library 0.011; a kiosk 0.001; an encyclopedia 0.001; a book 0.000
+kobasica	колбаса	a sausage	0.9953	0.9956	1	1	0.9996	0.9997	a sausage 0.995; salami 0.001; a roast 0.000; bacon 0.000; meat 0.000
+kobila	кобыла	a mare	0.0423	0.0269	4	5	0.9394	0.9497	a horse 0.202; a mule 0.066; playing 0.044; a mare 0.042; a unicorn 0.038
+kobra	кобра	a cobra	0.9579	0.9180	1	1	0.9999	0.9998	a cobra 0.958; a snake 0.036; rustling 0.001; a worm 0.001; biting 0.000
+kocka	куб	a cube	0.8989	0.9128	1	1	0.9987	0.9999	a cube 0.899; a square 0.057; a ruby 0.006; an asteroid 0.005; an intersection 0.003
+kojot	койот	a coyote	0.0100	0.0100	6	8	0.5946	0.6999	a fox 0.723; a puppy 0.033; a raccoon 0.019; rustling 0.014; a freckle 0.011
+kokoš	курица	a hen	0.3342	0.2226	2	2	0.9944	0.9979	a chick 0.463; a hen 0.334; a roast 0.026; an egg 0.010; a freckle 0.010
+kolevka	колыбель	a cradle	0.9530	0.9343	1	1	1.0000	1.0000	a cradle 0.953; a bed 0.039; a blanket 0.004; an armchair 0.000; pajamas 0.000
+komarac	комар	a mosquito	0.4255	0.5490	1	1	0.9999	1.0000	a mosquito 0.425; a fly 0.394; a wasp 0.063; buzzing 0.054; an insect 0.037
+kombi	комби	a minivan	0.9801	0.9771	1	1	1.0000	1.0000	a minivan 0.980; a bus 0.017; a caravan 0.001; a car 0.001; a truck 0.000
+kompas	компас	a compass	0.9751	0.9825	1	1	0.9998	1.0000	a compass 0.975; an alarm clock 0.002; a map 0.002; searching 0.002; cargo 0.001
+kompjuter	компьютер	a computer	0.8392	0.8711	1	1	0.9999	0.9996	a computer 0.839; a monitor 0.138; a screen 0.014; a television set 0.003; television 0.001
+koncert	концерт	a concert	0.1268	0.0974	2	3	0.9935	0.9953	singing 0.171; a concert 0.127; a singer 0.126; a microphone 0.042; playing 0.036
+kondukter	кондуктор	a bus conductor	0.6340	0.6798	1	1	0.9986	0.9988	a bus conductor 0.634; cargo 0.046; a postman 0.046; an airport 0.037; a delivery man 0.025
+konj	конь	a horse	0.3346	0.2124	1	1	0.9941	0.9952	a horse 0.335; a mare 0.059; a mule 0.052; a unicorn 0.043; playing 0.032
+konjanik	всадник, наездник	a horseman	0.0007	0.0002	133	228	0.4573	0.1354	jumping 0.181; playing 0.096; a horse rider 0.076; a driver 0.033; catching 0.029
+konjica	кавалерия, конница	cavalry	0.3781	0.3970	1	1	0.9996	0.9997	cavalry 0.378; marching 0.318; a policeman 0.043; going out 0.035; playing 0.023
+konopac	верёвка	a rope	0.3611	0.1732	2	2	1.0000	1.0000	a twine 0.576; a rope 0.361; a loop 0.038; a thread 0.009; a bow 0.006
+kopati	копать	digging	0.4950	0.3886	1	1	0.9999	0.9998	digging 0.495; growing 0.099; putting 0.029; playing 0.026; a toddler 0.024
+kopirati	копировать	copying	0.0748	0.0822	2	2	0.9995	0.9995	a printer 0.815; copying 0.075; signing up 0.023; a reporter 0.013; paper 0.010
+kopito	копыто	a hoof	0.0818	0.0924	3	3	1.0000	0.9999	a leg 0.641; an ankle 0.214; a hoof 0.082; a heel 0.018; a sock 0.008
+koral	коралл	coral	0.8094	0.4924	1	1	1.0000	0.9991	coral 0.809; seaweed 0.084; an ocean 0.028; a claw 0.004; growing 0.003
+koren	корень	a root	0.1075	0.0770	3	3	0.9996	0.9988	a potato 0.467; growing 0.120; a root 0.108; a plant 0.055; a turnip 0.036
+kornjača	черепаха	a turtle	0.9775	0.9831	1	1	0.9997	0.9998	a turtle 0.977; an ocean 0.002; playing 0.001; rustling 0.001; tickling 0.001
+kosa	волосы	hair	0.6175	0.6825	1	1	0.9997	0.9997	hair 0.617; a hairstyle 0.248; a back 0.025; a wig 0.021; a comb 0.009
+kost	кость	a bone	0.9938	0.9936	1	1	0.9961	0.9993	a bone 0.994; a rib 0.001; a spine 0.000; chewing 0.000; biting 0.000
+kostur	скелет	a skeleton	0.9852	0.9652	1	1	0.9997	0.9978	a skeleton 0.985; a zombie 0.003; a bone 0.002; a robot 0.001; a skull 0.001
+kotao	котёл	a cauldron	0.7444	0.6281	1	1	0.9999	0.9999	a cauldron 0.744; smoke 0.064; cooking 0.035; soup 0.029; a campfire 0.017
+kovanica	монета	a coin	0.1215	0.1907	2	2	0.9723	0.9867	a star 0.669; a coin 0.121; a galaxy 0.072; cash 0.016; spending 0.013
+kovčeg	сундук	a chest	0.7251	0.6784	1	1	0.9994	0.9998	a chest 0.725; a crate 0.225; spending 0.009; cargo 0.006; a mine 0.005
+kočija	коляска, повозка, дилижанс, фаэтон	a carriage	0.9844	0.9855	1	1	1.0000	1.0000	a carriage 0.984; a car 0.003; a driver 0.002; a caravan 0.002; an engine 0.001
+koš	корзина	a basket	0.9956	0.9959	1	1	0.9999	0.9979	a basket 0.996; a bucket 0.001; a hoop 0.000; a picnic 0.000; a crate 0.000
+košarka	баскетбол	basketball	0.9570	0.9687	1	1	0.9377	0.9963	basketball 0.957; a hoop 0.036; a ball 0.002; a basket 0.001; catching 0.001
+košnica	улей	a beehive	0.1708	0.1534	3	4	0.9804	0.9895	buzzing 0.376; honey 0.223; a beehive 0.171; a bee 0.142; a wasp 0.019
+koštati	стоить	costing	0.2918	0.2617	1	1	0.9820	0.9904	costing 0.292; spending 0.182; buying 0.092; money 0.077; a banknote 0.042
+košulja	рубаха, рубашка	a shirt	0.0298	0.0032	2	3	0.9998	0.9991	pajamas 0.927; a shirt 0.030; a jacket 0.022; a t-shirt 0.009; a blouse 0.007
+krafna	пончик, пышка, пампушка	a doughnut	0.9908	0.9848	1	1	0.9979	0.9980	a doughnut 0.991; a candy 0.002; a cookie 0.002; sugar 0.001; eating breakfast 0.000
+kralj	король	a king	0.0088	0.0074	23	26	0.9022	0.9496	a champion 0.133; a trump card 0.081; a conductor 0.051; a crown 0.038; holding 0.037
+kraljica	королева; ферзь, королева	a queen	0.0065	0.0040	8	14	0.9651	0.8573	a princess 0.613; a doll 0.128; playing 0.009; a dress 0.008; a movie 0.007
+krastavac	огурец	a cucumber	0.9978	0.9979	1	1	0.9998	1.0000	a cucumber 0.998; a melon 0.001; a watermelon 0.000; a carrot 0.000; fruit 0.000
+krava	корова	a cow	0.6988	0.6395	1	1	0.9943	0.9959	a cow 0.699; beef 0.109; a calf 0.051; tofu 0.011; rustling 0.007
+kreda	мел (минерал)	chalk	0.6149	0.2171	1	2	0.9776	0.6700	chalk 0.615; a battery 0.056; a laser 0.028; a match 0.021; glue 0.019
+krevet	кровать	a bed	0.9930	0.9941	1	1	0.9981	0.9996	a bed 0.993; a pillow 0.002; snoring 0.001; a room 0.001; a blanket 0.001
+križ	крест	a cross	0.7099	0.5197	1	1	0.9848	0.9878	a cross 0.710; an intersection 0.077; adding 0.026; a mast 0.007; a thorn 0.006
+krojač	портной	a tailor	0.2103	0.1835	2	2	0.9975	0.9977	sewing 0.712; a tailor 0.210; scissors 0.020; ginger 0.016; pajamas 0.005
+krokodil	крокодил	a crocodile	0.2195	0.2256	2	2	0.9976	0.9954	an alligator 0.710; a crocodile 0.219; a dinosaur 0.011; a swamp 0.007; rustling 0.006
+krompir	картофель	a potato	0.9962	0.9931	1	1	0.9993	0.9999	a potato 0.996; a freckle 0.000; peas 0.000; a turnip 0.000; an asteroid 0.000
+krov	крыша	a roof	0.0011	0.0017	71	49	0.3159	0.5689	a house 0.227; a garage 0.086; saving up 0.061; going down 0.058; a post office 0.052
+krpa	тряпка; лоскут	a rag	0.0880	0.0539	4	4	0.9543	0.9510	a blanket 0.598; a handkerchief 0.186; a towel 0.112; a rag 0.088; wiping 0.006
+krst	крест	a cross	0.6966	0.6576	1	1	0.9365	0.6249	a cross 0.697; an intersection 0.052; adding 0.013; a mast 0.012; a thorn 0.007
+krtica	крот	a mole	0.0812	0.0938	4	4	0.9997	0.9996	a hamster 0.500; a mouse 0.211; a rat 0.188; a mole 0.081; rustling 0.002
+kruna	корона, венец; крона (денежная единица)	a crown	0.8409	0.8484	1	1	0.9748	0.9798	a crown 0.841; a champion 0.020; a trump card 0.014; spending 0.004; showing 0.003
+kruška	груша (плод); груша (растение)	a pear	0.9787	0.9716	1	1	0.9982	0.9993	a pear 0.979; fruit 0.010; an avocado 0.003; a peach 0.002; a plum 0.001
+krčma	корчма	a tavern	0.0001	0.0000	224	352	0.9798	0.9433	a cafe 0.254; a bar counter 0.208; a well 0.177; a kitchen 0.078; a kiosk 0.053
+kuhinja	кухня	a kitchen	0.9101	0.8927	1	1	0.9999	0.9999	a kitchen 0.910; cooking 0.023; a dining room 0.015; a refrigerator 0.011; a room 0.006
+kula	башня; ладья	a tower	0.7653	0.7299	1	1	1.0000	1.0000	a tower 0.765; a fortress 0.133; a building 0.006; building 0.006; a factory 0.005
+kupac	покупатель	a customer	0.1596	0.1997	2	1	0.9995	0.9996	a saleswoman 0.180; a customer 0.160; a female teacher 0.091; going out 0.085; a cashier 0.070
+kupati	купать	bathing	0.8711	0.8882	1	1	0.9996	0.9995	bathing 0.871; a toddler 0.028; pajamas 0.010; playing 0.008; a baby 0.008
+kupiti	купить	buying	0.0207	0.0201	6	7	0.9979	0.9974	spending 0.538; a cashier 0.174; paying 0.028; selling 0.026; saving up 0.023
+kupola	купол	a dome	0.7049	0.6600	1	1	0.9997	0.9998	a dome 0.705; a church 0.052; a building 0.042; building 0.031; a tower 0.020
+kupus	капуста	cabbage	0.9767	0.9763	1	1	0.9999	1.0000	cabbage 0.977; a turnip 0.004; a vegetable garden 0.003; a melon 0.002; celery 0.001
+kura	курица	a hen	0.3093	0.2309	2	2	0.9981	0.9982	a chick 0.437; a hen 0.309; a roast 0.024; a freckle 0.015; rustling 0.013
+kuvar	повар	a cook	0.5081	0.4703	1	1	0.9978	0.9979	a cook 0.508; cooking 0.157; a kitchen 0.018; a restaurant 0.017; eating breakfast 0.016
+kuvati	варить, готовить (пищу)	cooking	0.3582	0.3545	1	1	0.9994	0.9990	cooking 0.358; a cook 0.336; a kitchen 0.029; preparing 0.014; eating breakfast 0.011
+kuća	дом	a house	0.6468	0.6391	1	1	0.9999	0.9999	a house 0.647; a garage 0.045; a building 0.043; building 0.035; a post office 0.034
+kvadrat	квадрат	a square	0.6228	0.6619	1	1	0.9991	0.9999	a square 0.623; a button 0.088; a cube 0.070; an orange 0.032; an asteroid 0.021
+kvaka	дверная ручка	a door handle	0.9892	0.9909	1	1	1.0000	1.0000	a door handle 0.989; a padlock 0.002; a hallway 0.002; a wardrobe 0.001; a key 0.001
+kćerka	дочь	a daughter	0.0036	0.0039	23	23	0.8988	0.9273	a doll 0.435; a toddler 0.105; a girl 0.091; playing 0.043; a female student 0.028
+labud	лебедь	a swan	0.8482	0.9141	1	1	0.9999	0.9998	a swan 0.848; a duck 0.073; a goose 0.061; a drake 0.004; a flamingo 0.003
+laguna	лагуна	a lagoon	0.0548	0.0590	4	3	1.0000	1.0000	a beach 0.706; an island 0.134; an ocean 0.065; a lagoon 0.055; a lake 0.009
+lakat	локоть	an elbow	0.2057	0.2628	2	2	0.9990	0.9973	a muscle 0.721; an elbow 0.206; exercising 0.017; a shoulder 0.012; lifting 0.012
+lala	тюльпан	a tulip	0.9527	0.9230	1	1	1.0000	1.0000	a tulip 0.953; a flower 0.038; a poppy 0.002; a plant 0.002; a rose 0.002
+lanac	цепь	a chain	0.9924	0.9948	1	1	1.0000	0.9999	a chain 0.992; a loop 0.003; a rope 0.002; a bracelet 0.001; a thread 0.001
+laser	лазер	a laser	0.9984	0.9965	1	1	1.0000	1.0000	a laser 0.998; a periscope 0.001; a drill 0.000; a revolver 0.000; a cannon 0.000
+lasica	ласка	a weasel	0.9529	0.9319	1	1	1.0000	0.9999	a weasel 0.953; an otter 0.024; a raccoon 0.003; rustling 0.003; a hamster 0.003
+lav	лев	a lion	0.1147	0.1073	1	1	0.9782	0.9788	a lion 0.115; a jungle 0.054; a movie 0.035; playing 0.030; making happy 0.030
+lava	лава	lava	0.5305	0.5963	1	1	0.9996	0.9998	lava 0.530; a mine 0.126; a waterfall 0.058; an asteroid 0.046; spilling 0.044
+lavanda	лаванда	lavender	0.8394	0.8245	1	1	0.9999	0.9999	lavender 0.839; a violet 0.113; a plant 0.012; a flower 0.010; blueberries 0.008
+lavirint	лабиринт	a labyrinth	0.0041	0.0072	42	28	0.9364	0.9960	an intersection 0.106; a camera lens 0.081; a laser 0.055; a printer 0.042; a magazine 0.026
+led	лёд	ice	0.0213	0.0008	3	12	0.0482	0.1140	a cube 0.902; a square 0.025; ice 0.021; an asteroid 0.004; cargo 0.002
+lek	лекарство	medicine	0.5111	0.4621	1	1	0.9832	0.9846	medicine 0.511; a pharmacy 0.189; a bottle 0.135; a pharmacist 0.022; a clinic 0.012
+lekar	врач, лекарь	a doctor	0.3699	0.3954	2	1	0.9994	0.9993	a pediatrician 0.422; a doctor 0.370; a pharmacist 0.063; a clinic 0.044; medicine 0.024
+lepak	клей	glue	0.5462	0.3396	1	1	0.9990	0.9971	glue 0.546; shampoo 0.066; a sauce 0.024; filling 0.022; a cheek 0.016
+leptir	бабочка, мотылёк	a butterfly	0.9429	0.9591	1	1	0.9995	0.9992	a butterfly 0.943; a moth 0.018; an insect 0.007; a caterpillar 0.006; a fly 0.004
+leća	чечевица	lentils	0.9976	0.9944	1	1	0.9997	0.9989	lentils 0.998; peas 0.002; a candy 0.000; blueberries 0.000; mustard 0.000
+leđa	спина	a back	0.8104	0.7871	1	1	0.9998	1.0000	a back 0.810; getting up 0.034; improving 0.033; growing 0.014; showing 0.006
+lešinar	гриф, стервятник	a vulture	0.5408	0.3568	1	1	0.9991	0.9983	a vulture 0.541; a beak 0.070; a flamingo 0.061; an albatross 0.055; a bird 0.020
+ležati	лежать	lying down	0.3816	0.2631	1	2	0.9997	0.9995	lying down 0.382; a beach 0.201; getting up 0.099; playing 0.026; pajamas 0.024
+lice	лицо	a face	0.0574	0.0705	2	2	0.6458	0.5095	a headache 0.214; a face 0.057; a freckle 0.044; tickling 0.037; a forehead 0.037
+lift	лифт	an elevator	0.9995	0.9988	1	1	1.0000	1.0000	an elevator 0.999; a hallway 0.000; a door handle 0.000; a wardrobe 0.000; a garage 0.000
+lignja	кальмар	a squid	0.9937	0.9933	1	1	1.0000	0.9999	a squid 0.994; an octopus 0.001; a jellyfish 0.001; a mollusk 0.001; an ocean 0.000
+lisica	лиса	a fox	0.8016	0.7916	1	1	0.9980	0.9986	a fox 0.802; a raccoon 0.012; rustling 0.012; ginger 0.011; a tomcat 0.007
+livada	луг	a meadow	0.0934	0.1102	4	4	0.9967	0.9994	a lawn 0.291; a garden 0.258; a park 0.123; a meadow 0.093; a flower 0.061
+lizati	лизать	licking	0.0054	0.0058	6	7	0.9520	0.9379	ice cream 0.852; ice 0.034; eating 0.011; a toddler 0.008; playing 0.006
+lišće	листва	leaves	0.6012	0.5276	1	1	1.0000	0.9999	leaves 0.601; a bush 0.240; autumn 0.098; a plant 0.024; growing 0.006
+ljubičica	фиалка	a violet	0.7579	0.8441	1	1	0.9998	0.9993	a violet 0.758; a flower 0.220; lavender 0.005; a plant 0.004; an orchid 0.003
+lobanja	череп	a skull	0.7750	0.8003	1	1	0.9975	0.9653	a skull 0.775; a skeleton 0.187; a bone 0.008; a headache 0.006; a brain 0.004
+lokomotiva	локомотив	a locomotive	0.3339	0.3037	2	3	1.0000	1.0000	a train 0.358; a locomotive 0.334; an engine 0.285; a rail 0.017; cargo 0.002
+lopta	мяч	a ball	0.0871	0.0577	2	2	0.3906	0.4845	soccer 0.793; a ball 0.087; a soccer player 0.082; kicking 0.024; volleyball 0.004
+los	лось	a moose	0.9756	0.9601	1	1	0.9999	0.9999	a moose 0.976; a deer 0.006; hunting 0.001; rustling 0.001; a snout 0.001
+losos	лосось	a salmon	0.0779	0.0332	4	5	0.9955	0.9590	a cod 0.479; a fish 0.241; a catfish 0.085; a salmon 0.078; an ocean 0.032
+loviti	ловить	hunting	0.0036	0.0043	33	36	0.8165	0.8657	catching 0.303; playing 0.114; a toddler 0.040; a fishing hook 0.028; a boy 0.026
+lubanja	череп	a skull	0.8640	0.8805	1	1	0.8422	0.9125	a skull 0.864; a skeleton 0.089; a bone 0.008; a headache 0.006; a zombie 0.002
+lubenica	арбуз	a watermelon	0.8080	0.8368	1	1	1.0000	0.9999	a watermelon 0.808; a melon 0.189; fruit 0.002; a cucumber 0.000; a candy 0.000
+luk	лук (овощ)	an onion	0.9221	0.9865	1	1	0.9972	0.9996	an onion 0.922; a pumpkin 0.062; a melon 0.006; a turnip 0.002; an orange 0.002
+luster	люстра	a chandelier	0.9975	0.9977	1	1	1.0000	1.0000	a chandelier 0.997; a hallway 0.000; a dining room 0.000; a lamp 0.000; an antenna 0.000
+lutka	кукла	a doll	0.3501	0.2773	1	1	0.9982	0.9975	a doll 0.350; pajamas 0.075; a girl 0.059; a toddler 0.050; playing 0.027
+magarac	осёл, ишак	a donkey	0.1628	0.1047	2	2	0.9964	0.9964	a mule 0.353; a donkey 0.163; a freckle 0.035; playing 0.027; rustling 0.024
+magla	туман	fog	0.0635	0.0578	4	4	0.9548	0.9865	a cloud 0.285; a park 0.183; a forest 0.130; fog 0.064; a valley 0.025
+magnet	магнит	a magnet	0.9467	0.9580	1	1	0.9999	0.9999	a magnet 0.947; a loop 0.026; shaking 0.002; a magazine 0.001; a rail 0.001
+mah	мох	moss	0.0101	0.0053	16	16	0.9173	0.9608	a bush 0.433; seaweed 0.059; growing 0.057; an asteroid 0.045; a plant 0.043
+mahati	махать	waving	0.6960	0.7113	1	1	0.9995	0.9997	waving 0.696; a toddler 0.082; a boy 0.041; a teenager 0.016; a pupil 0.015
+majica	майка, футболка	a t-shirt	0.6345	0.7294	1	1	0.9998	1.0000	a t-shirt 0.634; a shirt 0.336; a blouse 0.018; pajamas 0.004; a jacket 0.003
+majka	мать	a mother	0.0042	0.0041	22	23	0.8536	0.8846	a nanny 0.253; a toddler 0.099; a baby 0.085; a doll 0.078; motherhood 0.067
+majmun	обезьяна	a monkey	0.7461	0.7536	1	1	0.9892	0.9759	a monkey 0.746; a chimpanzee 0.139; a gorilla 0.011; a jungle 0.007; playing 0.004
+majčinstvo	материнство	motherhood	0.0764	0.0721	4	5	0.9974	0.9969	a nanny 0.268; a baby 0.143; a toddler 0.103; motherhood 0.076; caring for 0.061
+mak	мак	a poppy	0.1082	0.0418	2	2	0.9978	0.9957	a flower 0.817; a poppy 0.108; a violet 0.018; a plant 0.015; a tulip 0.015
+makaze	ножницы	scissors	0.9964	0.9983	1	1	1.0000	1.0000	scissors 0.996; sewing 0.001; a laser 0.000; a knife 0.000; glue 0.000
+malina	малина в знач. растение	a raspberry	0.9203	0.8477	1	1	1.0000	1.0000	a raspberry 0.920; a berry 0.076; fruit 0.002; blueberries 0.001; a sour cherry 0.001
+mališan	младенец	a toddler	0.1622	0.1754	2	2	0.9928	0.9887	a baby 0.655; a toddler 0.162; a newborn 0.122; a doll 0.017; pajamas 0.006
+mapa	карта (географическая)	a map	0.9167	0.9344	1	1	0.9994	1.0000	a map 0.917; finding 0.007; searching 0.005; a business card 0.003; a magazine 0.003
+maramica	носовой платок	a handkerchief	0.4474	0.4165	1	1	1.0000	1.0000	a handkerchief 0.447; a rag 0.209; a blanket 0.160; a towel 0.140; wiping 0.031
+marširati	маршировать	marching	0.1899	0.2215	2	2	0.9986	0.9996	a drummer 0.505; marching 0.190; playing 0.128; a drum 0.056; a concert 0.020
+maslac	сливочное масло	butter	0.3144	0.1457	1	2	0.9969	0.9870	butter 0.314; a cube 0.290; tofu 0.123; cheese 0.041; a square 0.040
+matematičar	математик	a mathematician	0.0854	0.0497	4	4	0.9925	0.9918	a teacher 0.185; a bus conductor 0.101; a scientist 0.095; a mathematician 0.085; counting 0.060
+mazga	лошак	a mule	0.6479	0.3638	1	1	0.9994	0.9975	a mule 0.648; a donkey 0.091; rustling 0.022; playing 0.018; a snout 0.011
+maćeha	мачеха, приёмная мать	a stepmother	0.0248	0.0248	8	8	0.9894	0.9838	a nanny 0.382; a doll 0.104; a housewife 0.064; a female teacher 0.059; caring for 0.039
+mač	меч	a sword	0.7099	0.6251	1	1	0.9999	0.9997	a sword 0.710; a knife 0.159; a dagger 0.037; spending 0.008; a screwdriver 0.008
+mačak	кот	a tomcat	0.8087	0.6709	1	1	0.9993	0.9985	a tomcat 0.809; a cat 0.086; ginger 0.010; a hamster 0.008; playing 0.006
+mačevalac	фехтовальщик	a fencer	0.9577	0.9371	1	1	0.9999	0.9999	a fencer 0.958; a champion 0.008; catching 0.004; playing 0.003; a robot 0.002
+mačka	кошка	a cat	0.0972	0.1300	2	2	0.9529	0.9755	a tomcat 0.735; a cat 0.097; a hamster 0.016; ginger 0.012; playing 0.011
+mađioničar	фокусник	a magician	0.6700	0.5527	1	1	0.9938	0.9970	a magician 0.670; a wizard 0.092; snow 0.029; a snowman 0.020; a hamster 0.012
+mašna	бант	a bow	0.9979	0.9984	1	1	0.9998	1.0000	a bow 0.998; a loop 0.000; a gift 0.000; a scarf 0.000; a twine 0.000
+med	мёд	honey	0.9666	0.9336	1	1	0.9985	0.9989	honey 0.967; yogurt 0.005; a sauce 0.005; glue 0.003; mustard 0.002
+medalja	медаль	a medal	0.3000	0.3008	1	1	0.9949	0.9940	a medal 0.300; a champion 0.281; celebrating 0.019; spending 0.018; making happy 0.017
+meduza	медуза	a jellyfish	0.9938	0.9907	1	1	0.9953	0.9987	a jellyfish 0.994; a squid 0.003; an ocean 0.001; a mollusk 0.000; an octopus 0.000
+medved	медведь	a bear	0.5813	0.5766	1	1	0.9003	0.9755	a bear 0.581; playing 0.028; rustling 0.024; pajamas 0.017; a robot 0.013
+mekušac	моллюск	a mollusk	0.3679	0.2799	1	2	0.9944	0.9784	a mollusk 0.368; a snail 0.341; a candy 0.115; a typhoon 0.031; an ocean 0.020
+mermer	мрамор	marble	0.0012	0.0011	17	26	0.0172	0.0126	a gemstone 0.549; a cube 0.285; an asteroid 0.064; a square 0.019; a rock 0.010
+mesar	мясник	a butcher	0.0503	0.0350	4	5	0.8371	0.8558	cooking 0.180; a cook 0.087; a knife 0.071; a butcher 0.050; a kitchen 0.037
+meso	мясо	meat	0.0078	0.0055	3	3	0.9874	0.9980	a beefsteak 0.957; a hamburger patty 0.010; meat 0.008; a schnitzel 0.007; beef 0.004
+mesti	мести, подметать	sweeping	0.9733	0.9763	1	1	1.0000	1.0000	sweeping 0.973; a broom 0.015; wiping 0.004; a vacuum cleaner 0.000; putting 0.000
+meteorit	метеорит	a meteorite	0.0094	0.0196	2	2	1.0000	1.0000	an asteroid 0.980; a meteorite 0.009; a galaxy 0.007; a spark 0.001; smoke 0.000
+metla	метла	a broom	0.7458	0.8266	1	1	1.0000	1.0000	a broom 0.746; sweeping 0.222; a brush 0.025; a vacuum cleaner 0.002; wiping 0.002
+mećava	метель, пурга, вьюга	a snowstorm	0.8865	0.8608	1	1	0.9999	0.9999	a snowstorm 0.887; snow 0.051; wind 0.038; a house 0.007; a typhoon 0.003
+mikrofon	микрофон	a microphone	0.9961	0.9965	1	1	1.0000	1.0000	a microphone 0.996; a concert 0.001; a reporter 0.000; singing 0.000; an album 0.000
+mikroskop	микроскоп	a microscope	0.9927	0.9891	1	1	0.9999	1.0000	a microscope 0.993; a telescope 0.004; a laser 0.000; a biologist 0.000; a camera lens 0.000
+mikser	миксер	a mixer	0.9939	0.9926	1	1	0.9998	0.9994	a mixer 0.994; a kitchen 0.001; shaking 0.001; a vacuum cleaner 0.000; a drill 0.000
+milovati	ласкать	caressing	0.0014	0.0010	76	116	0.6437	0.5666	playing 0.176; a tomcat 0.144; a toddler 0.117; tickling 0.073; caring for 0.027
+mirisati	нюхать	smelling	0.0593	0.0825	4	4	0.8835	0.9471	a boy 0.151; a toddler 0.084; pajamas 0.063; smelling 0.059; making happy 0.036
+misliti	думать	thinking	0.6046	0.4903	1	1	0.9986	0.9987	thinking 0.605; asking 0.139; explaining 0.054; choosing 0.041; finding 0.014
+miš	мышь	a mouse	0.6939	0.7288	1	1	0.9998	0.9999	a mouse 0.694; a rat 0.246; a hamster 0.038; rustling 0.005; a mole 0.002
+mišić	мускул; мышца	a muscle	0.8071	0.6826	1	1	0.9918	0.9896	a muscle 0.807; an elbow 0.136; lifting 0.015; a shoulder 0.013; exercising 0.011
+mladić	юноша, парень	a young man	0.0013	0.0014	90	98	0.7460	0.8114	a toddler 0.209; a boy 0.117; a teenager 0.073; a customer 0.043; pajamas 0.036
+mleko	молоко	milk	0.9721	0.9611	1	1	0.6901	0.6242	milk 0.972; yogurt 0.012; a bottle 0.007; filling 0.001; shampoo 0.001
+mlin	мельница	a mill	0.8537	0.8067	1	1	1.0000	1.0000	a mill 0.854; wind 0.031; a factory 0.022; a mine 0.017; a tower 0.006
+moljac	моль	a moth	0.8225	0.5255	1	1	1.0000	1.0000	a moth 0.823; a butterfly 0.143; an insect 0.018; a fly 0.005; a caterpillar 0.005
+momak	юноша	a young man	0.0010	0.0013	80	62	0.4696	0.6328	a teenager 0.169; a pupil 0.138; a student 0.101; a boy 0.069; an engineer 0.047
+monah	монах	a monk	0.0503	0.0415	4	5	0.9958	0.9955	a kimono 0.126; a doll 0.069; a wizard 0.055; a monk 0.050; an actor 0.044
+monitor	монитор	a monitor	0.7377	0.7725	1	1	0.9999	0.9999	a monitor 0.738; a computer 0.151; a screen 0.055; a television set 0.042; television 0.011
+most	мост (сооружение для перехода или переезда через препятствие)	a bridge	0.7778	0.8168	1	1	1.0000	1.0000	a bridge 0.778; a tunnel 0.119; a road 0.034; a river 0.029; a park 0.006
+motor	двигатель; мотор	an engine	0.9966	0.9968	1	1	0.9997	0.9999	an engine 0.997; a garage 0.000; a power plant 0.000; an engineer 0.000; cargo 0.000
+mozak	мозг	a brain	0.9978	0.9974	1	1	0.9466	0.9965	a brain 0.998; thinking 0.001; a headache 0.001; an intestine 0.000; a kidney 0.000
+močvara	болото	a swamp	0.4511	0.3397	1	1	1.0000	1.0000	a swamp 0.451; a small pond 0.285; grass 0.071; a lake 0.060; a lagoon 0.037
+mrav	муравей	an ant	0.7872	0.7151	1	1	1.0000	1.0000	an ant 0.787; a spider 0.136; a flea 0.026; an insect 0.010; buzzing 0.004
+mraz	мороз, холодная погода	frost	0.0065	0.0022	5	5	0.3487	0.4896	snow 0.457; a thermometer 0.429; a snowstorm 0.069; ice 0.030; frost 0.007
+mumija	мумия	a mummy	0.0663	0.0480	2	3	0.8027	0.7377	a potato 0.113; a mummy 0.066; a robot 0.060; a candy 0.036; pajamas 0.033
+musketar	мушкетёр	a musketeer	0.0434	0.0326	4	7	0.9894	0.9833	holding 0.098; playing 0.052; rustling 0.051; a musketeer 0.043; an engineer 0.039
+muva	муха	a fly	0.8956	0.9159	1	1	1.0000	1.0000	a fly 0.896; a flea 0.052; buzzing 0.022; an insect 0.012; a wasp 0.006
+muzej	музей	a museum	0.0160	0.0134	9	9	0.9988	0.9989	a library 0.436; a university 0.271; a building 0.071; a building facade 0.056; building 0.039
+nacrtati	зарисовывать	sketching	0.5705	0.2920	1	1	0.9988	0.9990	sketching 0.570; a toddler 0.045; a boy 0.033; an engineer 0.023; signing up 0.022
+nadbiskup	архиепископ	an archbishop	0.0081	0.0021	23	97	0.9165	0.8542	a violet 0.107; a doll 0.059; a conductor 0.046; celebrating 0.024; a champion 0.021
+nafta	нефть	crude oil	0.9539	0.8808	1	1	0.9992	0.9982	crude oil 0.954; oil 0.010; a bucket 0.006; cargo 0.005; a tank 0.004
+naočale	очки	glasses	0.8664	0.9684	1	1	0.9994	0.9996	glasses 0.866; a loop 0.056; a camera lens 0.013; binoculars 0.011; a telescope 0.006
+naočare	очки	glasses	0.9703	0.9785	1	1	0.9983	0.9979	glasses 0.970; binoculars 0.004; looking 0.004; a camera lens 0.003; a telescope 0.003
+narukvica	браслет	a bracelet	0.4963	0.9095	2	1	0.9360	0.4034	a pearl 0.497; a bracelet 0.496; a gemstone 0.002; a necklace 0.001; an earring 0.001
+nastavnik	учитель	a teacher	0.0164	0.0225	5	4	0.9854	0.9941	reading 0.714; a scientist 0.050; a librarian 0.046; an engineer 0.019; a teacher 0.016
+naučnik	учёный	a scientist	0.5360	0.5273	1	1	0.9999	0.9999	a scientist 0.536; a chemist 0.217; a biologist 0.153; a pharmacist 0.035; an engineer 0.013
+naušnica	серьга	an earring	0.3626	0.2608	2	2	0.0018	0.0004	a pearl 0.626; an earring 0.363; gold 0.002; a fishing hook 0.001; a hoop 0.000
+naći	найти, отыскать; обнаружить	finding	0.3592	0.2099	2	2	0.9984	0.9990	searching 0.464; finding 0.359; a key 0.025; looking 0.019; choosing 0.014
+negovati	ухаживать, заботиться	caring for	0.0716	0.0763	3	2	0.9951	0.9932	growing 0.205; making happy 0.075; caring for 0.072; playing 0.068; helping 0.035
+nit	нить	a thread	0.0127	0.0049	6	8	0.8248	0.9386	a loop 0.794; a pretzel 0.058; a rope 0.044; a twine 0.036; an intersection 0.020
+njuška	морда, рыло	a snout	0.0501	0.0607	3	2	0.9912	0.9886	a puppy 0.827; a dog 0.076; a snout 0.050; a bulldog 0.004; a freckle 0.002
+noga	нога	a leg	0.9127	0.8803	1	1	1.0000	0.9999	a leg 0.913; an ankle 0.048; a heel 0.010; footwear 0.010; a thigh 0.007
+nokat	ноготь	a fingernail	0.6892	0.5940	1	1	0.9988	0.9925	a fingernail 0.689; a finger 0.258; a nail 0.027; a thumb 0.021; a button 0.001
+nos	нос	a nose	0.5488	0.5428	1	1	0.9999	0.9998	a nose 0.549; a nostril 0.423; a snout 0.012; a cheek 0.004; a navel 0.003
+nositi	носить	carrying	0.0193	0.0155	4	4	0.9774	0.9878	a delivery man 0.603; delivering 0.235; cargo 0.045; carrying 0.019; handing over 0.014
+nosorog	носорог	a rhinoceros	0.6954	0.7023	1	1	0.9971	0.9947	a rhinoceros 0.695; a snout 0.046; rustling 0.024; a jungle 0.016; a unicorn 0.015
+nota	нота	a musical note	0.9282	0.9744	1	1	0.9963	0.9998	a musical note 0.928; an album 0.014; a concert 0.006; a microphone 0.006; a piano 0.004
+novac	деньги	money	0.2129	0.3309	2	2	0.9956	0.9991	cash 0.483; money 0.213; spending 0.185; costing 0.046; paying 0.018
+novinar	журналист	a journalist	0.0076	0.0062	3	5	0.9967	0.9978	a reporter 0.903; a film director 0.018; a journalist 0.008; explaining 0.006; a microphone 0.006
+novorođenče	новорождённый	a newborn	0.4603	0.4426	1	1	0.9856	0.9660	a newborn 0.460; a baby 0.412; a toddler 0.036; sleeping 0.034; a cradle 0.015
+novčanica	банкнота	a banknote	0.7876	0.8835	1	1	0.9991	0.9996	a banknote 0.788; cash 0.107; money 0.069; spending 0.010; soap 0.003
+novčić	монета	a coin	0.0931	0.2221	2	2	0.9784	0.9914	a star 0.706; a coin 0.093; a galaxy 0.062; a button 0.016; spending 0.010
+nozdrva	ноздря	a nostril	0.4890	0.3442	2	2	0.9928	0.9932	a nose 0.490; a nostril 0.489; a snout 0.009; smelling 0.007; a navel 0.001
+noć	ночь	night	0.7771	0.5392	1	1	0.9995	0.9997	night 0.777; a galaxy 0.114; an eclipse 0.033; a cloud 0.027; snoring 0.006
+nož	нож	a knife	0.9960	0.9965	1	1	0.9879	0.9934	a knife 0.996; a dagger 0.001; cooking 0.000; rustling 0.000; a kitchen 0.000
+oaza	оазис	an oasis	0.0621	0.0479	4	4	1.0000	1.0000	a beach 0.526; a lagoon 0.180; an island 0.139; an oasis 0.062; a palm tree 0.019
+objasniti	объяснять	explaining	0.0807	0.1086	3	2	0.9941	0.9972	a pupil 0.162; a teacher 0.084; explaining 0.081; showing 0.071; a student 0.048
+objektiv	объектив	a camera lens	0.7173	0.8806	1	1	0.9999	1.0000	a camera lens 0.717; taking a photo 0.154; taking a picture 0.073; a photographer 0.045; a photograph 0.001
+oblak	облако	a cloud	0.9904	0.9861	1	1	0.9993	0.9995	a cloud 0.990; a balloon 0.003; smoke 0.001; a galaxy 0.001; fog 0.001
+obradovati	обрадовать	making happy	0.1269	0.1190	2	2	0.9749	0.9837	caring for 0.134; making happy 0.127; helping 0.100; a nanny 0.082; a grandmother 0.056
+obraz	щека	a cheek	0.3074	0.2566	1	1	0.9870	0.9907	a cheek 0.307; a face 0.070; tickling 0.052; a toddler 0.046; a freckle 0.039
+obruč	обруч	a hoop	0.0190	0.0116	4	4	0.4579	0.9254	a doughnut 0.673; a loop 0.139; an eclipse 0.055; a hoop 0.019; a galaxy 0.013
+obrva	бровь	an eyebrow	0.0168	0.0116	9	17	0.1746	0.1240	a face 0.138; a cheek 0.120; waving 0.038; a freckle 0.028; an eclipse 0.027
+obuća	обувь	footwear	0.7832	0.8234	1	1	0.9998	0.9999	footwear 0.783; aerobics 0.023; a heel 0.015; kicking 0.013; a sock 0.010
+odabrati	выбрать, отобрать	choosing	0.1631	0.1423	2	1	0.9992	0.9992	an apple 0.219; choosing 0.163; showing 0.065; playing 0.040; fruit 0.040
+odbojka	волейбол	volleyball	0.9929	0.9903	1	1	0.9879	0.9971	volleyball 0.993; a ball 0.005; soccer 0.001; basketball 0.000; kicking 0.000
+odnositi	относить, уносить (что-л. куда-л.); уносить, сносить (о ветре, воде)	carrying away	0.0310	0.0220	5	5	0.9984	0.9970	a delivery man 0.559; delivering 0.236; carrying 0.090; cargo 0.047; carrying away 0.031
+odvijač	отвёртка	a screwdriver	0.9983	0.9987	1	1	0.9991	0.9997	a screwdriver 0.998; a drill 0.001; a crowbar 0.000; a driver 0.000; a spark 0.000
+ogledalo	зеркало	a mirror	0.9569	0.8919	1	1	1.0000	0.9998	a mirror 0.957; searching 0.018; finding 0.004; looking 0.002; a sieve 0.002
+ograda	забор, ограда	a fence	0.9918	0.9931	1	1	1.0000	1.0000	a fence 0.992; a rail 0.004; a lawn 0.001; a balcony 0.000; a playground 0.000
+ogrlica	бусы; ожерелье	a necklace	0.9180	0.9462	1	1	0.9997	0.9992	a necklace 0.918; a bracelet 0.033; a pearl 0.022; an earring 0.008; a chain 0.008
+okean	океан	an ocean	0.8324	0.7171	1	1	0.9997	1.0000	an ocean 0.832; a wave 0.080; a tsunami 0.033; a beach 0.021; a burger 0.007
+oko	глаз	an eye	0.8231	0.7365	1	1	0.9993	0.9998	an eye 0.823; an eyelash 0.047; looking 0.045; a camera lens 0.022; an eyebrow 0.012
+okretati	поворачивать, вращать; обращать (внимание, взгляд)	turning	0.0009	0.0006	110	119	0.3814	0.6552	a globe 0.291; showing 0.072; playing 0.033; making happy 0.029; the equator 0.028
+okvir	рамка; рамки	a frame	0.4976	0.4972	1	1	0.9980	0.9971	a frame 0.498; a mirror 0.401; a magazine 0.014; a certificate of appreciation 0.007; a photograph 0.006
+olovka	карандаш	a pencil	0.8205	0.9378	1	1	0.9981	0.9999	a pencil 0.820; sketching 0.130; writing 0.027; signing up 0.002; a screwdriver 0.002
+oltar	алтарь	an altar	0.0088	0.0063	12	19	0.8915	0.7795	a candle 0.511; a table 0.099; celebrating 0.030; an intersection 0.015; a cross 0.015
+oluja	гроза	a thunderstorm	0.7722	0.7966	1	1	0.9997	1.0000	a thunderstorm 0.772; a storm 0.085; a downpour 0.068; rain 0.041; thunder 0.016
+opatica	аббатиса; настоятельница	an abbess	0.0734	0.0360	4	6	0.9445	0.9199	a doll 0.232; a sister 0.098; a nurse 0.089; an abbess 0.073; pajamas 0.042
+orah	орех	a walnut	0.9991	0.9968	1	1	1.0000	1.0000	a walnut 0.999; fruit 0.000; a brain 0.000; a fig 0.000; an avocado 0.000
+orao	орёл	an eagle	0.3070	0.2292	1	1	0.9959	0.9937	an eagle 0.307; a beak 0.124; a chick 0.098; a hawk 0.069; an albatross 0.050
+orhideja	орхидея	an orchid	0.9798	0.9174	1	1	1.0000	1.0000	an orchid 0.980; a flower 0.010; a violet 0.010; a tulip 0.000; a plant 0.000
+orman	шкаф	a wardrobe	0.9993	0.9992	1	1	1.0000	1.0000	a wardrobe 0.999; a drawer 0.000; a hallway 0.000; a room 0.000; a refrigerator 0.000
+osa	оса	a wasp	0.0975	0.0836	3	3	0.9991	0.9991	a bee 0.426; buzzing 0.422; a wasp 0.098; a fly 0.022; an insect 0.011
+ostrvo	остров	an island	0.6845	0.5388	1	1	0.9999	1.0000	an island 0.685; a beach 0.221; a palm tree 0.040; an ocean 0.013; a lagoon 0.007
+otac	отец	a father	0.0029	0.0036	42	36	0.9871	0.9897	a film director 0.234; a beard 0.136; an engineer 0.103; a customer 0.056; an actor 0.031
+otvarati	открывать	opening	0.0034	0.0039	36	34	0.6182	0.7762	a door handle 0.365; going out 0.065; a hallway 0.055; a toddler 0.046; a boy 0.042
+ovan	баран	a ram	0.4213	0.2639	1	1	0.9981	0.9890	a ram 0.421; a sheep 0.220; rustling 0.059; a lamb 0.024; cotton 0.016
+ovca	овца	a sheep	0.2857	0.2335	1	1	0.9763	0.9665	a sheep 0.286; cotton 0.071; rustling 0.060; a lamb 0.051; buzzing 0.030
+očuh	отчим	a stepfather	0.0690	0.0464	3	5	0.9862	0.9883	a film director 0.095; a toddler 0.078; a stepfather 0.069; caring for 0.042; pajamas 0.030
+pacov	крыса	a rat	0.4565	0.4666	2	2	0.9994	0.9992	a mouse 0.484; a rat 0.456; a hamster 0.050; rustling 0.002; a mole 0.001
+padati	падать	falling	0.0039	0.0076	14	13	0.6174	0.8842	a banana 0.612; reading 0.122; tickling 0.046; lying down 0.027; getting up 0.018
+padobran	парашют	a parachute	0.9909	0.9820	1	1	1.0000	1.0000	a parachute 0.991; a balloon 0.009; cargo 0.000; a sail 0.000; a helicopter 0.000
+pajser	монтировка	a crowbar	0.0253	0.0576	6	4	0.8001	0.5705	a loop 0.477; an elbow 0.085; an intestine 0.035; a letter 0.031; a rib 0.025
+palac	большой палец (руки)	a thumb	0.8983	0.7598	1	1	0.9918	0.9164	a thumb 0.898; a finger 0.055; a hand 0.009; showing 0.005; an elbow 0.004
+palma	пальма	a palm tree	0.9259	0.9488	1	1	1.0000	1.0000	a palm tree 0.926; a beach 0.011; a bush 0.009; an island 0.008; a jungle 0.008
+pamuk	хлопок	cotton	0.9891	0.9778	1	1	1.0000	1.0000	cotton 0.989; a plant 0.001; a berry 0.001; growing 0.001; a pearl 0.000
+pantalone	штаны	trousers	0.9855	0.9781	1	1	0.9999	0.9998	trousers 0.985; pajamas 0.011; a wardrobe 0.001; a t-shirt 0.000; a pocket 0.000
+papagaj	попугай	a parrot	0.3670	0.2362	1	1	0.9849	0.9575	a parrot 0.367; a bird 0.107; a macaw 0.094; a beak 0.071; a chick 0.061
+papak	копыто	a hoof	0.0304	0.0117	4	13	0.9915	0.9473	kicking 0.397; a leg 0.190; a snout 0.034; a hoof 0.030; a back 0.030
+papir	бумага	paper	0.7136	0.6376	1	1	0.9979	0.9996	paper 0.714; a magazine 0.062; a business card 0.057; a square 0.021; a letter 0.019
+paradajz	помидор	a tomato	0.9898	0.9891	1	1	1.0000	1.0000	a tomato 0.990; a berry 0.004; fruit 0.001; ketchup 0.001; a melon 0.001
+parfem	духи	perfume	0.9968	0.9934	1	1	0.9987	0.9981	perfume 0.997; shampoo 0.000; a bottle 0.000; a vacuum cleaner 0.000; smelling 0.000
+park	парк	a park	0.9548	0.9558	1	1	1.0000	1.0000	a park 0.955; a playground 0.037; a lawn 0.001; a kiosk 0.001; a garden 0.001
+parket	паркет	parquet flooring	0.9413	0.9419	1	1	1.0000	1.0000	parquet flooring 0.941; a blanket 0.004; a mine 0.003; a trump card 0.002; a cookie 0.002
+parobrod	пароход	a steamboat	0.8595	0.7440	1	1	1.0000	1.0000	a steamboat 0.860; a yacht 0.046; cargo 0.023; a ferry 0.016; a boat 0.013
+pas	собака	a dog	0.0532	0.0448	2	2	0.9988	0.9980	a puppy 0.930; a dog 0.053; a snout 0.001; playing 0.001; a bulldog 0.001
+pasoš	паспорт	a passport	0.9938	0.9961	1	1	0.9999	0.9999	a passport 0.994; a magazine 0.001; a trump card 0.001; a cactus 0.000; a traveler 0.000
+pasta	макаронные изделия	pasta	0.1870	0.1726	2	2	1.0000	1.0000	spaghetti 0.805; pasta 0.187; eating breakfast 0.001; lunch 0.001; a sauce 0.001
+pastir	пастух	a shepherd	0.0017	0.0011	78	108	0.7011	0.5225	rustling 0.184; a puppy 0.060; finding 0.058; holding 0.057; playing 0.048
+patak	селезень	a drake	0.3257	0.2137	2	2	0.9994	0.9983	a duck 0.658; a drake 0.326; a goose 0.004; a chick 0.002; a beak 0.001
+patka	утка	a duck	0.8475	0.8663	1	1	0.9891	0.9884	a duck 0.848; a drake 0.102; a chick 0.031; a goose 0.004; rustling 0.001
+pauk	паук	a spider	0.9972	0.9961	1	1	1.0000	1.0000	a spider 0.997; a flea 0.001; an insect 0.000; a fly 0.000; an ant 0.000
+paun	павлин	a peacock	0.7554	0.6822	1	1	0.9994	0.9989	a peacock 0.755; a flamingo 0.019; a chick 0.011; tickling 0.010; showing 0.009
+pedijatar	педиатр	a pediatrician	0.4326	0.4128	1	1	0.9996	0.9997	a pediatrician 0.433; a doctor 0.357; a pharmacist 0.056; a clinic 0.046; medicine 0.026
+pega	веснушка	a freckle	0.0308	0.0270	8	9	0.9899	0.9831	a face 0.185; a toddler 0.099; a boy 0.058; a teenager 0.044; a cheek 0.042
+pegla	утюг	an iron	0.9642	0.9231	1	1	1.0000	0.9999	an iron 0.964; a vacuum cleaner 0.012; drying 0.001; pajamas 0.001; a water heater 0.001
+pekara	пекарня	a bakery	0.1271	0.0811	3	3	0.9984	0.9988	a kiosk 0.572; a shop 0.212; a bakery 0.127; a cafe 0.026; a bookstore 0.018
+pekmez	мармелад	jam	0.9623	0.9203	1	1	0.9997	0.9999	jam 0.962; a sauce 0.013; ketchup 0.004; glue 0.002; yogurt 0.002
+pelikan	пеликан	a pelican	0.6663	0.6319	1	1	0.9984	0.9956	a pelican 0.666; an albatross 0.145; a seagull 0.053; a beak 0.051; a duck 0.032
+penjati	подниматься	climbing	0.6765	0.6810	1	1	0.9995	0.9996	climbing 0.677; getting up 0.072; a staircase 0.062; going down 0.057; playing 0.011
+pentagram	пентаграмма	a pentagram	0.0001	0.0001	14	37	0.4647	0.4634	a galaxy 0.888; a star 0.100; an asteroid 0.004; an eclipse 0.001; a spark 0.001
+pepeljara	пепельница	an ashtray	0.9926	0.9786	1	1	0.9980	0.5905	an ashtray 0.993; smoke 0.004; filling 0.000; chalk 0.000; sand 0.000
+pepeo	пепел, зола	ash	0.0000	0.0000	27	44	0.2658	0.3085	an ashtray 0.923; smoke 0.075; filling 0.000; sand 0.000; rustling 0.000
+perec	брецель	a pretzel	0.9940	0.9894	1	1	1.0000	1.0000	a pretzel 0.994; a cookie 0.002; a doughnut 0.001; a loop 0.001; a candy 0.000
+perika	парик	a wig	0.0193	0.0134	4	4	0.9790	0.9705	a blonde woman 0.683; a hairstyle 0.066; hair 0.019; a wig 0.019; a doll 0.014
+periskop	перископ	a periscope	0.7100	0.4607	1	1	0.9979	0.8498	a periscope 0.710; an elbow 0.191; a cannon 0.018; a telescope 0.012; a door handle 0.007
+pesak	песок	sand	0.4746	0.5754	1	1	1.0000	1.0000	sand 0.475; digging 0.434; a mine 0.027; spending 0.011; filling 0.006
+pesnica	кулак	a fist	0.9116	0.9236	1	1	0.9821	0.9917	a fist 0.912; a finger 0.027; a thumb 0.009; a hand 0.007; an elbow 0.005
+pesnik	поэт	a poet	0.0006	0.0004	74	98	0.8150	0.7105	writing 0.257; a writer 0.254; signing up 0.087; sketching 0.073; a reporter 0.052
+peta	пятка	a heel	0.7921	0.7586	1	1	0.8107	0.8941	a heel 0.792; an ankle 0.164; a leg 0.027; a back 0.005; tickling 0.002
+pevac	певец	a singer	0.2728	0.2355	2	1	0.9983	0.9986	singing 0.280; a singer 0.273; a reporter 0.068; a concert 0.065; a film director 0.042
+pevati	петь	singing	0.4416	0.3984	1	1	0.9999	0.9999	singing 0.442; a singer 0.326; a concert 0.064; a reporter 0.025; a microphone 0.024
+peć	печь	a stove	0.0558	0.0319	2	4	0.9993	0.9992	a fireplace 0.779; a stove 0.056; a campfire 0.047; a fire 0.040; roasting 0.015
+peći	жарить	roasting	0.0021	0.0023	34	34	0.7085	0.8101	a bakery 0.480; a cook 0.141; a delivery man 0.045; cooking 0.030; a cashier 0.023
+pećina	пещера	a cave	0.1757	0.1096	2	2	1.0000	1.0000	a tunnel 0.798; a cave 0.176; a mine 0.009; a canyon 0.005; a hallway 0.001
+pečat	печать	a stamp	0.9372	0.9459	1	1	0.9995	0.9998	a stamp 0.937; signing up 0.002; a magazine 0.002; shaking 0.002; a printer 0.002
+pečenje	жаркое	a roast	0.8332	0.8858	1	1	0.9997	0.9999	a roast 0.833; a schnitzel 0.038; a potato 0.020; a chick 0.018; roasting 0.013
+pečurka	гриб	a mushroom	0.9742	0.9407	1	1	0.9977	0.9990	a mushroom 0.974; growing 0.001; a freckle 0.001; shaking 0.001; a button 0.001
+peškir	полотенце	a towel	0.7578	0.8225	1	1	1.0000	1.0000	a towel 0.758; a blanket 0.137; a rag 0.062; a handkerchief 0.016; a scarf 0.004
+pica	пицца	a pizza	0.9789	0.9875	1	1	0.9997	0.9999	a pizza 0.979; a sandwich 0.001; lunch 0.001; delivering 0.001; a burger 0.001
+pidžama	пижама	pajamas	0.9999	0.9999	1	1	1.0000	0.9999	pajamas 1.000; a wardrobe 0.000; snoring 0.000; a shirt 0.000; a t-shirt 0.000
+pijanist	пианист	a pianist	0.9171	0.8907	1	1	1.0000	1.0000	a pianist 0.917; a piano 0.065; a concert 0.007; a conductor 0.003; playing 0.003
+piknik	пикник	a picnic	0.9876	0.9898	1	1	1.0000	1.0000	a picnic 0.988; a basket 0.007; eating breakfast 0.001; breakfast 0.001; lunch 0.000
+pile	птенец	a chick	0.9778	0.9789	1	1	0.9999	0.9995	a chick 0.978; a duck 0.008; a beak 0.001; a penguin 0.001; a bird 0.001
+pilence	цыплёнок	a chick	0.9852	0.9812	1	1	0.9998	0.9988	a chick 0.985; a duck 0.004; a beak 0.001; a bird 0.001; a sparrow 0.000
+pilić	цыплёнок	a chick	0.9786	0.9752	1	1	0.9999	0.9996	a chick 0.979; a duck 0.008; a beak 0.001; a penguin 0.001; a hamster 0.001
+pingvin	пингвин	a penguin	0.9970	0.9968	1	1	0.9980	0.9983	a penguin 0.997; a chick 0.001; snow 0.000; a beak 0.000; ice 0.000
+piramida	пирамида	a pyramid	0.9817	0.9732	1	1	0.9999	0.9999	a pyramid 0.982; a desert 0.002; sand 0.002; a triangle 0.002; a tower 0.001
+pirinač	рис (рег.)	rice	0.9742	0.9559	1	1	0.9926	0.9896	rice 0.974; lunch 0.003; porridge 0.002; yogurt 0.002; dinner 0.001
+pisac	писатель	a writer	0.0685	0.0303	3	4	0.9990	0.9959	writing 0.579; signing up 0.243; a writer 0.068; reading 0.036; sketching 0.015
+pisati	писать	writing	0.2421	0.2049	1	1	0.9991	0.9996	writing 0.242; sketching 0.180; reading 0.158; signing up 0.122; a pupil 0.049
+pismo	письмо; алфавит	a letter	0.7872	0.7675	1	1	0.9998	0.9997	a letter 0.787; a stamp 0.027; a business card 0.026; a post office 0.023; sending 0.019
+pitati	спрашивать	asking	0.5412	0.4899	1	1	0.9972	0.9985	asking 0.541; explaining 0.084; choosing 0.077; thinking 0.051; waving 0.028
+piti	пить	drinking	0.4860	0.2919	1	1	0.9996	0.9996	drinking 0.486; water 0.137; eating 0.045; eating breakfast 0.044; a toddler 0.043
+pivo	пиво	beer	0.9025	0.8759	1	1	0.9999	0.9999	beer 0.902; a glass 0.015; drinking 0.007; shaking 0.005; a bar counter 0.005
+plakati	плакать	crying	0.7772	0.5854	1	1	0.9984	0.9952	crying 0.777; a toddler 0.059; a tear 0.022; a baby 0.009; a boy 0.008
+planina	гора	a mountain	0.8745	0.9087	1	1	0.9996	0.9999	a mountain 0.874; snow 0.032; a volcano 0.022; a cloud 0.010; a triangle 0.008
+platiti	платить	paying	0.0417	0.0481	2	2	0.9993	0.9996	a cashier 0.872; paying 0.042; spending 0.033; cash 0.015; selling 0.007
+plavuša	блондинка	a blonde woman	0.8235	0.8832	1	1	1.0000	1.0000	a blonde woman 0.823; a doll 0.069; a girl 0.012; a toddler 0.009; pajamas 0.005
+plaža	пляж	a beach	0.9505	0.9620	1	1	1.0000	1.0000	a beach 0.951; an ocean 0.013; sand 0.011; a parachute 0.003; a kiosk 0.003
+plesati	танцевать, плясать	dancing	0.0222	0.0181	10	12	0.9864	0.9952	playing 0.286; a concert 0.071; aerobics 0.070; a toddler 0.052; tickling 0.049
+plesač	танцор	a dancer	0.0035	0.0013	36	79	0.9039	0.5924	playing 0.303; jumping 0.063; a puppy 0.054; dancing 0.052; aerobics 0.042
+plivač	пловец	a swimmer	0.8651	0.8208	1	1	1.0000	0.9999	a swimmer 0.865; diving 0.095; a scuba diver 0.005; playing 0.004; exercising 0.002
+pljeskavica	плескавица (мясное блюдо)	a hamburger patty	0.9260	0.9239	1	1	1.0000	1.0000	a hamburger patty 0.926; a burger 0.043; a hamburger 0.012; a beefsteak 0.012; a sandwich 0.002
+pljusak	ливень, проливной дождь	a downpour	0.3634	0.5241	2	1	0.9991	1.0000	rain 0.575; a downpour 0.363; a cloud 0.034; a thunderstorm 0.011; a storm 0.006
+ploviti	плавать	sailing	0.0013	0.0013	47	49	0.9275	0.9176	a swimmer 0.485; diving 0.105; bathing 0.066; a toddler 0.048; an ocean 0.025
+podmornica	подводная лодка, подлодка	a submarine	0.9968	0.9952	1	1	1.0000	1.0000	a submarine 0.997; a periscope 0.001; a tank 0.000; a typhoon 0.000; cargo 0.000
+pokazati	показать	showing	0.1500	0.1768	1	1	0.9987	0.9987	showing 0.150; sketching 0.118; a film director 0.104; explaining 0.087; a pupil 0.052
+poklon	дар, подарок	a gift	0.9524	0.9646	1	1	0.9684	0.9979	a gift 0.952; a bow 0.014; a crate 0.005; spending 0.003; celebrating 0.001
+pokrivač	одеяло	a blanket	0.8686	0.8573	1	1	1.0000	1.0000	a blanket 0.869; a towel 0.095; a rag 0.015; wiping 0.003; a handkerchief 0.002
+policajac	полицейский	a policeman	0.7150	0.7499	1	1	0.9995	0.9994	a policeman 0.715; a policewoman 0.209; a bus conductor 0.028; a bodyguard 0.009; a gangster 0.005
+policajka	полицейская, женщина-полицейский	a policewoman	0.9429	0.9438	1	1	1.0000	1.0000	a policewoman 0.943; a policeman 0.040; a bus conductor 0.005; an engineer 0.002; a film director 0.001
+polje	поле	a field	0.2314	0.2056	2	2	1.0000	1.0000	grass 0.258; a field 0.231; wheat 0.071; growing 0.033; rice 0.033
+pomagati	помогать	helping	0.1048	0.1081	3	3	0.9972	0.9950	strolling 0.301; a walk 0.116; helping 0.105; caring for 0.100; walking 0.090
+pomorandža	апельсин	an orange	0.7198	0.8432	1	1	0.9999	1.0000	an orange 0.720; a peach 0.219; fruit 0.020; a plum 0.013; a melon 0.006
+pomračenje	затмение	an eclipse	0.9990	0.9987	1	1	1.0000	1.0000	an eclipse 0.999; a galaxy 0.001; an asteroid 0.000; a ray of light 0.000; night 0.000
+poplava	наводнение	a flood	0.0013	0.0014	82	81	0.7582	0.8475	a house 0.322; building 0.059; a garage 0.038; a room 0.036; a post office 0.034
+popravljati	улучшать	improving	0.0011	0.0026	10	11	0.2845	0.7520	a bicycle 0.833; a cyclist 0.070; an engineer 0.053; a driver 0.004; a garage 0.003
+porcelan	фарфор	porcelain	0.0099	0.0049	3	6	0.5473	0.6149	a vase 0.815; a flower 0.011; porcelain 0.010; glue 0.008; paint 0.007
+portret	портрет	a portrait	0.0017	0.0016	52	54	0.9583	0.9567	a blonde woman 0.149; a female student 0.114; a customer 0.086; a female teacher 0.083; a girl 0.058
+posetnica	визитная карточка, визитка	a business card	0.9164	0.8627	1	1	0.9999	0.9999	a business card 0.916; an antenna 0.014; a switch 0.006; an alarm 0.005; signing up 0.004
+potiljak	затылок	the back of the head	0.0226	0.0286	5	5	0.7266	0.3581	a headache 0.361; going down 0.268; a hairstyle 0.086; a back 0.051; the back of the head 0.023
+potpukovnik	подполковник	a lieutenant colonel	0.0776	0.0475	3	6	0.9897	0.9788	a bus conductor 0.208; a policeman 0.137; a lieutenant colonel 0.078; a film director 0.064; an engineer 0.061
+pozivati	приглашать	inviting	0.0488	0.0499	6	6	0.9460	0.9177	a hallway 0.180; going out 0.165; waving 0.127; a door handle 0.104; a delivery man 0.092
+pozorište	театр	a theater	0.9771	0.9697	1	1	1.0000	1.0000	a theater 0.977; a cinema 0.015; a movie 0.002; a museum 0.001; a library 0.001
+pošta	почта	a post office	0.7443	0.7693	1	1	0.9999	1.0000	a post office 0.744; a kiosk 0.021; an alarm 0.018; delivering 0.016; signing up 0.013
+poštar	почтальон	a postman	0.8665	0.7515	1	1	1.0000	1.0000	a postman 0.866; a delivery man 0.071; a post office 0.021; a bus conductor 0.013; a policeman 0.006
+požar	пожар	a fire	0.1342	0.1117	2	2	0.9974	0.9989	smoke 0.517; a fire 0.134; a house 0.083; an alarm 0.017; building 0.016
+prase	поросёнок	a piglet	0.4236	0.3532	1	1	0.9332	0.9672	a piglet 0.424; a pig 0.335; a pigsty 0.074; saving 0.031; spending 0.022
+predati	передавать	handing over	0.0275	0.0228	7	12	0.9613	0.9774	a gift 0.379; making happy 0.044; giving 0.037; showing 0.033; a delivery man 0.033
+predavanje	лекция	a lecture	0.4566	0.4224	1	1	0.9994	0.9994	a lecture 0.457; a teacher 0.103; explaining 0.067; waving 0.055; a film director 0.047
+prekidač	выключатель	a switch	0.9671	0.9467	1	1	0.9964	0.9956	a switch 0.967; a button 0.027; a square 0.001; an alarm 0.001; an elevator 0.000
+princeza	принцесса	a princess	0.4478	0.4434	1	1	0.9980	0.9976	a princess 0.448; a doll 0.314; a dress 0.025; a ballerina 0.021; playing 0.011
+prići	подойти, приблизиться; присоединиться, примкнуть	approaching	0.0006	0.0006	90	104	0.2274	0.3466	a walk 0.189; walking 0.181; strolling 0.181; a puppy 0.095; playing 0.060
+pričati	говорить, разговаривать, беседовать; рассказывать, повествовать	talking	0.7699	0.7540	1	1	0.9999	0.9999	talking 0.770; explaining 0.039; listening 0.033; asking 0.011; being silent 0.011
+prodavati	продавать	selling	0.0352	0.0414	5	5	0.9977	0.9979	a vegetable garden 0.311; a cashier 0.145; a shop 0.067; spending 0.036; selling 0.035
+prodavač	продавец	a salesman	0.0049	0.0082	16	14	0.9974	0.9953	a cashier 0.674; a bartender 0.070; a bar counter 0.030; a pharmacist 0.019; a kiosk 0.011
+prodavačica	продавщица	a saleswoman	0.0031	0.0036	6	8	0.9993	0.9991	a cashier 0.932; a pharmacist 0.010; an alarm clock 0.006; a female teacher 0.006; a bartender 0.004
+prodavnica	магазин	a shop	0.2008	0.2412	2	2	1.0000	1.0000	a kiosk 0.686; a shop 0.201; a cafe 0.037; a bookstore 0.033; a restaurant 0.013
+proliti	пролить	spilling	0.1618	0.1609	2	2	0.9968	0.9970	milk 0.565; spilling 0.162; yogurt 0.031; eating breakfast 0.024; a toddler 0.019
+proslavljati	чествовать	celebrating	0.6182	0.6355	1	1	0.9994	0.9997	celebrating 0.618; making happy 0.051; a cake 0.040; a toddler 0.030; playing 0.016
+prozor	окно	a window	0.9471	0.9211	1	1	0.9996	0.9992	a window 0.947; a ticket window 0.010; a room 0.008; a balcony 0.007; a building facade 0.003
+prst	палец	a finger	0.6879	0.7392	1	1	0.9532	0.9836	a finger 0.688; a thumb 0.045; showing 0.040; an arrow 0.039; a hand 0.029
+ptica	птица	a bird	0.1464	0.0670	3	2	0.9637	0.6454	a chick 0.157; a sparrow 0.149; a bird 0.146; a beak 0.034; playing 0.033
+puniti	наполнять	filling	0.0227	0.0218	10	7	0.9690	0.9801	wiping 0.163; caring for 0.055; water 0.046; playing 0.041; helping 0.036
+pupak	пуп, пупок	a navel	0.9383	0.9075	1	1	0.9813	0.9695	a navel 0.938; a stomach 0.007; a bikini 0.003; chewing 0.003; a thigh 0.002
+pustinja	пустыня	a desert	0.7078	0.8473	1	1	0.9998	0.9998	a desert 0.708; a cactus 0.256; an oasis 0.019; sand 0.009; a beach 0.001
+putnik	путник	a traveler	0.5896	0.4979	1	1	1.0000	0.9999	a traveler 0.590; a tourist 0.098; strolling 0.048; a walk 0.034; climbing 0.032
+puž	улитка	a snail	0.9550	0.9174	1	1	1.0000	1.0000	a snail 0.955; a mollusk 0.016; a caterpillar 0.003; a worm 0.002; a typhoon 0.001
+pčela	пчела	a bee	0.3456	0.4267	2	2	0.9993	0.9996	buzzing 0.560; a bee 0.346; a wasp 0.044; a fly 0.012; an insect 0.008
+pšenica	пшеница	wheat	0.7590	0.6671	1	1	0.9999	1.0000	wheat 0.759; rice 0.049; straw 0.044; a plant 0.025; flour 0.020
+radnica	работница	a female worker	0.0644	0.0472	5	5	0.9838	0.9425	a nurse 0.142; a doll 0.100; an engineer 0.088; pajamas 0.086; a female worker 0.064
+radnik	работник, рабочий, трудящийся	a worker	0.0040	0.0043	2	2	0.9911	0.9819	an engineer 0.982; a worker 0.004; a driver 0.002; a delivery man 0.001; a bus conductor 0.001
+raketa	ракета	a rocket	0.9778	0.9767	1	1	0.9999	1.0000	a rocket 0.978; a galaxy 0.007; a spark 0.002; a parachute 0.001; cargo 0.001
+rakun	енот, енот-полоскун	a raccoon	0.9927	0.9925	1	1	1.0000	1.0000	a raccoon 0.993; rustling 0.003; a tomcat 0.001; night 0.001; a badger 0.000
+rame	плечо	a shoulder	0.9376	0.9721	1	1	0.9998	0.9999	a shoulder 0.938; a back 0.044; a headache 0.003; an elbow 0.002; a muscle 0.001
+ranac	ранец	a backpack	0.9729	0.9661	1	1	1.0000	1.0000	a backpack 0.973; a bag 0.024; a pocket 0.001; a small handbag 0.000; carrying 0.000
+raskršće	перекрёсток	an intersection	0.8810	0.8389	1	1	1.0000	1.0000	an intersection 0.881; a road 0.117; a rail 0.000; an airport 0.000; a map 0.000
+rasti	расти	growing	0.4471	0.3991	1	1	0.9994	0.9992	growing 0.447; making happy 0.057; caring for 0.042; playing 0.038; improving 0.021
+računar	компьютер	a computer	0.8498	0.8160	1	1	0.9983	0.9988	a computer 0.850; a notebook 0.087; a monitor 0.023; a screen 0.012; signing up 0.003
+rebro	ребро	a rib	0.6757	0.7436	1	1	0.9914	0.9958	a rib 0.676; a skeleton 0.171; a spine 0.108; a bone 0.028; a shoulder 0.005
+reka	река	a river	0.5564	0.5438	1	1	1.0000	1.0000	a river 0.556; a bridge 0.231; a lake 0.056; a lagoon 0.027; a swamp 0.027
+reket	ракетка	a racket	0.9973	0.9980	1	1	1.0000	1.0000	a racket 0.997; a match 0.000; playing 0.000; putting 0.000; an oar 0.000
+repa	репа	a turnip	0.9306	0.8742	1	1	0.9999	0.9998	a turnip 0.931; a violet 0.010; an onion 0.009; a berry 0.006; a potato 0.004
+restoran	ресторан	a restaurant	0.0697	0.0792	4	4	0.9998	0.9999	a cafe 0.612; a kiosk 0.146; a shop 0.106; a restaurant 0.070; a bookstore 0.049
+revolver	револьвер	a revolver	0.9991	0.9991	1	1	1.0000	1.0000	a revolver 0.999; a gangster 0.000; a laser 0.000; a drill 0.000; a cannon 0.000
+rečnik	словарь	a dictionary	0.1226	0.0987	5	5	0.9992	0.9992	a notebook 0.289; an encyclopedia 0.288; a book 0.137; a magazine 0.130; a dictionary 0.123
+režiser	режиссёр	a film director	0.4145	0.2166	1	2	0.9995	0.9995	a film director 0.415; a reporter 0.283; being silent 0.061; shouting 0.053; calling 0.014
+riba	рыба	a fish	0.3738	0.2797	1	1	0.9918	0.9906	a fish 0.374; a cod 0.216; an ocean 0.169; a catfish 0.086; a shark 0.025
+ribar	рыбак	a fisherman	0.0467	0.0421	2	4	0.9863	0.9858	catching 0.165; a fisherman 0.047; playing 0.046; an engineer 0.034; pajamas 0.033
+ris	рысь	a lynx	0.5996	0.5508	1	1	0.9996	0.9992	a lynx 0.600; a tomcat 0.341; a raccoon 0.008; a cat 0.006; rustling 0.003
+riti	копать	digging	0.8936	0.8158	1	1	1.0000	1.0000	digging 0.894; playing 0.010; putting 0.010; sweeping 0.008; finding 0.008
+riža	рис	rice	0.6701	0.5177	1	1	0.9942	0.9970	rice 0.670; yogurt 0.060; lunch 0.034; ice cream 0.027; eating breakfast 0.024
+robot	робот	a robot	0.9734	0.9814	1	1	0.9997	1.0000	a robot 0.973; a galaxy 0.001; a customer 0.001; shaking 0.001; an engineer 0.001
+rog	рог	a horn	0.0362	0.0390	3	4	0.9988	0.9768	a claw 0.382; an elbow 0.126; a horn 0.036; a nose 0.033; a snout 0.029
+ronilac	аквалангист	a scuba diver	0.8006	0.7905	1	1	1.0000	1.0000	a scuba diver 0.801; diving 0.196; a swimmer 0.001; an engineer 0.001; a driver 0.000
+roniti	нырять	diving	0.5108	0.5572	1	1	1.0000	1.0000	diving 0.511; a scuba diver 0.428; a swimmer 0.040; playing 0.003; an ocean 0.001
+rosa	роса	dew	0.3429	0.2557	1	1	0.9997	0.9998	dew 0.343; leaves 0.165; a droplet 0.101; a drop 0.079; a plant 0.038
+rubin	рубин	a ruby	0.7944	0.5378	1	1	0.9970	0.9969	a ruby 0.794; a gemstone 0.186; a diamond 0.019; an asteroid 0.000; a spark 0.000
+rudnik	рудник, копь	a mine	0.4485	0.4150	2	2	1.0000	1.0000	a tunnel 0.544; a mine 0.448; a cave 0.001; a garage 0.001; a rail 0.001
+ruka	рука	a hand	0.2009	0.2376	2	2	0.8373	0.6928	a palm of the hand 0.652; a hand 0.201; a finger 0.053; a glove 0.038; waving 0.026
+rukavica	перчатка	a glove	0.9740	0.9797	1	1	0.9998	0.9998	a glove 0.974; an elbow 0.002; a finger 0.002; a sock 0.001; a hand 0.001
+rukovati	(~ се) здороваться за руку, пожимать руку (кому-л.); (~ се с) здороваться за руку (с кем-л.)	shaking hands	0.4984	0.5260	1	1	0.9992	0.9996	shaking hands 0.498; shaking 0.148; a hug 0.057; helping 0.041; touching 0.032
+ručak	обед	lunch	0.0856	0.0971	4	3	0.9982	0.9995	a roast 0.572; eating breakfast 0.115; dinner 0.098; lunch 0.086; breakfast 0.046
+ruža	роза	a rose	0.9077	0.8979	1	1	0.9993	0.9992	a rose 0.908; a flower 0.073; a tulip 0.011; a violet 0.001; an orchid 0.001
+sajam	ярмарка	a fair	0.0063	0.0079	5	6	0.9945	0.9972	a circus 0.773; a tent 0.155; a playground 0.016; a kiosk 0.015; a fair 0.006
+saksofon	саксофон	a saxophone	0.9805	0.9755	1	1	1.0000	1.0000	a saxophone 0.981; a clarinet 0.015; a periscope 0.000; playing 0.000; a musical note 0.000
+salama	салями	salami	0.2349	0.1056	2	2	0.9987	0.9992	a sausage 0.754; salami 0.235; meat 0.003; bacon 0.001; mustard 0.001
+salo	сало	lard	0.0015	0.0018	9	10	0.9950	0.9885	bacon 0.924; a beefsteak 0.031; meat 0.009; a roast 0.008; a sandwich 0.008
+samostan	монастырь	a monastery	0.0012	0.0005	46	59	0.9975	0.9973	a tower 0.326; a building 0.138; a fortress 0.099; building 0.084; a building facade 0.037
+samuraj	самурай	a samurai	0.9691	0.9639	1	1	0.9999	0.9999	a samurai 0.969; a kimono 0.010; a bodyguard 0.001; a robot 0.001; a champion 0.001
+sanduk	ящик	a crate	0.9864	0.9882	1	1	1.0000	1.0000	a crate 0.986; cargo 0.007; a chest 0.002; a drawer 0.001; a mine 0.001
+sapun	мыло	soap	0.9700	0.9753	1	1	0.9970	0.9986	soap 0.970; wiping 0.002; absorbing 0.002; a galaxy 0.001; a candy 0.001
+sauna	сауна	a sauna	0.7939	0.5185	1	1	0.9999	0.9999	a sauna 0.794; a house 0.042; a room 0.021; a garage 0.015; smoke 0.011
+sedalo	седло	a saddle	0.9955	0.9956	1	1	1.0000	1.0000	a saddle 0.996; spending 0.000; a pocket 0.000; a rail 0.000; a bag 0.000
+sedeti	сидеть	sitting	0.0934	0.1512	3	2	0.9962	0.9989	a pupil 0.382; a student 0.099; sitting 0.093; reading 0.048; a toddler 0.034
+sedlo	седло	a saddle	0.9968	0.9950	1	1	1.0000	1.0000	a saddle 0.997; spending 0.000; a pocket 0.000; a rail 0.000; a coat 0.000
+seljak	крестьянин	a peasant	0.0011	0.0006	126	169	0.9203	0.8441	a gardener 0.076; an engineer 0.060; straw 0.047; a biologist 0.041; a worker 0.039
+sendvič	сэндвич, бутерброд	a sandwich	0.9862	0.9854	1	1	1.0000	1.0000	a sandwich 0.986; a burger 0.008; a hamburger 0.003; lunch 0.002; a hamburger patty 0.000
+senf	горчица	mustard	0.2130	0.3547	2	2	0.9888	0.9908	glue 0.394; mustard 0.213; a sauce 0.164; a bottle 0.108; ketchup 0.053
+sestra	сестра	a sister	0.0012	0.0007	88	116	0.8209	0.8273	a customer 0.117; a doll 0.080; a female teacher 0.052; a female student 0.051; a violet 0.049
+sidro	якорь	an anchor	0.9885	0.9898	1	1	1.0000	1.0000	an anchor 0.989; a yacht 0.002; an ocean 0.001; a sail 0.001; a mast 0.001
+sin	сын	a son	0.0012	0.0013	107	104	0.5461	0.7893	a toddler 0.092; a boy 0.086; a teenager 0.080; pajamas 0.074; a customer 0.046
+sir	сыр	cheese	0.9782	0.9661	1	1	0.9971	0.9989	cheese 0.978; a laser 0.002; tofu 0.002; an asteroid 0.001; a sandwich 0.001
+sirće	уксус	vinegar	0.1102	0.0876	2	4	0.9937	0.9962	a bottle 0.462; vinegar 0.110; a sauce 0.098; perfume 0.094; oil 0.057
+sito	сито	a sieve	0.9994	0.9995	1	1	1.0000	0.9984	a sieve 0.999; a basket 0.000; a hoop 0.000; a frying pan 0.000; cooking 0.000
+sići	сойти, съехать; спуститься, слезть	going down	0.0266	0.0274	7	6	0.9923	0.9882	climbing 0.368; a toddler 0.094; getting up 0.051; a staircase 0.049; a boy 0.032
+skakati	прыгать	jumping	0.2766	0.2137	2	2	0.9995	0.9996	exercising 0.326; jumping 0.277; playing 0.115; a rope 0.049; aerobics 0.049
+skakavac	кузнечик; саранча	a grasshopper	0.7385	0.5758	1	1	1.0000	1.0000	a grasshopper 0.738; a cricket 0.253; an insect 0.003; a cockroach 0.002; a flea 0.001
+skelet	скелет	a skeleton	0.9642	0.9535	1	1	0.9988	0.9987	a skeleton 0.964; a zombie 0.005; a bone 0.003; a skull 0.003; rustling 0.002
+skupljati	копить, собирать	saving up	0.4477	0.4591	1	1	0.9998	0.9999	saving up 0.448; saving 0.440; spending 0.068; money 0.004; paying 0.004
+sladoled	мороженое	ice cream	0.9957	0.9949	1	1	0.9991	0.9935	ice cream 0.996; ice 0.002; a candy 0.000; yogurt 0.000; a cookie 0.000
+slama	солома	straw	0.0052	0.0181	21	7	0.7284	0.9160	a drum 0.236; cargo 0.122; a mine 0.086; a tank 0.078; a bucket 0.044
+slanina	солонина; бекон	bacon	0.9846	0.9768	1	1	1.0000	1.0000	bacon 0.985; a schnitzel 0.002; a sandwich 0.002; a hamburger patty 0.002; a beefsteak 0.001
+slati	посылать, отправлять, направлять	sending	0.1651	0.1338	2	3	0.9993	0.9993	a postman 0.221; sending 0.165; signing up 0.159; delivering 0.128; a post office 0.104
+slavina	водопроводный кран	a faucet	0.9878	0.9858	1	1	0.9992	0.9976	a faucet 0.988; water 0.004; a drop 0.002; a droplet 0.001; a water heater 0.001
+slavuj	соловей	a nightingale	0.0291	0.0106	4	7	0.9880	0.9740	a sparrow 0.650; a bird 0.118; a chick 0.029; a nightingale 0.029; a beak 0.025
+slikar	живописец	a painter	0.0119	0.0106	10	12	0.8343	0.8705	sketching 0.321; paint 0.183; playing 0.026; making happy 0.023; showing 0.017
+slon	слон	an elephant	0.4639	0.4210	1	1	0.9591	0.9700	an elephant 0.464; a jungle 0.083; rustling 0.025; playing 0.024; a movie 0.018
+sluga	слуга	a servant	0.0001	0.0001	205	251	0.1161	0.0420	a bartender 0.206; a cafe 0.186; tea 0.064; a restaurant 0.040; eating breakfast 0.036
+slušati	слушать	listening	0.2970	0.3301	1	1	0.9971	0.9986	listening 0.297; being silent 0.160; hearing 0.055; playing 0.043; buzzing 0.043
+smeh	смех	laughter	0.7782	0.6723	1	1	0.2278	0.2880	laughter 0.778; tickling 0.020; a tear 0.020; crying 0.015; making happy 0.012
+smokva	инжир	a fig	0.9013	0.8760	1	1	1.0000	0.9999	a fig 0.901; fruit 0.035; a plum 0.024; a melon 0.007; a berry 0.007
+smola	смола	resin	0.0010	0.0006	52	64	0.1221	0.2562	spilling 0.329; glue 0.218; a candy 0.048; a drop 0.047; dew 0.045
+sneg	снег	snow	0.5543	0.6493	1	1	0.9995	0.9999	snow 0.554; a snowstorm 0.445; a downpour 0.000; rain 0.000; ice 0.000
+sneško	снежный человек	a snowman	0.6124	0.6631	1	1	0.9993	0.9997	a snowman 0.612; snow 0.370; a snowstorm 0.005; frost 0.002; ice 0.001
+snimiti	снять	taking a picture	0.2685	0.2345	2	2	0.9999	0.9999	taking a photo 0.434; taking a picture 0.269; a photographer 0.122; a film director 0.112; a movie 0.018
+soba	комната	a room	0.9465	0.9426	1	1	0.9998	0.9999	a room 0.946; a bed 0.024; a dining room 0.005; a hallway 0.003; a wardrobe 0.003
+som	сом (рыба)	a catfish	0.9381	0.9397	1	1	0.9999	0.9997	a catfish 0.938; a cod 0.053; a shark 0.003; a fish 0.002; a salmon 0.001
+sos	соус	a sauce	0.8095	0.7144	1	1	0.9995	0.9998	a sauce 0.809; ketchup 0.186; soup 0.003; yogurt 0.000; mustard 0.000
+sova	сова	an owl	0.3208	0.3401	1	1	0.9968	0.9908	an owl 0.321; night 0.311; showing 0.022; a movie 0.013; sketching 0.013
+sočivo	чечевица	lentils	0.9359	0.9889	1	1	0.9999	1.0000	lentils 0.936; peas 0.035; a pearl 0.004; a potato 0.003; tofu 0.002
+spavati	спать	sleeping	0.2710	0.2069	2	2	0.9995	0.9996	snoring 0.595; sleeping 0.271; a bed 0.070; getting up 0.019; lying down 0.011
+splav	плот	a raft	0.1471	0.0939	1	2	0.9752	0.8239	a raft 0.147; a rail 0.130; cargo 0.080; a campfire 0.074; a lumberjack 0.064
+spomenik	памятник	a monument	0.0145	0.0433	14	4	0.9976	0.9971	a banker 0.120; a champion 0.070; a film director 0.069; a gangster 0.044; an engineer 0.039
+sportista	спортсмен	an athlete	0.0624	0.0556	3	3	0.9963	0.9970	a champion 0.542; a soccer player 0.063; an athlete 0.062; exercising 0.034; a swimmer 0.027
+spremati	приготовить	preparing	0.0006	0.0010	129	99	0.5612	0.8235	a backpack 0.241; a pupil 0.093; a student 0.055; a toddler 0.045; a teenager 0.035
+srce	сердце	a heart	0.9366	0.9309	1	1	0.7322	0.5400	a heart 0.937; a ruby 0.008; a balloon 0.007; loving 0.003; a spark 0.002
+srebro	серебро	silver	0.3235	0.3505	1	1	0.3563	0.2563	silver 0.324; a mine 0.167; spending 0.059; gold 0.044; a rail 0.033
+stablo	дерево	a tree	0.2861	0.3770	1	1	0.9965	0.9990	a tree 0.286; a forest 0.247; a bush 0.111; a park 0.104; growing 0.039
+stajati	стоять	standing	0.0006	0.0018	120	66	0.7179	0.9030	a toddler 0.273; a boy 0.134; a teenager 0.109; a pupil 0.069; a soccer player 0.029
+starac	старик, старец	an old man	0.0690	0.0655	2	2	0.9925	0.9907	a grandfather 0.435; an old man 0.069; a film director 0.049; a bus conductor 0.031; strolling 0.023
+starica	старая (пожилая) женщина, старушка, старуха, бабушка	an old woman	0.0247	0.0146	6	9	0.9828	0.9545	a grandmother 0.294; a nanny 0.173; a female teacher 0.033; a nurse 0.028; a customer 0.026
+stavljati	класть	putting	0.0024	0.0033	23	24	0.1942	0.7612	a glass 0.653; water 0.064; spilling 0.056; handing over 0.024; drinking 0.016
+stena	скала, утёс	a rock	0.1696	0.1860	2	2	0.9999	0.9999	a mountain 0.398; a rock 0.170; a canyon 0.060; an island 0.046; an asteroid 0.041
+stepenište	лестница	a staircase	0.8224	0.8017	1	1	0.9941	0.9957	a staircase 0.822; a rail 0.038; climbing 0.017; a wardrobe 0.011; a chair 0.008
+sto	стол	a table	0.9652	0.9703	1	1	0.9956	0.9984	a table 0.965; a dining room 0.022; a picnic 0.005; a blanket 0.004; a chair 0.000
+stolar	столяр	a carpenter	0.0161	0.0143	8	9	0.9535	0.9454	a lumberjack 0.302; an engineer 0.240; a worker 0.068; playing 0.029; making happy 0.027
+stolica	стул	a chair	0.7912	0.8351	1	1	0.9997	0.9989	a chair 0.791; an armchair 0.206; a dining room 0.001; a table 0.000; a wardrobe 0.000
+stomak	живот, желудок	a stomach	0.0606	0.0898	3	3	0.5102	0.7861	a navel 0.609; pajamas 0.079; a stomach 0.061; a blouse 0.019; a t-shirt 0.018
+strašilo	пугало	a scarecrow	0.7840	0.6314	1	1	1.0000	0.9998	a scarecrow 0.784; autumn 0.148; straw 0.009; a robot 0.005; a doll 0.002
+strela	стрела	an arrow	0.5219	0.6668	1	1	0.9999	1.0000	an arrow 0.522; a match 0.133; a bow 0.083; hunting 0.023; a spark 0.016
+strelac	лучник, стрелок из лука	an archer	0.2295	0.1717	2	2	0.9998	0.9996	a bow 0.492; an archer 0.229; hunting 0.069; playing 0.033; rustling 0.016
+student	студент	a student	0.1481	0.1428	2	2	0.9985	0.9992	a pupil 0.385; a student 0.148; reading 0.068; a teenager 0.036; a boy 0.030
+studentkinja	студентка	a female student	0.3849	0.3783	1	1	0.9999	0.9999	a female student 0.385; a pupil 0.219; a female teacher 0.093; a student 0.062; reading 0.028
+suknja	юбка	a skirt	0.9815	0.9808	1	1	1.0000	1.0000	a skirt 0.982; a dress 0.002; a wardrobe 0.001; a parachute 0.001; a jacket 0.001
+sunce	Солнце	the sun	0.5705	0.4287	1	1	0.9986	0.9952	the sun 0.570; an eclipse 0.162; a galaxy 0.038; a cloud 0.026; a spark 0.021
+supa	суп	soup	0.9811	0.9786	1	1	1.0000	1.0000	soup 0.981; a sauce 0.003; porridge 0.003; cooking 0.002; lunch 0.002
+suprug	муж	a husband	0.0049	0.0048	46	47	0.8836	0.9404	a film director 0.108; a customer 0.065; showing 0.040; an actor 0.032; an engineer 0.031
+sused	сосед	a neighbor	0.0252	0.0119	6	14	0.9971	0.9912	waving 0.285; a fence 0.037; showing 0.033; a film director 0.030; a driver 0.028
+suza	слеза	a tear	0.5259	0.4325	1	1	0.9991	0.9988	a tear 0.526; an eye 0.228; an eclipse 0.055; a headache 0.048; looking 0.011
+sušiti	сушить	drying	0.0457	0.0513	5	4	0.9957	0.9916	pajamas 0.190; tickling 0.129; wiping 0.056; a toddler 0.050; drying 0.046
+sveska	блокнот	a notebook	0.9364	0.9667	1	1	0.9980	0.9999	a notebook 0.936; a calendar 0.026; a magazine 0.015; an album 0.005; a book 0.002
+svetiljka	лампа	a lamp	0.1185	0.1273	3	3	0.0079	0.1140	a spark 0.194; thinking 0.173; a lamp 0.118; a ray of light 0.077; improving 0.022
+svetionik	маяк	a lighthouse	0.8521	0.7963	1	1	1.0000	0.9999	a lighthouse 0.852; a tower 0.086; an ocean 0.006; a mast 0.006; cargo 0.005
+sveća	свеча (осветительное приспособление)	a candle	0.9656	0.9621	1	1	0.9849	0.9941	a candle 0.966; a spark 0.012; glue 0.002; smoke 0.001; a torch 0.001
+sveštenik	священник	a priest	0.0038	0.0028	64	79	0.9499	0.9482	a doll 0.121; a conductor 0.043; a film director 0.037; a teenager 0.035; a neighbor 0.030
+svinja	свинья	a pig	0.3414	0.3462	2	2	0.9780	0.9794	a piglet 0.497; a pig 0.341; a pigsty 0.049; a hamster 0.028; a snout 0.017
+svinjac	свинарник, хлев, свинарня	a pigsty	0.5405	0.5003	1	1	0.9985	0.9945	a pigsty 0.541; a piglet 0.175; a pig 0.109; a crate 0.049; a hamster 0.017
+tajfun	тайфун	a typhoon	0.3842	0.3595	2	2	1.0000	1.0000	a tornado 0.488; a typhoon 0.384; a storm 0.104; a thunderstorm 0.014; wind 0.007
+tamjan	ладан	incense	0.0000	0.0000	446	352	0.2345	0.3532	soup 0.275; smoke 0.251; cooking 0.115; a cauldron 0.099; a roast 0.030
+tanjir	тарелка	a plate	0.7165	0.7559	1	1	0.9497	0.0477	a plate 0.717; an eclipse 0.088; a button 0.026; a galaxy 0.025; a hamburger patty 0.024
+tavan	чердак	an attic	0.0612	0.0270	5	7	0.9985	0.9921	a garage 0.235; a room 0.205; a house 0.115; a shop 0.111; an attic 0.061
+tele	телёнок	a calf	0.0491	0.0491	3	3	0.9934	0.9909	a cow 0.778; beef 0.064; a calf 0.049; a freckle 0.005; a beefsteak 0.005
+telefon	телефон	a telephone	0.7640	0.8554	1	1	0.9782	0.9974	a telephone 0.764; calling 0.228; signing up 0.001; an alarm 0.001; shaking 0.001
+teleskop	телескоп	a telescope	0.9914	0.9920	1	1	1.0000	1.0000	a telescope 0.991; a periscope 0.006; a galaxy 0.001; a laser 0.001; binoculars 0.000
+televizija	телевидение	television	0.4097	0.4587	2	2	0.9998	1.0000	a television set 0.531; television 0.410; a monitor 0.015; a movie 0.014; a screen 0.006
+televizor	телевизор	a television set	0.7214	0.6867	1	1	0.9995	0.9998	a television set 0.721; television 0.236; a monitor 0.026; a screen 0.007; an antenna 0.004
+telohranitelj	телохранитель	a bodyguard	0.7548	0.7204	1	1	0.9995	0.9997	a bodyguard 0.755; a gangster 0.088; a film director 0.053; a bus conductor 0.019; a reporter 0.010
+tenk	танк	a tank	0.9958	0.9945	1	1	1.0000	1.0000	a tank 0.996; a cannon 0.001; an engine 0.000; playing 0.000; cargo 0.000
+tepih	ковёр	a carpet	0.7767	0.8226	1	1	1.0000	1.0000	a carpet 0.777; a trump card 0.079; a blanket 0.037; a magazine 0.014; a business card 0.013
+termometar	термометр	a thermometer	0.9934	0.9937	1	1	0.9999	0.9999	a thermometer 0.993; a screwdriver 0.001; a water heater 0.001; an alarm 0.000; improving 0.000
+tetovaža	татуировка	a tattoo	0.7945	0.8074	1	1	0.9992	0.9996	a tattoo 0.794; an anchor 0.163; a fist 0.015; a hand 0.002; a claw 0.002
+tiganj	сковородка	a frying pan	0.9966	0.9979	1	1	1.0000	1.0000	a frying pan 0.997; cooking 0.001; a sauce 0.000; a kitchen 0.000; a spoon 0.000
+tigar	тигр	a tiger	0.5938	0.5631	1	1	0.9984	0.9975	a tiger 0.594; a tomcat 0.123; a hamster 0.025; rustling 0.015; a movie 0.009
+tinejdžer	подросток, тинейджер	a teenager	0.0856	0.0995	1	1	0.9957	0.9973	a teenager 0.086; listening 0.073; playing 0.050; pajamas 0.038; a film director 0.037
+tofu	тофу	tofu	0.8881	0.6976	1	1	1.0000	0.9999	tofu 0.888; soap 0.025; cheese 0.018; butter 0.015; yogurt 0.012
+top	пушка	a cannon	0.9961	0.9961	1	1	1.0000	1.0000	a cannon 0.996; a telescope 0.001; a tank 0.001; a laser 0.001; a mine 0.000
+toranj	башня	a tower	0.9435	0.9246	1	1	1.0000	1.0000	a tower 0.944; a fortress 0.037; an arena 0.003; improving 0.001; rustling 0.001
+torba	сумка	a bag	0.1596	0.1002	2	2	0.9999	1.0000	a small handbag 0.833; a bag 0.160; a backpack 0.002; a pocket 0.002; spending 0.000
+torbica	сумочка	a small handbag	0.8583	0.7535	1	1	0.9998	0.9997	a small handbag 0.858; a bag 0.132; a pocket 0.005; a backpack 0.001; spending 0.001
+tornado	смерч	a tornado	0.6589	0.6508	1	1	1.0000	1.0000	a tornado 0.659; a typhoon 0.251; a storm 0.063; a whirlpool 0.011; a thunderstorm 0.008
+torta	торт	a cake	0.9469	0.9394	1	1	0.9995	0.9996	a cake 0.947; a candy 0.011; a sour cherry 0.008; ice cream 0.007; a cookie 0.004
+tovar	груз	cargo	0.2811	0.2812	2	2	0.9952	0.9963	a crate 0.347; cargo 0.281; a cube 0.122; delivering 0.080; a delivery man 0.011
+trajekt	паром	a ferry	0.0920	0.0611	2	3	0.9999	0.9998	a yacht 0.714; a ferry 0.092; cargo 0.070; a steamboat 0.055; a small boat 0.016
+traktor	трактор	a tractor	0.9825	0.9741	1	1	1.0000	1.0000	a tractor 0.982; a truck 0.008; an engine 0.003; a car 0.001; a driver 0.001
+trava	трава	grass	0.1174	0.2624	5	2	0.9980	0.9997	a cactus 0.227; a plant 0.171; a cucumber 0.156; a bush 0.140; grass 0.117
+travnjak	газон	a lawn	0.3990	0.3432	2	2	0.9999	1.0000	grass 0.444; a lawn 0.399; a meadow 0.035; a field 0.022; a bush 0.016
+tražiti	искать	searching	0.5661	0.6465	1	1	0.9998	0.9999	searching 0.566; finding 0.327; looking 0.040; a biologist 0.007; showing 0.006
+trepavica	ресница	an eyelash	0.3637	0.4809	2	1	0.9979	0.9987	an eye 0.520; an eyelash 0.364; an eyebrow 0.039; looking 0.019; an eclipse 0.011
+tresti	трясти	shaking	0.0911	0.0786	1	1	0.9797	0.9898	shaking 0.091; a delivery man 0.065; glue 0.050; eating breakfast 0.046; a toddler 0.035
+trg	площадь (городская); рынок	a town square	0.7146	0.5752	1	1	1.0000	1.0000	a town square 0.715; a park 0.089; a playground 0.052; building 0.027; a building 0.015
+trgovac	торговец	a merchant	0.0000	0.0000	360	373	0.0352	0.0340	a kiosk 0.453; a shop 0.335; a cafe 0.085; a bar counter 0.016; a bookstore 0.016
+trkač	бегун	a runner	0.4824	0.3423	1	2	0.9963	0.9985	a runner 0.482; exercising 0.269; aerobics 0.050; walking 0.039; a walk 0.022
+tron	трон	a throne	0.0001	0.0001	3	3	0.4221	0.3260	an armchair 0.952; a chair 0.047; a throne 0.000; a room 0.000; a wardrobe 0.000
+trougao	треугольник	a triangle	0.8035	0.9067	1	1	0.9995	0.9999	a triangle 0.803; a gemstone 0.023; an asteroid 0.019; a candy 0.013; a droplet 0.010
+trošiti	расходовать	spending	0.0682	0.0736	3	3	0.9990	0.9993	saving up 0.448; saving 0.440; spending 0.068; money 0.004; paying 0.004
+trpezarija	столовая	a dining room	0.9514	0.9312	1	1	0.9999	0.9997	a dining room 0.951; a table 0.038; dinner 0.006; a restaurant 0.002; lunch 0.001
+trska	тростник	reeds	0.2342	0.1358	2	2	1.0000	1.0000	grass 0.465; reeds 0.234; a plant 0.123; straw 0.044; a field 0.023
+tunel	тоннель	a tunnel	0.9874	0.9840	1	1	1.0000	1.0000	a tunnel 0.987; a road 0.010; a garage 0.000; a mountain 0.000; a mine 0.000
+turist	турист	a tourist	0.0573	0.0494	5	5	0.9976	0.9947	a photographer 0.237; taking a photo 0.218; a traveler 0.187; taking a picture 0.131; a tourist 0.057
+tvrđava	крепость	a fortress	0.2432	0.2061	2	2	1.0000	1.0000	a tower 0.608; a fortress 0.243; an arena 0.020; a mine 0.010; improving 0.009
+udica	рыболовный крючок	a fishing hook	0.9986	0.9989	1	1	1.0000	1.0000	a fishing hook 0.999; a loop 0.000; catching 0.000; cargo 0.000; an anchor 0.000
+udovica	вдова	a widow	0.0041	0.0036	29	37	0.9432	0.9359	crying 0.554; a doll 0.061; a nanny 0.033; a tear 0.029; a toddler 0.011
+ugalj	уголь	coal	0.0350	0.0300	4	4	0.9960	0.9971	a campfire 0.661; a fire 0.162; a spark 0.079; coal 0.035; smoke 0.023
+ujesti	кусать	biting	0.0038	0.0027	46	65	0.8627	0.8436	an apple 0.290; a pupil 0.067; a toddler 0.032; playing 0.031; a student 0.027
+ulaziti	входить; въезжать	entering	0.0031	0.0034	38	36	0.6993	0.8268	going out 0.271; a hallway 0.122; a house 0.082; a neighbor 0.079; a room 0.040
+uličica	улочка, переулок	a small alley	0.6444	0.4438	1	1	1.0000	0.9999	a small alley 0.644; building 0.058; a road 0.044; a hallway 0.041; a building 0.028
+ulje	масло (жидкое растительное или минеральное)	oil	0.6191	0.5566	1	1	0.9992	0.9996	oil 0.619; a sauce 0.081; a bottle 0.063; vinegar 0.050; crude oil 0.049
+umak	соус	a sauce	0.8663	0.7615	1	1	0.9998	0.9999	a sauce 0.866; ketchup 0.128; soup 0.003; yogurt 0.001; mustard 0.000
+univerzitet	университет	a university	0.4885	0.4172	1	1	1.0000	1.0000	a university 0.489; a library 0.284; a building facade 0.052; a building 0.049; a school 0.033
+unuk	внук	a grandson	0.0007	0.0007	126	130	0.7479	0.7774	a toddler 0.174; a boy 0.127; pajamas 0.056; a teenager 0.051; playing 0.035
+unuka	внучка	a granddaughter	0.0079	0.0070	10	14	0.9492	0.9435	a doll 0.564; a toddler 0.074; a girl 0.061; pajamas 0.045; playing 0.019
+upisati	регистрировать	signing up	0.2163	0.1915	1	1	0.9991	0.9997	signing up 0.216; sketching 0.060; writing 0.043; a reporter 0.040; showing 0.037
+upravljač	руль, рулевое колесо	a steering wheel	0.9012	0.9694	1	1	1.0000	1.0000	a steering wheel 0.901; a driver 0.098; a car 0.000; an engine 0.000; a button 0.000
+usisivač	пылесос	a vacuum cleaner	0.9980	0.9975	1	1	1.0000	1.0000	a vacuum cleaner 0.998; sweeping 0.001; wiping 0.000; spending 0.000; a broom 0.000
+usna	губа	a lip	0.9324	0.9550	1	1	0.9881	0.9925	a lip 0.932; a mouth 0.065; a cheek 0.001; licking 0.001; chewing 0.000
+usta	уста, уста	a mouth	0.2143	0.1587	2	2	0.8965	0.9596	a lip 0.772; a mouth 0.214; a cheek 0.004; chewing 0.003; licking 0.001
+ustajati	вставать	getting up	0.8027	0.8063	1	1	0.9999	0.9999	getting up 0.803; a bed 0.063; pajamas 0.059; snoring 0.017; tickling 0.006
+uzeti	взять	taking	0.0019	0.0020	85	94	0.7898	0.8339	an apple 0.199; a toddler 0.045; a boy 0.045; autumn 0.028; a pupil 0.025
+učenik	ученик, школьник	a pupil	0.3971	0.3455	1	1	0.9994	0.9996	a pupil 0.397; a student 0.103; a toddler 0.061; a boy 0.049; a teenager 0.042
+učitelj	учитель	a teacher	0.4946	0.5221	1	1	0.9999	1.0000	a teacher 0.495; a film director 0.076; a lecture 0.066; a bus conductor 0.055; explaining 0.049
+učiteljica	учительница	a female teacher	0.7311	0.7579	1	1	1.0000	1.0000	a female teacher 0.731; a teacher 0.158; a lecture 0.012; explaining 0.009; a female student 0.008
+uže	верёвка	a rope	0.6166	0.5606	1	1	0.9996	0.9931	a rope 0.617; a twine 0.135; a thread 0.089; a loop 0.030; an intestine 0.017
+vaga	весы; вес	a scale	0.9908	0.9917	1	1	0.9983	0.9998	a scale 0.991; choosing 0.001; costing 0.001; absorbing 0.001; shaking 0.000
+val	волна	a wave	0.6838	0.7267	1	1	0.9999	1.0000	a wave 0.684; a tsunami 0.154; an ocean 0.142; a typhoon 0.007; water 0.002
+varnica	искра	a spark	0.0846	0.0990	3	3	0.9995	1.0000	a campfire 0.731; a fire 0.170; a spark 0.085; smoke 0.004; a roast 0.001
+vatra	костёр, огонь	a campfire	0.0459	0.0391	3	3	0.9787	0.9295	a fire 0.455; a spark 0.450; a campfire 0.046; smoke 0.011; a torch 0.005
+vatrogasac	пожарный, пожарник	a firefighter	0.9701	0.9437	1	1	0.9999	0.9993	a firefighter 0.970; an engineer 0.015; a lumberjack 0.001; a delivery man 0.001; smoke 0.001
+vaza	ваза	a vase	0.0696	0.0987	2	2	0.9844	0.8833	a flower 0.613; a vase 0.070; a plant 0.064; a violet 0.037; growing 0.013
+venac	венок	a wreath	0.9547	0.9596	1	1	0.9999	0.9998	a wreath 0.955; leaves 0.006; a flower 0.006; a bracelet 0.005; grass 0.002
+vepar	кабан, вепрь, дикая свинья	a wild boar	0.3014	0.2172	1	1	0.9964	0.9937	a wild boar 0.301; hunting 0.187; a snout 0.117; a pig 0.057; rustling 0.041
+veranda	веранда	a veranda	0.6217	0.5942	1	1	1.0000	1.0000	a veranda 0.622; a balcony 0.330; a kiosk 0.012; a dining room 0.010; a cafe 0.005
+veslo	весло	an oar	0.9544	0.9569	1	1	1.0000	1.0000	an oar 0.954; a spoon 0.012; a raft 0.009; a racket 0.003; a crowbar 0.001
+vetar	ветер	wind	0.8094	0.5764	1	1	1.0000	1.0000	wind 0.809; a typhoon 0.088; a cloud 0.021; a storm 0.019; a tornado 0.011
+veverica	белка	a squirrel	0.8221	0.7261	1	1	0.9997	0.9997	a squirrel 0.822; a hamster 0.044; autumn 0.016; rustling 0.007; a raccoon 0.006
+večera	ужин	dinner	0.0714	0.0576	5	5	0.9973	0.9989	eating breakfast 0.204; a table 0.160; night 0.124; a dining room 0.106; dinner 0.071
+vežbati	тренироваться	exercising	0.5684	0.6245	1	1	0.9996	0.9998	exercising 0.568; aerobics 0.097; playing 0.049; lifting 0.048; a toddler 0.042
+vidra	выдра	an otter	0.8905	0.8791	1	1	1.0000	0.9999	an otter 0.891; a beaver 0.049; a hamster 0.024; a mole 0.014; a weasel 0.009
+vikati	кричать	shouting	0.2048	0.1575	1	2	0.9943	0.9949	shouting 0.205; a toddler 0.131; being silent 0.066; a boy 0.055; waving 0.039
+viljuška	вилка	a fork	0.9963	0.9969	1	1	0.9999	1.0000	a fork 0.996; a spoon 0.001; eating 0.001; eating breakfast 0.000; dinner 0.000
+vino	вино	wine	0.2397	0.1834	2	3	0.9895	0.9863	champagne 0.251; wine 0.240; a bottle 0.238; a glass 0.082; a bar counter 0.062
+vinograd	виноградник	a vineyard	0.8081	0.5103	1	1	0.9998	0.9999	a vineyard 0.808; blueberries 0.052; grapes 0.033; fruit 0.022; a vegetable garden 0.018
+violina	скрипка	a violin	0.9242	0.9199	1	1	0.9956	0.9985	a violin 0.924; a guitar 0.028; a piano 0.010; a clarinet 0.006; a concert 0.005
+vir	водоворот	a whirlpool	0.8232	0.7754	1	1	1.0000	1.0000	a whirlpool 0.823; a wave 0.047; a galaxy 0.039; a typhoon 0.034; an ocean 0.015
+vitez	рыцарь, всадник	a knight	0.1129	0.1117	1	1	0.8234	0.9516	a knight 0.113; a champion 0.099; a bodyguard 0.061; a fencer 0.051; holding 0.042
+višnja	вишня	a sour cherry	0.9801	0.9765	1	1	1.0000	1.0000	a sour cherry 0.980; a berry 0.012; fruit 0.004; a plum 0.002; a peach 0.001
+vlak	поезд	a train	0.5735	0.5584	1	1	1.0000	1.0000	a train 0.573; a locomotive 0.221; an engine 0.179; a rail 0.020; cargo 0.003
+voda	вода	water	0.1141	0.0473	2	2	0.9850	0.9881	a glass 0.827; water 0.114; a cup 0.014; glasses 0.007; dew 0.007
+vodopad	водопад	a waterfall	0.8591	0.8229	1	1	1.0000	1.0000	a waterfall 0.859; a lake 0.029; a river 0.021; a park 0.019; a lagoon 0.010
+vojnik	солдат	a soldier	0.2116	0.2547	1	1	0.9551	0.9826	a soldier 0.212; marching 0.131; a lieutenant colonel 0.057; an engineer 0.036; a policeman 0.030
+volan	руль, рулевое колесо	a steering wheel	0.9265	0.9842	1	1	1.0000	1.0000	a steering wheel 0.927; a driver 0.073; a car 0.000; an engine 0.000; a button 0.000
+voleti	любить	loving	0.0833	0.0706	3	2	0.9808	0.9870	a hug 0.188; a puppy 0.105; loving 0.083; playing 0.055; a toddler 0.053
+votka	водка	vodka	0.0605	0.0238	2	7	0.5007	0.3810	a bottle 0.746; vodka 0.061; vinegar 0.042; shampoo 0.027; glue 0.026
+voz	поезд	a train	0.4713	0.4420	1	1	1.0000	1.0000	a train 0.471; an engine 0.286; a locomotive 0.214; a rail 0.021; cargo 0.003
+vozač	водитель	a driver	0.9719	0.9540	1	1	1.0000	1.0000	a driver 0.972; a bus conductor 0.013; a delivery man 0.006; an engineer 0.002; a steering wheel 0.001
+voće	фрукты, плоды	fruit	0.7167	0.7010	1	1	0.9998	0.9998	fruit 0.717; a basket 0.098; a peach 0.021; an apple 0.015; a plum 0.014
+vrabac	воробей	a sparrow	0.9850	0.9836	1	1	0.9998	0.9997	a sparrow 0.985; a bird 0.007; a beak 0.001; a chick 0.001; a nightingale 0.001
+vrana	ворона	a crow	0.8479	0.8490	1	1	0.9993	0.9996	a crow 0.848; a raven 0.055; a sparrow 0.020; a beak 0.016; a bird 0.006
+vrat	шея	a neck	0.0012	0.0012	21	18	0.5368	0.6513	a giraffe 0.858; going down 0.033; tickling 0.008; showing 0.006; playing 0.004
+vrt	сад	a garden	0.5381	0.5184	1	1	1.0000	1.0000	a garden 0.538; a park 0.176; a lawn 0.148; a fence 0.033; a vegetable garden 0.020
+vrtić	детский сад	a kindergarten	0.0104	0.0101	11	12	0.9656	0.9786	a house 0.568; a room 0.042; a garage 0.040; a building 0.038; building 0.036
+vrtlar	садовник	a gardener	0.3463	0.2570	1	1	0.9975	0.9961	a gardener 0.346; an engineer 0.070; a biologist 0.027; a worker 0.024; a toddler 0.024
+vuk	волк	a wolf	0.2061	0.2476	2	2	0.9963	0.9960	a werewolf 0.441; a wolf 0.206; a raccoon 0.046; a puppy 0.045; a fox 0.039
+vukodlak	оборотень	a werewolf	0.8811	0.8633	1	1	0.9997	0.9995	a werewolf 0.881; night 0.053; a wolf 0.012; an eclipse 0.007; a tomcat 0.006
+vulkan	вулкан	a volcano	0.5537	0.4806	1	1	0.9999	1.0000	a volcano 0.554; lava 0.128; a spark 0.109; a campfire 0.079; a fire 0.037
+zagrljaj	объятие	a hug	0.9141	0.8203	1	1	0.9999	0.9998	a hug 0.914; loving 0.012; shaking 0.011; caring for 0.011; making happy 0.011
+zahvalnica	благодарность	a certificate of appreciation	0.9827	0.9776	1	1	1.0000	1.0000	a certificate of appreciation 0.983; a business card 0.003; a magazine 0.001; a passport 0.001; a banknote 0.001
+zaliv	бухта	a bay	0.0119	0.0149	6	6	1.0000	1.0000	a beach 0.441; an ocean 0.210; a yacht 0.209; a sail 0.053; sailing 0.038
+zamka	петля	a loop	0.0021	0.0033	47	42	0.2415	0.2364	cheese 0.471; a mouse 0.115; a mine 0.040; a trump card 0.023; a rat 0.015
+zaručnik	жених	a groom	0.0636	0.0554	3	3	0.9809	0.9902	a film director 0.283; a movie 0.093; a groom 0.064; an actor 0.045; a salesman 0.032
+zastava	флаг	a flag	0.9940	0.9979	1	1	1.0000	1.0000	a flag 0.994; an antenna 0.000; a sail 0.000; a periscope 0.000; a mast 0.000
+zatvarati	закрывать	closing	0.0155	0.0141	14	16	0.8536	0.9173	a door handle 0.173; going out 0.169; a hallway 0.037; a toddler 0.036; a neighbor 0.033
+zebra	зебра	a zebra	0.9347	0.9174	1	1	0.9998	0.9998	a zebra 0.935; playing 0.006; a jungle 0.003; glue 0.003; rustling 0.002
+zec	заяц	a rabbit	0.5282	0.4458	1	1	0.9892	0.9758	a rabbit 0.528; rustling 0.041; snow 0.031; a hamster 0.018; night 0.014
+zet	зять	a son-in-law	0.0001	0.0001	331	366	0.1225	0.2061	a film director 0.267; a groom 0.091; a salesman 0.038; an actor 0.037; a bus conductor 0.034
+zgrada	здание, строение	a building	0.0898	0.1015	3	4	0.9984	0.9986	a battery 0.399; a hotel 0.091; a building 0.090; an elevator 0.082; building 0.071
+zid	стена	a wall	0.3080	0.2092	2	2	0.9852	0.9856	a brick 0.383; a wall 0.308; a switch 0.023; a square 0.016; a tunnel 0.015
+zlato	золото	gold	0.0709	0.1002	3	3	0.8088	0.9092	spending 0.294; cash 0.207; gold 0.071; money 0.055; a mine 0.053
+zmija	змея	a snake	0.6672	0.6873	1	1	0.9973	0.9970	a snake 0.667; a cobra 0.142; rustling 0.049; a worm 0.012; shaking 0.009
+zombi	зомби	a zombie	0.9747	0.9843	1	1	0.9998	0.9999	a zombie 0.975; a robot 0.002; spending 0.001; a galaxy 0.001; rustling 0.001
+zraka	луч (света)	a ray of light	0.2442	0.1163	1	2	0.9045	0.9443	a ray of light 0.244; a cloud 0.208; a downpour 0.084; a thunderstorm 0.052; rain 0.043
+zub	зуб	a tooth	0.8315	0.7873	1	1	0.7860	0.9700	a tooth 0.831; chewing 0.043; filling 0.020; a mouth 0.014; a root 0.014
+zubar	зубной врач, стоматолог, дантист	a dentist	0.8321	0.7742	1	1	0.9993	0.9981	a dentist 0.832; a clinic 0.031; a doctor 0.020; a pediatrician 0.014; chewing 0.013
+zujati	жужжать	buzzing	0.8672	0.8546	1	1	0.9997	0.9998	buzzing 0.867; a bee 0.030; a wasp 0.020; a fly 0.011; honey 0.006
+zvati	звать, называть; звонить	calling	0.4450	0.5615	1	1	0.9988	0.9996	calling 0.445; taking a photo 0.081; taking a picture 0.034; a toddler 0.033; a customer 0.031
+zvezda	звезда	a star	0.9197	0.9729	1	1	0.9902	0.9853	a star 0.920; a galaxy 0.058; an asteroid 0.004; a spark 0.003; a balloon 0.001
+zviždati	свистеть	whistling	0.0104	0.0068	12	17	0.9711	0.9665	playing 0.572; a clarinet 0.039; a concert 0.027; a conductor 0.023; buzzing 0.022
+zvonce	колокольчик	a small bell	0.3863	0.3050	1	2	0.9814	0.9863	a small bell 0.386; a bell 0.299; an alarm 0.269; an alarm clock 0.024; a loop 0.002
+zvono	колокол	a bell	0.2919	0.2184	3	3	0.9686	0.9754	an alarm 0.354; a small bell 0.305; a bell 0.292; an alarm clock 0.029; a loop 0.001
+ćerka	дочь	a daughter	0.0029	0.0029	29	28	0.8619	0.8853	a doll 0.497; a girl 0.085; a toddler 0.065; pajamas 0.039; playing 0.031
+ćup	кувшин, горшок	a jug	0.1938	0.1321	2	2	0.9989	0.9980	a vase 0.268; a jug 0.194; a pitcher 0.094; a cauldron 0.079; a bucket 0.049
+ćutati	молчать	being silent	0.7765	0.7291	1	1	0.9995	0.9996	being silent 0.776; a toddler 0.022; showing 0.019; a boy 0.017; a film director 0.010
+čaj	чай	tea	0.9026	0.8541	1	1	0.9668	0.9825	tea 0.903; a cafe 0.029; a cup 0.023; breakfast 0.006; smoke 0.004
+čarapa	чулок	a sock	0.9928	0.9907	1	1	1.0000	1.0000	a sock 0.993; footwear 0.002; a leg 0.001; an ankle 0.001; pajamas 0.001
+čarobnjak	маг, волшебник, чародей	a wizard	0.9113	0.8989	1	1	1.0000	1.0000	a wizard 0.911; a magician 0.080; a film director 0.001; night 0.000; an actor 0.000
+časopis	газета; журнал; периодическое издание	a magazine	0.9928	0.9870	1	1	1.0000	1.0000	a magazine 0.993; a telephone 0.001; a notebook 0.001; an encyclopedia 0.001; a printer 0.000
+čaša	стакан; чаша, кубок	a glass	0.9607	0.9688	1	1	0.9997	0.9995	a glass 0.961; a cup 0.012; water 0.009; glasses 0.004; yogurt 0.002
+čekati	ждать	waiting	0.0709	0.0435	2	6	0.9860	0.9716	a boy 0.100; waiting 0.071; a teenager 0.062; a toddler 0.058; showing 0.056
+čekić	молот, молоток	a hammer	0.9676	0.9559	1	1	1.0000	1.0000	a hammer 0.968; a screwdriver 0.009; a drill 0.007; a crowbar 0.002; a mine 0.002
+čelo	лоб, чело	a forehead	0.0032	0.0047	36	34	0.3993	0.6121	going down 0.314; a baby 0.114; a toddler 0.053; an arrow 0.042; tickling 0.022
+četkica	щётка	a brush	0.9171	0.8700	1	1	0.8939	0.9825	a brush 0.917; a broom 0.012; a comb 0.009; biting 0.003; sweeping 0.003
+češalj	расчёска	a comb	0.9543	0.9443	1	1	0.9990	0.9993	a comb 0.954; a brush 0.027; a hairstyle 0.007; hair 0.005; a wig 0.001
+čitati	читать	reading	0.9750	0.9726	1	1	1.0000	1.0000	reading 0.975; a bookstore 0.003; a magazine 0.002; a book 0.002; an encyclopedia 0.002
+čokolada	шоколад	chocolate	0.8795	0.8758	1	1	0.9814	0.9767	chocolate 0.879; a candy 0.056; a cookie 0.007; a crate 0.002; chewing 0.002
+čovek	человек	a man	0.0009	0.0014	119	83	0.6765	0.8553	a film director 0.144; an engineer 0.118; a teenager 0.052; a customer 0.044; a bus conductor 0.040
+čuti	слышать; чуять, чувствовать запах	hearing	0.0004	0.0030	75	20	0.5638	0.8907	waving 0.808; a toddler 0.024; a boy 0.016; showing 0.009; a teenager 0.008
+đumbir	имбирь	ginger	0.9946	0.9902	1	1	1.0000	0.9991	ginger 0.995; mustard 0.001; a root 0.000; a carrot 0.000; a cucumber 0.000
+šaka	кисть руки; горсть, пригоршня	a hand	0.0118	0.0098	3	3	0.8561	0.8690	a fist 0.910; a finger 0.035; a hand 0.012; a thumb 0.009; a glove 0.006
+šakal	шакал	a jackal	0.0044	0.0044	6	5	0.7963	0.8084	a fox 0.824; a coyote 0.092; a raccoon 0.006; rustling 0.005; a freckle 0.005
+šal	шаль; шарф	a scarf	0.9916	0.9958	1	1	1.0000	1.0000	a scarf 0.992; a loop 0.002; a blanket 0.001; a handkerchief 0.001; a rag 0.000
+šalter	окошко, кассовое окно	a ticket window	0.0184	0.0225	2	2	0.9989	0.9996	a kiosk 0.946; a ticket window 0.018; a bar counter 0.014; a shop 0.011; a cashier 0.003
+šampanjac	шампанское	champagne	0.9626	0.9790	1	1	1.0000	1.0000	champagne 0.963; a bottle 0.026; celebrating 0.003; perfume 0.001; beer 0.001
+šampion	чемпион	a champion	0.7087	0.5973	1	1	0.9984	0.9989	a champion 0.709; celebrating 0.075; showing 0.015; improving 0.013; a soccer player 0.010
+šampon	шампунь	shampoo	0.6281	0.5942	1	1	0.9993	0.9983	shampoo 0.628; a bottle 0.111; perfume 0.107; soap 0.073; glue 0.036
+šank	стойка (прилавок)	a bar counter	0.9980	0.9982	1	1	1.0000	1.0000	a bar counter 0.998; a bartender 0.001; a cafe 0.000; a restaurant 0.000; a kiosk 0.000
+šapa	лапа	a paw	0.6488	0.7616	1	1	0.9718	0.9962	a paw 0.649; a claw 0.309; tickling 0.006; a puppy 0.002; kicking 0.001
+šaputati	шептать; подсказывать	whispering	0.1079	0.0765	4	4	0.9985	0.9960	being silent 0.250; talking 0.208; listening 0.151; whispering 0.108; tickling 0.018
+šargarepa	морковь	a carrot	0.9890	0.9850	1	1	1.0000	1.0000	a carrot 0.989; a turnip 0.003; celery 0.001; fruit 0.001; peas 0.001
+šator	палатка	a tent	0.9979	0.9981	1	1	1.0000	1.0000	a tent 0.998; a raft 0.000; a parachute 0.000; a kiosk 0.000; a campfire 0.000
+šetati	гулять	strolling	0.1813	0.1354	1	1	0.9964	0.9944	strolling 0.181; a walk 0.163; walking 0.142; a toddler 0.081; a puppy 0.049
+šetnja	прогулка	a walk	0.0342	0.0214	9	14	0.9798	0.9809	making happy 0.130; strolling 0.102; loving 0.059; playing 0.052; going out 0.049
+šećer	сахар	sugar	0.9823	0.9624	1	1	0.9997	0.9990	sugar 0.982; yogurt 0.004; flour 0.002; snow 0.001; sand 0.001
+šešir	шляпа	a hat	0.9949	0.9947	1	1	0.9999	0.9999	a hat 0.995; a hood 0.001; a driver 0.000; a mine 0.000; a magazine 0.000
+šibica	спичка	a match	0.9732	0.9737	1	1	0.9999	1.0000	a match 0.973; a spark 0.012; a periscope 0.002; a drawer 0.002; an ashtray 0.001
+šija	шея	a neck	0.0011	0.0009	15	22	0.3438	0.1945	a giraffe 0.893; going down 0.029; tickling 0.008; showing 0.005; a bow 0.003
+šimpanza	шимпанзе	a chimpanzee	0.4506	0.3661	2	2	0.9951	0.9904	a monkey 0.460; a chimpanzee 0.451; a gorilla 0.031; a jungle 0.007; a banana 0.002
+šina	рельс	a rail	0.9991	0.9986	1	1	1.0000	1.0000	a rail 0.999; a train 0.000; a locomotive 0.000; an engine 0.000; cargo 0.000
+šiti	шить	sewing	0.9011	0.9062	1	1	0.9999	0.9999	sewing 0.901; a tailor 0.072; pajamas 0.004; an engineer 0.002; a thread 0.001
+šišmiš	летучая мышь	a bat	0.9539	0.9665	1	1	0.9984	0.9952	a bat 0.954; a violet 0.026; night 0.003; buzzing 0.001; autumn 0.001
+škare	ножницы	scissors	0.9959	0.9977	1	1	0.9998	0.9998	scissors 0.996; sewing 0.000; a knife 0.000; glue 0.000; a laser 0.000
+škola	школа	a school	0.4454	0.4404	1	1	1.0000	1.0000	a school 0.445; a university 0.237; a building 0.071; a library 0.051; building 0.048
+škorpion	скорпион	a scorpion	0.8661	0.8576	1	1	0.9999	1.0000	a scorpion 0.866; a spider 0.026; a claw 0.011; an insect 0.011; a flea 0.010
+šljiva	слива	a plum	0.9948	0.9908	1	1	1.0000	1.0000	a plum 0.995; blueberries 0.002; a berry 0.001; a sour cherry 0.001; fruit 0.001
+šnicla	шницель	a schnitzel	0.8769	0.7818	1	1	0.9994	0.9943	a schnitzel 0.877; a cookie 0.043; a cod 0.015; a candy 0.011; a beefsteak 0.004
+šolja	чашка	a cup	0.2465	0.2901	2	1	0.7510	0.7080	a cafe 0.262; a cup 0.246; tea 0.200; smoke 0.040; a glass 0.030
+špageti	спагетти	spaghetti	0.8532	0.8880	1	1	1.0000	1.0000	spaghetti 0.853; pasta 0.134; eating breakfast 0.002; a sauce 0.002; lunch 0.001
+štakor	крыса	a rat	0.3459	0.3368	2	2	0.9999	0.9999	a mouse 0.556; a rat 0.346; a hamster 0.076; rustling 0.005; a mole 0.003
+štampač	принтер	a printer	0.9939	0.9913	1	1	0.9995	0.9998	a printer 0.994; a laser 0.001; copying 0.001; a business card 0.001; an armchair 0.000
+štedeti	копить, собирать	saving	0.4053	0.4310	2	2	0.9994	0.9999	saving up 0.457; saving 0.405; spending 0.088; money 0.005; paying 0.004
+štene	щенок	a puppy	0.9693	0.9695	1	1	0.9998	0.9998	a puppy 0.969; a dog 0.024; a bulldog 0.000; a snout 0.000; playing 0.000
+šuma	лес	a forest	0.5082	0.4372	1	2	0.9999	1.0000	a forest 0.508; a park 0.453; a jungle 0.010; a playground 0.006; a road 0.006
+šunka	ветчина, окорок	ham	0.0000	0.0000	323	321	0.2454	0.2202	a roast 0.744; meat 0.085; a beefsteak 0.033; a schnitzel 0.017; a thigh 0.013
+šutirati	ударить/ударять (по мячу)	kicking	0.0308	0.0278	3	3	0.9986	0.9992	soccer 0.537; a soccer player 0.419; kicking 0.031; playing 0.009; a ball 0.000
+šuškati	шуршать, шелестеть; болтать, шушукаться	rustling	0.0023	0.0015	25	46	0.9678	0.9575	autumn 0.460; walking 0.098; a walk 0.097; strolling 0.081; a toddler 0.054
+žaba	жаба	a toad	0.3118	0.2542	2	2	0.9935	0.9711	a frog 0.549; a toad 0.312; a swamp 0.006; fog 0.006; a freckle 0.004
+žabac	лягушка	a frog	0.4792	0.5257	1	1	0.9963	0.9945	a frog 0.479; a toad 0.452; a swamp 0.008; fog 0.003; a jungle 0.003
+žbun	куст	a bush	0.4280	0.4360	1	1	0.9998	0.9999	a bush 0.428; a tree 0.266; a forest 0.085; an oak tree 0.046; a plant 0.040
+žena	жена	a wife	0.0001	0.0001	257	264	0.4375	0.5242	a doll 0.408; a girl 0.077; a toddler 0.042; pajamas 0.035; a female student 0.032
+žirafa	жираф	a giraffe	0.9512	0.9639	1	1	0.9982	0.9975	a giraffe 0.951; playing 0.004; showing 0.002; making happy 0.002; a jungle 0.001
+žuriti	спешить; торопить	hurrying	0.3315	0.2404	1	1	0.9940	0.9963	hurrying 0.331; a runner 0.100; rushing 0.089; exercising 0.057; playing 0.026
+žvakati	жевать	chewing	0.0699	0.0591	4	4	0.9899	0.9908	a sandwich 0.335; eating breakfast 0.286; eating 0.085; chewing 0.070; lunch 0.017

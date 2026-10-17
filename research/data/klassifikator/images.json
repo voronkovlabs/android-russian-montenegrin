@@ -1,0 +1,3894 @@
+[
+ {
+  "lemma": "admiral",
+  "class": 0
+ },
+ {
+  "lemma": "adut",
+  "class": 1
+ },
+ {
+  "lemma": "aerobik",
+  "class": 2
+ },
+ {
+  "lemma": "aerodrom",
+  "class": 3
+ },
+ {
+  "lemma": "ajkula",
+  "class": 4
+ },
+ {
+  "lemma": "akumulator",
+  "class": 5
+ },
+ {
+  "lemma": "alarm",
+  "class": 6
+ },
+ {
+  "lemma": "albatros",
+  "class": 7
+ },
+ {
+  "lemma": "album",
+  "class": 8
+ },
+ {
+  "lemma": "alga",
+  "class": 9
+ },
+ {
+  "lemma": "alhemičar",
+  "class": 10
+ },
+ {
+  "lemma": "aligator",
+  "class": 11
+ },
+ {
+  "lemma": "alva",
+  "class": 12
+ },
+ {
+  "lemma": "ananas",
+  "class": 13
+ },
+ {
+  "lemma": "antena",
+  "class": 14
+ },
+ {
+  "lemma": "antilopa",
+  "class": 15
+ },
+ {
+  "lemma": "anđeo",
+  "class": 16
+ },
+ {
+  "lemma": "apoteka",
+  "class": 17
+ },
+ {
+  "lemma": "apotekar",
+  "class": 18
+ },
+ {
+  "lemma": "apsorbovati",
+  "class": 19
+ },
+ {
+  "lemma": "ara",
+  "class": 20
+ },
+ {
+  "lemma": "arena",
+  "class": 21
+ },
+ {
+  "lemma": "arhitekt",
+  "class": 22
+ },
+ {
+  "lemma": "arhitekta",
+  "class": 22
+ },
+ {
+  "lemma": "asteroid",
+  "class": 23
+ },
+ {
+  "lemma": "atom",
+  "class": 24
+ },
+ {
+  "lemma": "auto",
+  "class": 25
+ },
+ {
+  "lemma": "autobus",
+  "class": 26
+ },
+ {
+  "lemma": "automobil",
+  "class": 25
+ },
+ {
+  "lemma": "avion",
+  "class": 27
+ },
+ {
+  "lemma": "avokado",
+  "class": 28
+ },
+ {
+  "lemma": "baba",
+  "class": 29
+ },
+ {
+  "lemma": "babica",
+  "class": 30
+ },
+ {
+  "lemma": "bacati",
+  "class": 31
+ },
+ {
+  "lemma": "baka",
+  "class": 29
+ },
+ {
+  "lemma": "bakalar",
+  "class": 32
+ },
+ {
+  "lemma": "baklja",
+  "class": 33
+ },
+ {
+  "lemma": "balerina",
+  "class": 34
+ },
+ {
+  "lemma": "balet",
+  "class": 35
+ },
+ {
+  "lemma": "balkon",
+  "class": 36
+ },
+ {
+  "lemma": "balon",
+  "class": 37
+ },
+ {
+  "lemma": "bambus",
+  "class": 38
+ },
+ {
+  "lemma": "banana",
+  "class": 39
+ },
+ {
+  "lemma": "bankar",
+  "class": 40
+ },
+ {
+  "lemma": "barka",
+  "class": 41
+ },
+ {
+  "lemma": "barmen",
+  "class": 42
+ },
+ {
+  "lemma": "baterija",
+  "class": 43
+ },
+ {
+  "lemma": "bašta",
+  "class": 44
+ },
+ {
+  "lemma": "beba",
+  "class": 45
+ },
+ {
+  "lemma": "bedro",
+  "class": 46
+ },
+ {
+  "lemma": "bejzbol",
+  "class": 47
+ },
+ {
+  "lemma": "biblija",
+  "class": 48
+ },
+ {
+  "lemma": "biblioteka",
+  "class": 49
+ },
+ {
+  "lemma": "bibliotekar",
+  "class": 50
+ },
+ {
+  "lemma": "bicikl",
+  "class": 51
+ },
+ {
+  "lemma": "biciklist",
+  "class": 52
+ },
+ {
+  "lemma": "biftek",
+  "class": 53
+ },
+ {
+  "lemma": "bik",
+  "class": 54
+ },
+ {
+  "lemma": "bikini",
+  "class": 55
+ },
+ {
+  "lemma": "bilijar",
+  "class": 56
+ },
+ {
+  "lemma": "biljka",
+  "class": 57
+ },
+ {
+  "lemma": "biolog",
+  "class": 58
+ },
+ {
+  "lemma": "bioskop",
+  "class": 59
+ },
+ {
+  "lemma": "biser",
+  "class": 60
+ },
+ {
+  "lemma": "biskup",
+  "class": 61
+ },
+ {
+  "lemma": "blagajnik",
+  "class": 62
+ },
+ {
+  "lemma": "blizanac",
+  "class": 63
+ },
+ {
+  "lemma": "bluza",
+  "class": 64
+ },
+ {
+  "lemma": "bobica",
+  "class": 65
+ },
+ {
+  "lemma": "boca",
+  "class": 66
+ },
+ {
+  "lemma": "bodež",
+  "class": 67
+ },
+ {
+  "lemma": "bodlja",
+  "class": 68
+ },
+ {
+  "lemma": "bojler",
+  "class": 69
+ },
+ {
+  "lemma": "bokal",
+  "class": 70
+ },
+ {
+  "lemma": "bokser",
+  "class": 71
+ },
+ {
+  "lemma": "bolnica",
+  "class": 72
+ },
+ {
+  "lemma": "bolničarka",
+  "class": 73
+ },
+ {
+  "lemma": "bombona",
+  "class": 74
+ },
+ {
+  "lemma": "borovnica",
+  "class": 75
+ },
+ {
+  "lemma": "brada",
+  "class": 76
+ },
+ {
+  "lemma": "brat",
+  "class": 77
+ },
+ {
+  "lemma": "brašno",
+  "class": 78
+ },
+ {
+  "lemma": "brdo",
+  "class": 79
+ },
+ {
+  "lemma": "breskva",
+  "class": 80
+ },
+ {
+  "lemma": "brijati",
+  "class": 81
+ },
+ {
+  "lemma": "brisati",
+  "class": 82
+ },
+ {
+  "lemma": "brk",
+  "class": 83
+ },
+ {
+  "lemma": "brod",
+  "class": 84
+ },
+ {
+  "lemma": "brodić",
+  "class": 85
+ },
+ {
+  "lemma": "brojati",
+  "class": 86
+ },
+ {
+  "lemma": "broš",
+  "class": 87
+ },
+ {
+  "lemma": "bubanj",
+  "class": 88
+ },
+ {
+  "lemma": "bubašvaba",
+  "class": 89
+ },
+ {
+  "lemma": "bubnjar",
+  "class": 90
+ },
+ {
+  "lemma": "bubreg",
+  "class": 91
+ },
+ {
+  "lemma": "budilnik",
+  "class": 92
+ },
+ {
+  "lemma": "buldog",
+  "class": 93
+ },
+ {
+  "lemma": "bunar",
+  "class": 94
+ },
+ {
+  "lemma": "bunda",
+  "class": 95
+ },
+ {
+  "lemma": "bundeva",
+  "class": 96
+ },
+ {
+  "lemma": "bura",
+  "class": 97
+ },
+ {
+  "lemma": "burger",
+  "class": 98
+ },
+ {
+  "lemma": "buva",
+  "class": 99
+ },
+ {
+  "lemma": "bušilica",
+  "class": 100
+ },
+ {
+  "lemma": "carica",
+  "class": 101
+ },
+ {
+  "lemma": "celer",
+  "class": 102
+ },
+ {
+  "lemma": "cesta",
+  "class": 103
+ },
+ {
+  "lemma": "cigla",
+  "class": 104
+ },
+ {
+  "lemma": "cimet",
+  "class": 105
+ },
+ {
+  "lemma": "cirkus",
+  "class": 106
+ },
+ {
+  "lemma": "crevo",
+  "class": 107
+ },
+ {
+  "lemma": "crkva",
+  "class": 108
+ },
+ {
+  "lemma": "crv",
+  "class": 109
+ },
+ {
+  "lemma": "cunami",
+  "class": 110
+ },
+ {
+  "lemma": "cvijet",
+  "class": 111
+ },
+ {
+  "lemma": "cvrčak",
+  "class": 112
+ },
+ {
+  "lemma": "dabar",
+  "class": 113
+ },
+ {
+  "lemma": "dadilja",
+  "class": 114
+ },
+ {
+  "lemma": "dati",
+  "class": 115
+ },
+ {
+  "lemma": "deda",
+  "class": 116
+ },
+ {
+  "lemma": "dekan",
+  "class": 117
+ },
+ {
+  "lemma": "delfin",
+  "class": 118
+ },
+ {
+  "lemma": "deliti",
+  "class": 119
+ },
+ {
+  "lemma": "desnica",
+  "class": 120
+ },
+ {
+  "lemma": "devojka",
+  "class": 121
+ },
+ {
+  "lemma": "dečak",
+  "class": 122
+ },
+ {
+  "lemma": "dijamant",
+  "class": 123
+ },
+ {
+  "lemma": "dim",
+  "class": 124
+ },
+ {
+  "lemma": "dinamit",
+  "class": 125
+ },
+ {
+  "lemma": "dinja",
+  "class": 126
+ },
+ {
+  "lemma": "dinosaurus",
+  "class": 127
+ },
+ {
+  "lemma": "diplomat",
+  "class": 128
+ },
+ {
+  "lemma": "dirigent",
+  "class": 129
+ },
+ {
+  "lemma": "disati",
+  "class": 130
+ },
+ {
+  "lemma": "dizalo",
+  "class": 131
+ },
+ {
+  "lemma": "dizati",
+  "class": 132
+ },
+ {
+  "lemma": "dlan",
+  "class": 133
+ },
+ {
+  "lemma": "dodati",
+  "class": 134
+ },
+ {
+  "lemma": "dodirivati",
+  "class": 135
+ },
+ {
+  "lemma": "dolina",
+  "class": 136
+ },
+ {
+  "lemma": "domaćica",
+  "class": 137
+ },
+ {
+  "lemma": "dopisnik",
+  "class": 138
+ },
+ {
+  "lemma": "doručak",
+  "class": 139
+ },
+ {
+  "lemma": "doručkovati",
+  "class": 140
+ },
+ {
+  "lemma": "dostavljati",
+  "class": 141
+ },
+ {
+  "lemma": "dostavljač",
+  "class": 142
+ },
+ {
+  "lemma": "dragulj",
+  "class": 143
+ },
+ {
+  "lemma": "drvo",
+  "class": 144
+ },
+ {
+  "lemma": "drvoseča",
+  "class": 145
+ },
+ {
+  "lemma": "držati",
+  "class": 146
+ },
+ {
+  "lemma": "dugme",
+  "class": 147
+ },
+ {
+  "lemma": "dvogled",
+  "class": 148
+ },
+ {
+  "lemma": "džamija",
+  "class": 149
+ },
+ {
+  "lemma": "džep",
+  "class": 150
+ },
+ {
+  "lemma": "džungla",
+  "class": 151
+ },
+ {
+  "lemma": "ekran",
+  "class": 152
+ },
+ {
+  "lemma": "ekvator",
+  "class": 153
+ },
+ {
+  "lemma": "elektrana",
+  "class": 154
+ },
+ {
+  "lemma": "enciklopedija",
+  "class": 155
+ },
+ {
+  "lemma": "fabrika",
+  "class": 156
+ },
+ {
+  "lemma": "farba",
+  "class": 157
+ },
+ {
+  "lemma": "fasada",
+  "class": 158
+ },
+ {
+  "lemma": "film",
+  "class": 159
+ },
+ {
+  "lemma": "fioka",
+  "class": 160
+ },
+ {
+  "lemma": "flamingo",
+  "class": 161
+ },
+ {
+  "lemma": "flauta",
+  "class": 162
+ },
+ {
+  "lemma": "foka",
+  "class": 163
+ },
+ {
+  "lemma": "fontana",
+  "class": 164
+ },
+ {
+  "lemma": "fotelja",
+  "class": 165
+ },
+ {
+  "lemma": "fotograf",
+  "class": 166
+ },
+ {
+  "lemma": "fotografija",
+  "class": 167
+ },
+ {
+  "lemma": "fotografisati",
+  "class": 168
+ },
+ {
+  "lemma": "frizura",
+  "class": 169
+ },
+ {
+  "lemma": "frižider",
+  "class": 170
+ },
+ {
+  "lemma": "fudbal",
+  "class": 171
+ },
+ {
+  "lemma": "fudbaler",
+  "class": 172
+ },
+ {
+  "lemma": "galaksija",
+  "class": 173
+ },
+ {
+  "lemma": "galeb",
+  "class": 174
+ },
+ {
+  "lemma": "gangster",
+  "class": 175
+ },
+ {
+  "lemma": "garaža",
+  "class": 176
+ },
+ {
+  "lemma": "gavran",
+  "class": 177
+ },
+ {
+  "lemma": "gitara",
+  "class": 178
+ },
+ {
+  "lemma": "glava",
+  "class": 179
+ },
+ {
+  "lemma": "glavobolja",
+  "class": 180
+ },
+ {
+  "lemma": "gledati",
+  "class": 181
+ },
+ {
+  "lemma": "gležanj",
+  "class": 182
+ },
+ {
+  "lemma": "gljiva",
+  "class": 183
+ },
+ {
+  "lemma": "globus",
+  "class": 184
+ },
+ {
+  "lemma": "glumac",
+  "class": 185
+ },
+ {
+  "lemma": "glumica",
+  "class": 186
+ },
+ {
+  "lemma": "golicati",
+  "class": 187
+ },
+ {
+  "lemma": "golub",
+  "class": 188
+ },
+ {
+  "lemma": "golubica",
+  "class": 189
+ },
+ {
+  "lemma": "gong",
+  "class": 190
+ },
+ {
+  "lemma": "gorila",
+  "class": 191
+ },
+ {
+  "lemma": "gotovina",
+  "class": 192
+ },
+ {
+  "lemma": "govedina",
+  "class": 193
+ },
+ {
+  "lemma": "graditi",
+  "class": 194
+ },
+ {
+  "lemma": "gradonačelnik",
+  "class": 195
+ },
+ {
+  "lemma": "gramofon",
+  "class": 196
+ },
+ {
+  "lemma": "grašak",
+  "class": 197
+ },
+ {
+  "lemma": "grb",
+  "class": 198
+ },
+ {
+  "lemma": "grlo",
+  "class": 199
+ },
+ {
+  "lemma": "grm",
+  "class": 200
+ },
+ {
+  "lemma": "grmljavina",
+  "class": 201
+ },
+ {
+  "lemma": "grob",
+  "class": 202
+ },
+ {
+  "lemma": "groblje",
+  "class": 203
+ },
+ {
+  "lemma": "grof",
+  "class": 204
+ },
+ {
+  "lemma": "grožđe",
+  "class": 205
+ },
+ {
+  "lemma": "gubica",
+  "class": 206
+ },
+ {
+  "lemma": "gusar",
+  "class": 207
+ },
+ {
+  "lemma": "gusenica",
+  "class": 208
+ },
+ {
+  "lemma": "guska",
+  "class": 209
+ },
+ {
+  "lemma": "gutati",
+  "class": 210
+ },
+ {
+  "lemma": "gušter",
+  "class": 211
+ },
+ {
+  "lemma": "haljina",
+  "class": 212
+ },
+ {
+  "lemma": "hamburger",
+  "class": 213
+ },
+ {
+  "lemma": "harfa",
+  "class": 214
+ },
+ {
+  "lemma": "harmonika",
+  "class": 215
+ },
+ {
+  "lemma": "helikopter",
+  "class": 216
+ },
+ {
+  "lemma": "hemičar",
+  "class": 217
+ },
+ {
+  "lemma": "hijena",
+  "class": 218
+ },
+ {
+  "lemma": "hirurg",
+  "class": 219
+ },
+ {
+  "lemma": "hladnjak",
+  "class": 170
+ },
+ {
+  "lemma": "hlače",
+  "class": 220
+ },
+ {
+  "lemma": "hleb",
+  "class": 221
+ },
+ {
+  "lemma": "hobotnica",
+  "class": 222
+ },
+ {
+  "lemma": "hodnik",
+  "class": 223
+ },
+ {
+  "lemma": "hor",
+  "class": 224
+ },
+ {
+  "lemma": "hotel",
+  "class": 225
+ },
+ {
+  "lemma": "hram",
+  "class": 226
+ },
+ {
+  "lemma": "hrast",
+  "class": 227
+ },
+ {
+  "lemma": "hrkati",
+  "class": 228
+ },
+ {
+  "lemma": "hrčak",
+  "class": 229
+ },
+ {
+  "lemma": "hvatati",
+  "class": 230
+ },
+ {
+  "lemma": "igla",
+  "class": 231
+ },
+ {
+  "lemma": "igralište",
+  "class": 232
+ },
+ {
+  "lemma": "igrati",
+  "class": 233
+ },
+ {
+  "lemma": "ikona",
+  "class": 234
+ },
+ {
+  "lemma": "imam",
+  "class": 235
+ },
+ {
+  "lemma": "insekt",
+  "class": 236
+ },
+ {
+  "lemma": "inženjer",
+  "class": 237
+ },
+ {
+  "lemma": "iskra",
+  "class": 238
+ },
+ {
+  "lemma": "ispravljati",
+  "class": 239
+ },
+ {
+  "lemma": "izlaziti",
+  "class": 240
+ },
+ {
+  "lemma": "ići",
+  "class": 241
+ },
+ {
+  "lemma": "jabuka",
+  "class": 242
+ },
+ {
+  "lemma": "jagnje",
+  "class": 243
+ },
+ {
+  "lemma": "jaguar",
+  "class": 244
+ },
+ {
+  "lemma": "jahač",
+  "class": 245
+ },
+ {
+  "lemma": "jahta",
+  "class": 246
+ },
+ {
+  "lemma": "jaje",
+  "class": 247
+ },
+ {
+  "lemma": "jakna",
+  "class": 248
+ },
+ {
+  "lemma": "jarac",
+  "class": 249
+ },
+ {
+  "lemma": "jarbol",
+  "class": 250
+ },
+ {
+  "lemma": "jasmin",
+  "class": 251
+ },
+ {
+  "lemma": "jastog",
+  "class": 252
+ },
+ {
+  "lemma": "jastreb",
+  "class": 253
+ },
+ {
+  "lemma": "jastuk",
+  "class": 254
+ },
+ {
+  "lemma": "jazavac",
+  "class": 255
+ },
+ {
+  "lemma": "jednorog",
+  "class": 256
+ },
+ {
+  "lemma": "jedro",
+  "class": 257
+ },
+ {
+  "lemma": "jegulja",
+  "class": 258
+ },
+ {
+  "lemma": "jelen",
+  "class": 259
+ },
+ {
+  "lemma": "jesen",
+  "class": 260
+ },
+ {
+  "lemma": "jesti",
+  "class": 261
+ },
+ {
+  "lemma": "jetra",
+  "class": 262
+ },
+ {
+  "lemma": "jezerce",
+  "class": 263
+ },
+ {
+  "lemma": "jezero",
+  "class": 264
+ },
+ {
+  "lemma": "jogurt",
+  "class": 265
+ },
+ {
+  "lemma": "juriti",
+  "class": 266
+ },
+ {
+  "lemma": "kafana",
+  "class": 267
+ },
+ {
+  "lemma": "kaktus",
+  "class": 268
+ },
+ {
+  "lemma": "kalendar",
+  "class": 269
+ },
+ {
+  "lemma": "kameleon",
+  "class": 270
+ },
+ {
+  "lemma": "kamen",
+  "class": 271
+ },
+ {
+  "lemma": "kamila",
+  "class": 272
+ },
+ {
+  "lemma": "kamin",
+  "class": 273
+ },
+ {
+  "lemma": "kamion",
+  "class": 274
+ },
+ {
+  "lemma": "kanap",
+  "class": 275
+ },
+ {
+  "lemma": "kandža",
+  "class": 276
+ },
+ {
+  "lemma": "kanjon",
+  "class": 277
+ },
+ {
+  "lemma": "kanta",
+  "class": 278
+ },
+ {
+  "lemma": "kap",
+  "class": 279
+ },
+ {
+  "lemma": "kapljica",
+  "class": 280
+ },
+ {
+  "lemma": "kapuljača",
+  "class": 281
+ },
+ {
+  "lemma": "kaput",
+  "class": 282
+ },
+ {
+  "lemma": "karavan",
+  "class": 283
+ },
+ {
+  "lemma": "katanac",
+  "class": 284
+ },
+ {
+  "lemma": "kavana",
+  "class": 267
+ },
+ {
+  "lemma": "kaša",
+  "class": 285
+ },
+ {
+  "lemma": "kašika",
+  "class": 286
+ },
+ {
+  "lemma": "kašljati",
+  "class": 287
+ },
+ {
+  "lemma": "keks",
+  "class": 288
+ },
+ {
+  "lemma": "kečap",
+  "class": 289
+ },
+ {
+  "lemma": "kimono",
+  "class": 290
+ },
+ {
+  "lemma": "kiosk",
+  "class": 291
+ },
+ {
+  "lemma": "kit",
+  "class": 292
+ },
+ {
+  "lemma": "kičma",
+  "class": 293
+ },
+ {
+  "lemma": "kiša",
+  "class": 294
+ },
+ {
+  "lemma": "klarinet",
+  "class": 295
+ },
+ {
+  "lemma": "klavir",
+  "class": 296
+ },
+ {
+  "lemma": "klin",
+  "class": 297
+ },
+ {
+  "lemma": "klinika",
+  "class": 298
+ },
+ {
+  "lemma": "kljun",
+  "class": 299
+ },
+ {
+  "lemma": "ključ",
+  "class": 300
+ },
+ {
+  "lemma": "klovn",
+  "class": 301
+ },
+ {
+  "lemma": "knjiga",
+  "class": 302
+ },
+ {
+  "lemma": "knjižara",
+  "class": 303
+ },
+ {
+  "lemma": "kobasica",
+  "class": 304
+ },
+ {
+  "lemma": "kobila",
+  "class": 305
+ },
+ {
+  "lemma": "kobra",
+  "class": 306
+ },
+ {
+  "lemma": "kocka",
+  "class": 307
+ },
+ {
+  "lemma": "kojot",
+  "class": 308
+ },
+ {
+  "lemma": "kokoš",
+  "class": 309
+ },
+ {
+  "lemma": "kolevka",
+  "class": 310
+ },
+ {
+  "lemma": "komarac",
+  "class": 311
+ },
+ {
+  "lemma": "kombi",
+  "class": 312
+ },
+ {
+  "lemma": "kompas",
+  "class": 313
+ },
+ {
+  "lemma": "kompjuter",
+  "class": 314
+ },
+ {
+  "lemma": "koncert",
+  "class": 315
+ },
+ {
+  "lemma": "kondukter",
+  "class": 316
+ },
+ {
+  "lemma": "konj",
+  "class": 317
+ },
+ {
+  "lemma": "konjanik",
+  "class": 318
+ },
+ {
+  "lemma": "konjica",
+  "class": 319
+ },
+ {
+  "lemma": "konopac",
+  "class": 320
+ },
+ {
+  "lemma": "kopati",
+  "class": 321
+ },
+ {
+  "lemma": "kopirati",
+  "class": 322
+ },
+ {
+  "lemma": "kopito",
+  "class": 323
+ },
+ {
+  "lemma": "koral",
+  "class": 324
+ },
+ {
+  "lemma": "koren",
+  "class": 325
+ },
+ {
+  "lemma": "kornjača",
+  "class": 326
+ },
+ {
+  "lemma": "kosa",
+  "class": 327
+ },
+ {
+  "lemma": "kost",
+  "class": 328
+ },
+ {
+  "lemma": "kostur",
+  "class": 329
+ },
+ {
+  "lemma": "kotao",
+  "class": 330
+ },
+ {
+  "lemma": "kovanica",
+  "class": 331
+ },
+ {
+  "lemma": "kovčeg",
+  "class": 332
+ },
+ {
+  "lemma": "kočija",
+  "class": 333
+ },
+ {
+  "lemma": "koš",
+  "class": 334
+ },
+ {
+  "lemma": "košarka",
+  "class": 335
+ },
+ {
+  "lemma": "košnica",
+  "class": 336
+ },
+ {
+  "lemma": "koštati",
+  "class": 337
+ },
+ {
+  "lemma": "košulja",
+  "class": 338
+ },
+ {
+  "lemma": "krafna",
+  "class": 339
+ },
+ {
+  "lemma": "kralj",
+  "class": 340
+ },
+ {
+  "lemma": "kraljica",
+  "class": 341
+ },
+ {
+  "lemma": "krastavac",
+  "class": 342
+ },
+ {
+  "lemma": "krava",
+  "class": 343
+ },
+ {
+  "lemma": "kreda",
+  "class": 344
+ },
+ {
+  "lemma": "krevet",
+  "class": 345
+ },
+ {
+  "lemma": "križ",
+  "class": 346
+ },
+ {
+  "lemma": "krojač",
+  "class": 347
+ },
+ {
+  "lemma": "krokodil",
+  "class": 348
+ },
+ {
+  "lemma": "krompir",
+  "class": 349
+ },
+ {
+  "lemma": "krov",
+  "class": 350
+ },
+ {
+  "lemma": "krpa",
+  "class": 351
+ },
+ {
+  "lemma": "krst",
+  "class": 346
+ },
+ {
+  "lemma": "krtica",
+  "class": 352
+ },
+ {
+  "lemma": "kruna",
+  "class": 353
+ },
+ {
+  "lemma": "kruška",
+  "class": 354
+ },
+ {
+  "lemma": "krčma",
+  "class": 355
+ },
+ {
+  "lemma": "kuhinja",
+  "class": 356
+ },
+ {
+  "lemma": "kula",
+  "class": 357
+ },
+ {
+  "lemma": "kupac",
+  "class": 358
+ },
+ {
+  "lemma": "kupati",
+  "class": 359
+ },
+ {
+  "lemma": "kupiti",
+  "class": 360
+ },
+ {
+  "lemma": "kupola",
+  "class": 361
+ },
+ {
+  "lemma": "kupus",
+  "class": 362
+ },
+ {
+  "lemma": "kura",
+  "class": 309
+ },
+ {
+  "lemma": "kuvar",
+  "class": 363
+ },
+ {
+  "lemma": "kuvati",
+  "class": 364
+ },
+ {
+  "lemma": "kuća",
+  "class": 365
+ },
+ {
+  "lemma": "kvadrat",
+  "class": 366
+ },
+ {
+  "lemma": "kvaka",
+  "class": 367
+ },
+ {
+  "lemma": "kćerka",
+  "class": 368
+ },
+ {
+  "lemma": "labud",
+  "class": 369
+ },
+ {
+  "lemma": "laguna",
+  "class": 370
+ },
+ {
+  "lemma": "lakat",
+  "class": 371
+ },
+ {
+  "lemma": "lala",
+  "class": 372
+ },
+ {
+  "lemma": "lanac",
+  "class": 373
+ },
+ {
+  "lemma": "laser",
+  "class": 374
+ },
+ {
+  "lemma": "lasica",
+  "class": 375
+ },
+ {
+  "lemma": "lav",
+  "class": 376
+ },
+ {
+  "lemma": "lava",
+  "class": 377
+ },
+ {
+  "lemma": "lavanda",
+  "class": 378
+ },
+ {
+  "lemma": "lavirint",
+  "class": 379
+ },
+ {
+  "lemma": "led",
+  "class": 380
+ },
+ {
+  "lemma": "lek",
+  "class": 381
+ },
+ {
+  "lemma": "lekar",
+  "class": 382
+ },
+ {
+  "lemma": "lepak",
+  "class": 383
+ },
+ {
+  "lemma": "leptir",
+  "class": 384
+ },
+ {
+  "lemma": "leća",
+  "class": 385
+ },
+ {
+  "lemma": "leđa",
+  "class": 198
+ },
+ {
+  "lemma": "lešinar",
+  "class": 386
+ },
+ {
+  "lemma": "ležati",
+  "class": 387
+ },
+ {
+  "lemma": "lice",
+  "class": 388
+ },
+ {
+  "lemma": "lift",
+  "class": 131
+ },
+ {
+  "lemma": "lignja",
+  "class": 389
+ },
+ {
+  "lemma": "lisica",
+  "class": 390
+ },
+ {
+  "lemma": "livada",
+  "class": 391
+ },
+ {
+  "lemma": "lizati",
+  "class": 392
+ },
+ {
+  "lemma": "lišće",
+  "class": 393
+ },
+ {
+  "lemma": "ljubičica",
+  "class": 394
+ },
+ {
+  "lemma": "lobanja",
+  "class": 395
+ },
+ {
+  "lemma": "lokomotiva",
+  "class": 396
+ },
+ {
+  "lemma": "lopta",
+  "class": 397
+ },
+ {
+  "lemma": "los",
+  "class": 398
+ },
+ {
+  "lemma": "losos",
+  "class": 399
+ },
+ {
+  "lemma": "loviti",
+  "class": 400
+ },
+ {
+  "lemma": "lubanja",
+  "class": 395
+ },
+ {
+  "lemma": "lubenica",
+  "class": 401
+ },
+ {
+  "lemma": "luk",
+  "class": 402
+ },
+ {
+  "lemma": "luster",
+  "class": 403
+ },
+ {
+  "lemma": "lutka",
+  "class": 404
+ },
+ {
+  "lemma": "magarac",
+  "class": 405
+ },
+ {
+  "lemma": "magla",
+  "class": 406
+ },
+ {
+  "lemma": "magnet",
+  "class": 407
+ },
+ {
+  "lemma": "mah",
+  "class": 408
+ },
+ {
+  "lemma": "mahati",
+  "class": 409
+ },
+ {
+  "lemma": "majica",
+  "class": 410
+ },
+ {
+  "lemma": "majka",
+  "class": 411
+ },
+ {
+  "lemma": "majmun",
+  "class": 412
+ },
+ {
+  "lemma": "majčinstvo",
+  "class": 413
+ },
+ {
+  "lemma": "mak",
+  "class": 414
+ },
+ {
+  "lemma": "makaze",
+  "class": 415
+ },
+ {
+  "lemma": "malina",
+  "class": 416
+ },
+ {
+  "lemma": "mališan",
+  "class": 417
+ },
+ {
+  "lemma": "mapa",
+  "class": 418
+ },
+ {
+  "lemma": "maramica",
+  "class": 419
+ },
+ {
+  "lemma": "marširati",
+  "class": 420
+ },
+ {
+  "lemma": "maslac",
+  "class": 421
+ },
+ {
+  "lemma": "matematičar",
+  "class": 422
+ },
+ {
+  "lemma": "mazga",
+  "class": 423
+ },
+ {
+  "lemma": "maćeha",
+  "class": 424
+ },
+ {
+  "lemma": "mač",
+  "class": 425
+ },
+ {
+  "lemma": "mačak",
+  "class": 426
+ },
+ {
+  "lemma": "mačevalac",
+  "class": 427
+ },
+ {
+  "lemma": "mačka",
+  "class": 428
+ },
+ {
+  "lemma": "mađioničar",
+  "class": 429
+ },
+ {
+  "lemma": "mašna",
+  "class": 430
+ },
+ {
+  "lemma": "med",
+  "class": 431
+ },
+ {
+  "lemma": "medalja",
+  "class": 432
+ },
+ {
+  "lemma": "meduza",
+  "class": 433
+ },
+ {
+  "lemma": "medved",
+  "class": 434
+ },
+ {
+  "lemma": "mekušac",
+  "class": 435
+ },
+ {
+  "lemma": "mermer",
+  "class": 436
+ },
+ {
+  "lemma": "mesar",
+  "class": 437
+ },
+ {
+  "lemma": "meso",
+  "class": 438
+ },
+ {
+  "lemma": "mesti",
+  "class": 439
+ },
+ {
+  "lemma": "meteorit",
+  "class": 440
+ },
+ {
+  "lemma": "metla",
+  "class": 441
+ },
+ {
+  "lemma": "mećava",
+  "class": 442
+ },
+ {
+  "lemma": "mikrofon",
+  "class": 443
+ },
+ {
+  "lemma": "mikroskop",
+  "class": 444
+ },
+ {
+  "lemma": "mikser",
+  "class": 445
+ },
+ {
+  "lemma": "milovati",
+  "class": 446
+ },
+ {
+  "lemma": "mirisati",
+  "class": 447
+ },
+ {
+  "lemma": "misliti",
+  "class": 448
+ },
+ {
+  "lemma": "miš",
+  "class": 449
+ },
+ {
+  "lemma": "mišić",
+  "class": 450
+ },
+ {
+  "lemma": "mladić",
+  "class": 451
+ },
+ {
+  "lemma": "mleko",
+  "class": 452
+ },
+ {
+  "lemma": "mlin",
+  "class": 453
+ },
+ {
+  "lemma": "moljac",
+  "class": 454
+ },
+ {
+  "lemma": "momak",
+  "class": 451
+ },
+ {
+  "lemma": "monah",
+  "class": 455
+ },
+ {
+  "lemma": "monitor",
+  "class": 456
+ },
+ {
+  "lemma": "most",
+  "class": 457
+ },
+ {
+  "lemma": "motor",
+  "class": 458
+ },
+ {
+  "lemma": "mozak",
+  "class": 459
+ },
+ {
+  "lemma": "močvara",
+  "class": 460
+ },
+ {
+  "lemma": "mrav",
+  "class": 461
+ },
+ {
+  "lemma": "mraz",
+  "class": 462
+ },
+ {
+  "lemma": "mumija",
+  "class": 463
+ },
+ {
+  "lemma": "musketar",
+  "class": 464
+ },
+ {
+  "lemma": "muva",
+  "class": 465
+ },
+ {
+  "lemma": "muzej",
+  "class": 466
+ },
+ {
+  "lemma": "nacrtati",
+  "class": 467
+ },
+ {
+  "lemma": "nadbiskup",
+  "class": 468
+ },
+ {
+  "lemma": "nafta",
+  "class": 469
+ },
+ {
+  "lemma": "naočale",
+  "class": 470
+ },
+ {
+  "lemma": "naočare",
+  "class": 470
+ },
+ {
+  "lemma": "narukvica",
+  "class": 471
+ },
+ {
+  "lemma": "nastavnik",
+  "class": 472
+ },
+ {
+  "lemma": "naučnik",
+  "class": 473
+ },
+ {
+  "lemma": "naušnica",
+  "class": 474
+ },
+ {
+  "lemma": "naći",
+  "class": 475
+ },
+ {
+  "lemma": "negovati",
+  "class": 476
+ },
+ {
+  "lemma": "nit",
+  "class": 477
+ },
+ {
+  "lemma": "njuška",
+  "class": 206
+ },
+ {
+  "lemma": "noga",
+  "class": 478
+ },
+ {
+  "lemma": "nokat",
+  "class": 479
+ },
+ {
+  "lemma": "nos",
+  "class": 480
+ },
+ {
+  "lemma": "nositi",
+  "class": 481
+ },
+ {
+  "lemma": "nosorog",
+  "class": 482
+ },
+ {
+  "lemma": "nota",
+  "class": 483
+ },
+ {
+  "lemma": "novac",
+  "class": 484
+ },
+ {
+  "lemma": "novinar",
+  "class": 485
+ },
+ {
+  "lemma": "novorođenče",
+  "class": 486
+ },
+ {
+  "lemma": "novčanica",
+  "class": 487
+ },
+ {
+  "lemma": "novčić",
+  "class": 331
+ },
+ {
+  "lemma": "nozdrva",
+  "class": 488
+ },
+ {
+  "lemma": "noć",
+  "class": 489
+ },
+ {
+  "lemma": "nož",
+  "class": 490
+ },
+ {
+  "lemma": "oaza",
+  "class": 491
+ },
+ {
+  "lemma": "objasniti",
+  "class": 492
+ },
+ {
+  "lemma": "objektiv",
+  "class": 493
+ },
+ {
+  "lemma": "oblak",
+  "class": 494
+ },
+ {
+  "lemma": "obradovati",
+  "class": 495
+ },
+ {
+  "lemma": "obraz",
+  "class": 496
+ },
+ {
+  "lemma": "obruč",
+  "class": 497
+ },
+ {
+  "lemma": "obrva",
+  "class": 498
+ },
+ {
+  "lemma": "obuća",
+  "class": 499
+ },
+ {
+  "lemma": "odabrati",
+  "class": 500
+ },
+ {
+  "lemma": "odbojka",
+  "class": 501
+ },
+ {
+  "lemma": "odnositi",
+  "class": 502
+ },
+ {
+  "lemma": "odvijač",
+  "class": 503
+ },
+ {
+  "lemma": "ogledalo",
+  "class": 504
+ },
+ {
+  "lemma": "ograda",
+  "class": 505
+ },
+ {
+  "lemma": "ogrlica",
+  "class": 506
+ },
+ {
+  "lemma": "okean",
+  "class": 507
+ },
+ {
+  "lemma": "oko",
+  "class": 508
+ },
+ {
+  "lemma": "okretati",
+  "class": 509
+ },
+ {
+  "lemma": "okvir",
+  "class": 510
+ },
+ {
+  "lemma": "olovka",
+  "class": 511
+ },
+ {
+  "lemma": "oltar",
+  "class": 512
+ },
+ {
+  "lemma": "oluja",
+  "class": 513
+ },
+ {
+  "lemma": "opatica",
+  "class": 514
+ },
+ {
+  "lemma": "orah",
+  "class": 515
+ },
+ {
+  "lemma": "orao",
+  "class": 516
+ },
+ {
+  "lemma": "orhideja",
+  "class": 517
+ },
+ {
+  "lemma": "orman",
+  "class": 518
+ },
+ {
+  "lemma": "osa",
+  "class": 519
+ },
+ {
+  "lemma": "ostrvo",
+  "class": 520
+ },
+ {
+  "lemma": "otac",
+  "class": 521
+ },
+ {
+  "lemma": "otvarati",
+  "class": 522
+ },
+ {
+  "lemma": "ovan",
+  "class": 523
+ },
+ {
+  "lemma": "ovca",
+  "class": 524
+ },
+ {
+  "lemma": "očuh",
+  "class": 525
+ },
+ {
+  "lemma": "pacov",
+  "class": 526
+ },
+ {
+  "lemma": "padati",
+  "class": 527
+ },
+ {
+  "lemma": "padobran",
+  "class": 528
+ },
+ {
+  "lemma": "pajser",
+  "class": 529
+ },
+ {
+  "lemma": "palac",
+  "class": 530
+ },
+ {
+  "lemma": "palma",
+  "class": 531
+ },
+ {
+  "lemma": "pamuk",
+  "class": 532
+ },
+ {
+  "lemma": "pantalone",
+  "class": 220
+ },
+ {
+  "lemma": "papagaj",
+  "class": 533
+ },
+ {
+  "lemma": "papak",
+  "class": 323
+ },
+ {
+  "lemma": "papir",
+  "class": 534
+ },
+ {
+  "lemma": "paradajz",
+  "class": 535
+ },
+ {
+  "lemma": "parfem",
+  "class": 536
+ },
+ {
+  "lemma": "park",
+  "class": 537
+ },
+ {
+  "lemma": "parket",
+  "class": 538
+ },
+ {
+  "lemma": "parobrod",
+  "class": 539
+ },
+ {
+  "lemma": "pas",
+  "class": 540
+ },
+ {
+  "lemma": "pasoš",
+  "class": 541
+ },
+ {
+  "lemma": "pasta",
+  "class": 542
+ },
+ {
+  "lemma": "pastir",
+  "class": 543
+ },
+ {
+  "lemma": "patak",
+  "class": 544
+ },
+ {
+  "lemma": "patka",
+  "class": 545
+ },
+ {
+  "lemma": "pauk",
+  "class": 546
+ },
+ {
+  "lemma": "paun",
+  "class": 547
+ },
+ {
+  "lemma": "pedijatar",
+  "class": 548
+ },
+ {
+  "lemma": "pega",
+  "class": 549
+ },
+ {
+  "lemma": "pegla",
+  "class": 550
+ },
+ {
+  "lemma": "pekara",
+  "class": 551
+ },
+ {
+  "lemma": "pekmez",
+  "class": 552
+ },
+ {
+  "lemma": "pelikan",
+  "class": 553
+ },
+ {
+  "lemma": "penjati",
+  "class": 554
+ },
+ {
+  "lemma": "pentagram",
+  "class": 555
+ },
+ {
+  "lemma": "pepeljara",
+  "class": 556
+ },
+ {
+  "lemma": "pepeo",
+  "class": 557
+ },
+ {
+  "lemma": "perec",
+  "class": 558
+ },
+ {
+  "lemma": "perika",
+  "class": 559
+ },
+ {
+  "lemma": "periskop",
+  "class": 560
+ },
+ {
+  "lemma": "pesak",
+  "class": 561
+ },
+ {
+  "lemma": "pesnica",
+  "class": 562
+ },
+ {
+  "lemma": "pesnik",
+  "class": 563
+ },
+ {
+  "lemma": "peta",
+  "class": 564
+ },
+ {
+  "lemma": "pevac",
+  "class": 565
+ },
+ {
+  "lemma": "pevati",
+  "class": 566
+ },
+ {
+  "lemma": "peć",
+  "class": 567
+ },
+ {
+  "lemma": "peći",
+  "class": 568
+ },
+ {
+  "lemma": "pećina",
+  "class": 569
+ },
+ {
+  "lemma": "pečat",
+  "class": 570
+ },
+ {
+  "lemma": "pečenje",
+  "class": 571
+ },
+ {
+  "lemma": "pečurka",
+  "class": 183
+ },
+ {
+  "lemma": "peškir",
+  "class": 572
+ },
+ {
+  "lemma": "pica",
+  "class": 573
+ },
+ {
+  "lemma": "pidžama",
+  "class": 574
+ },
+ {
+  "lemma": "pijanist",
+  "class": 575
+ },
+ {
+  "lemma": "piknik",
+  "class": 576
+ },
+ {
+  "lemma": "pile",
+  "class": 577
+ },
+ {
+  "lemma": "pilence",
+  "class": 577
+ },
+ {
+  "lemma": "pilić",
+  "class": 577
+ },
+ {
+  "lemma": "pingvin",
+  "class": 578
+ },
+ {
+  "lemma": "piramida",
+  "class": 579
+ },
+ {
+  "lemma": "pirinač",
+  "class": 580
+ },
+ {
+  "lemma": "pisac",
+  "class": 581
+ },
+ {
+  "lemma": "pisati",
+  "class": 582
+ },
+ {
+  "lemma": "pismo",
+  "class": 583
+ },
+ {
+  "lemma": "pitati",
+  "class": 584
+ },
+ {
+  "lemma": "piti",
+  "class": 585
+ },
+ {
+  "lemma": "pivo",
+  "class": 586
+ },
+ {
+  "lemma": "plakati",
+  "class": 587
+ },
+ {
+  "lemma": "planina",
+  "class": 79
+ },
+ {
+  "lemma": "platiti",
+  "class": 588
+ },
+ {
+  "lemma": "plavuša",
+  "class": 589
+ },
+ {
+  "lemma": "plaža",
+  "class": 590
+ },
+ {
+  "lemma": "plesati",
+  "class": 591
+ },
+ {
+  "lemma": "plesač",
+  "class": 592
+ },
+ {
+  "lemma": "plivač",
+  "class": 593
+ },
+ {
+  "lemma": "pljeskavica",
+  "class": 594
+ },
+ {
+  "lemma": "pljusak",
+  "class": 595
+ },
+ {
+  "lemma": "ploviti",
+  "class": 596
+ },
+ {
+  "lemma": "podmornica",
+  "class": 597
+ },
+ {
+  "lemma": "pokazati",
+  "class": 598
+ },
+ {
+  "lemma": "poklon",
+  "class": 599
+ },
+ {
+  "lemma": "pokrivač",
+  "class": 600
+ },
+ {
+  "lemma": "policajac",
+  "class": 601
+ },
+ {
+  "lemma": "policajka",
+  "class": 602
+ },
+ {
+  "lemma": "polje",
+  "class": 603
+ },
+ {
+  "lemma": "pomagati",
+  "class": 604
+ },
+ {
+  "lemma": "pomorandža",
+  "class": 605
+ },
+ {
+  "lemma": "pomračenje",
+  "class": 606
+ },
+ {
+  "lemma": "poplava",
+  "class": 607
+ },
+ {
+  "lemma": "popravljati",
+  "class": 608
+ },
+ {
+  "lemma": "porcelan",
+  "class": 609
+ },
+ {
+  "lemma": "portret",
+  "class": 610
+ },
+ {
+  "lemma": "posetnica",
+  "class": 611
+ },
+ {
+  "lemma": "potiljak",
+  "class": 612
+ },
+ {
+  "lemma": "potpukovnik",
+  "class": 613
+ },
+ {
+  "lemma": "pozivati",
+  "class": 614
+ },
+ {
+  "lemma": "pozorište",
+  "class": 615
+ },
+ {
+  "lemma": "pošta",
+  "class": 616
+ },
+ {
+  "lemma": "poštar",
+  "class": 617
+ },
+ {
+  "lemma": "požar",
+  "class": 618
+ },
+ {
+  "lemma": "prase",
+  "class": 619
+ },
+ {
+  "lemma": "predati",
+  "class": 620
+ },
+ {
+  "lemma": "predavanje",
+  "class": 621
+ },
+ {
+  "lemma": "prekidač",
+  "class": 622
+ },
+ {
+  "lemma": "princeza",
+  "class": 623
+ },
+ {
+  "lemma": "prići",
+  "class": 624
+ },
+ {
+  "lemma": "pričati",
+  "class": 625
+ },
+ {
+  "lemma": "prodavati",
+  "class": 626
+ },
+ {
+  "lemma": "prodavač",
+  "class": 627
+ },
+ {
+  "lemma": "prodavačica",
+  "class": 628
+ },
+ {
+  "lemma": "prodavnica",
+  "class": 629
+ },
+ {
+  "lemma": "proliti",
+  "class": 630
+ },
+ {
+  "lemma": "proslavljati",
+  "class": 631
+ },
+ {
+  "lemma": "prozor",
+  "class": 632
+ },
+ {
+  "lemma": "prst",
+  "class": 633
+ },
+ {
+  "lemma": "ptica",
+  "class": 634
+ },
+ {
+  "lemma": "puniti",
+  "class": 635
+ },
+ {
+  "lemma": "pupak",
+  "class": 636
+ },
+ {
+  "lemma": "pustinja",
+  "class": 637
+ },
+ {
+  "lemma": "putnik",
+  "class": 638
+ },
+ {
+  "lemma": "puž",
+  "class": 639
+ },
+ {
+  "lemma": "pčela",
+  "class": 640
+ },
+ {
+  "lemma": "pšenica",
+  "class": 641
+ },
+ {
+  "lemma": "radnica",
+  "class": 642
+ },
+ {
+  "lemma": "radnik",
+  "class": 643
+ },
+ {
+  "lemma": "raketa",
+  "class": 644
+ },
+ {
+  "lemma": "rakun",
+  "class": 645
+ },
+ {
+  "lemma": "rame",
+  "class": 646
+ },
+ {
+  "lemma": "ranac",
+  "class": 647
+ },
+ {
+  "lemma": "raskršće",
+  "class": 648
+ },
+ {
+  "lemma": "rasti",
+  "class": 649
+ },
+ {
+  "lemma": "računar",
+  "class": 314
+ },
+ {
+  "lemma": "rebro",
+  "class": 650
+ },
+ {
+  "lemma": "reka",
+  "class": 651
+ },
+ {
+  "lemma": "reket",
+  "class": 652
+ },
+ {
+  "lemma": "repa",
+  "class": 653
+ },
+ {
+  "lemma": "restoran",
+  "class": 654
+ },
+ {
+  "lemma": "revolver",
+  "class": 655
+ },
+ {
+  "lemma": "rečnik",
+  "class": 656
+ },
+ {
+  "lemma": "režiser",
+  "class": 657
+ },
+ {
+  "lemma": "riba",
+  "class": 658
+ },
+ {
+  "lemma": "ribar",
+  "class": 659
+ },
+ {
+  "lemma": "ris",
+  "class": 660
+ },
+ {
+  "lemma": "riti",
+  "class": 321
+ },
+ {
+  "lemma": "riža",
+  "class": 580
+ },
+ {
+  "lemma": "robot",
+  "class": 661
+ },
+ {
+  "lemma": "rog",
+  "class": 662
+ },
+ {
+  "lemma": "ronilac",
+  "class": 663
+ },
+ {
+  "lemma": "roniti",
+  "class": 664
+ },
+ {
+  "lemma": "rosa",
+  "class": 665
+ },
+ {
+  "lemma": "rubin",
+  "class": 666
+ },
+ {
+  "lemma": "rudnik",
+  "class": 667
+ },
+ {
+  "lemma": "ruka",
+  "class": 668
+ },
+ {
+  "lemma": "rukavica",
+  "class": 669
+ },
+ {
+  "lemma": "rukovati",
+  "class": 670
+ },
+ {
+  "lemma": "ručak",
+  "class": 671
+ },
+ {
+  "lemma": "ruža",
+  "class": 672
+ },
+ {
+  "lemma": "sajam",
+  "class": 673
+ },
+ {
+  "lemma": "saksofon",
+  "class": 674
+ },
+ {
+  "lemma": "salama",
+  "class": 675
+ },
+ {
+  "lemma": "salo",
+  "class": 676
+ },
+ {
+  "lemma": "samostan",
+  "class": 677
+ },
+ {
+  "lemma": "samuraj",
+  "class": 678
+ },
+ {
+  "lemma": "sanduk",
+  "class": 679
+ },
+ {
+  "lemma": "sapun",
+  "class": 680
+ },
+ {
+  "lemma": "sauna",
+  "class": 681
+ },
+ {
+  "lemma": "sedalo",
+  "class": 682
+ },
+ {
+  "lemma": "sedeti",
+  "class": 683
+ },
+ {
+  "lemma": "sedlo",
+  "class": 682
+ },
+ {
+  "lemma": "seljak",
+  "class": 684
+ },
+ {
+  "lemma": "sendvič",
+  "class": 685
+ },
+ {
+  "lemma": "senf",
+  "class": 686
+ },
+ {
+  "lemma": "sestra",
+  "class": 687
+ },
+ {
+  "lemma": "sidro",
+  "class": 688
+ },
+ {
+  "lemma": "sin",
+  "class": 689
+ },
+ {
+  "lemma": "sir",
+  "class": 690
+ },
+ {
+  "lemma": "sirće",
+  "class": 691
+ },
+ {
+  "lemma": "sito",
+  "class": 692
+ },
+ {
+  "lemma": "sići",
+  "class": 693
+ },
+ {
+  "lemma": "skakati",
+  "class": 694
+ },
+ {
+  "lemma": "skakavac",
+  "class": 695
+ },
+ {
+  "lemma": "skelet",
+  "class": 329
+ },
+ {
+  "lemma": "skupljati",
+  "class": 696
+ },
+ {
+  "lemma": "sladoled",
+  "class": 697
+ },
+ {
+  "lemma": "slama",
+  "class": 698
+ },
+ {
+  "lemma": "slanina",
+  "class": 699
+ },
+ {
+  "lemma": "slati",
+  "class": 700
+ },
+ {
+  "lemma": "slavina",
+  "class": 701
+ },
+ {
+  "lemma": "slavuj",
+  "class": 702
+ },
+ {
+  "lemma": "slikar",
+  "class": 703
+ },
+ {
+  "lemma": "slon",
+  "class": 704
+ },
+ {
+  "lemma": "sluga",
+  "class": 705
+ },
+ {
+  "lemma": "slušati",
+  "class": 706
+ },
+ {
+  "lemma": "smeh",
+  "class": 707
+ },
+ {
+  "lemma": "smokva",
+  "class": 708
+ },
+ {
+  "lemma": "smola",
+  "class": 709
+ },
+ {
+  "lemma": "sneg",
+  "class": 710
+ },
+ {
+  "lemma": "sneško",
+  "class": 711
+ },
+ {
+  "lemma": "snimiti",
+  "class": 712
+ },
+ {
+  "lemma": "soba",
+  "class": 713
+ },
+ {
+  "lemma": "som",
+  "class": 714
+ },
+ {
+  "lemma": "sos",
+  "class": 715
+ },
+ {
+  "lemma": "sova",
+  "class": 716
+ },
+ {
+  "lemma": "sočivo",
+  "class": 385
+ },
+ {
+  "lemma": "spavati",
+  "class": 717
+ },
+ {
+  "lemma": "splav",
+  "class": 718
+ },
+ {
+  "lemma": "spomenik",
+  "class": 719
+ },
+ {
+  "lemma": "sportista",
+  "class": 720
+ },
+ {
+  "lemma": "spremati",
+  "class": 721
+ },
+ {
+  "lemma": "srce",
+  "class": 722
+ },
+ {
+  "lemma": "srebro",
+  "class": 723
+ },
+ {
+  "lemma": "stablo",
+  "class": 144
+ },
+ {
+  "lemma": "stajati",
+  "class": 724
+ },
+ {
+  "lemma": "starac",
+  "class": 725
+ },
+ {
+  "lemma": "starica",
+  "class": 726
+ },
+ {
+  "lemma": "stavljati",
+  "class": 727
+ },
+ {
+  "lemma": "stena",
+  "class": 728
+ },
+ {
+  "lemma": "stepenište",
+  "class": 729
+ },
+ {
+  "lemma": "sto",
+  "class": 730
+ },
+ {
+  "lemma": "stolar",
+  "class": 731
+ },
+ {
+  "lemma": "stolica",
+  "class": 732
+ },
+ {
+  "lemma": "stomak",
+  "class": 733
+ },
+ {
+  "lemma": "strašilo",
+  "class": 734
+ },
+ {
+  "lemma": "strela",
+  "class": 735
+ },
+ {
+  "lemma": "strelac",
+  "class": 736
+ },
+ {
+  "lemma": "student",
+  "class": 737
+ },
+ {
+  "lemma": "studentkinja",
+  "class": 738
+ },
+ {
+  "lemma": "suknja",
+  "class": 739
+ },
+ {
+  "lemma": "sunce",
+  "class": 740
+ },
+ {
+  "lemma": "supa",
+  "class": 741
+ },
+ {
+  "lemma": "suprug",
+  "class": 742
+ },
+ {
+  "lemma": "sused",
+  "class": 743
+ },
+ {
+  "lemma": "suza",
+  "class": 744
+ },
+ {
+  "lemma": "sušiti",
+  "class": 745
+ },
+ {
+  "lemma": "sveska",
+  "class": 746
+ },
+ {
+  "lemma": "svetiljka",
+  "class": 747
+ },
+ {
+  "lemma": "svetionik",
+  "class": 748
+ },
+ {
+  "lemma": "sveća",
+  "class": 749
+ },
+ {
+  "lemma": "sveštenik",
+  "class": 750
+ },
+ {
+  "lemma": "svinja",
+  "class": 751
+ },
+ {
+  "lemma": "svinjac",
+  "class": 752
+ },
+ {
+  "lemma": "tajfun",
+  "class": 753
+ },
+ {
+  "lemma": "tamjan",
+  "class": 754
+ },
+ {
+  "lemma": "tanjir",
+  "class": 755
+ },
+ {
+  "lemma": "tavan",
+  "class": 756
+ },
+ {
+  "lemma": "tele",
+  "class": 757
+ },
+ {
+  "lemma": "telefon",
+  "class": 758
+ },
+ {
+  "lemma": "teleskop",
+  "class": 759
+ },
+ {
+  "lemma": "televizija",
+  "class": 760
+ },
+ {
+  "lemma": "televizor",
+  "class": 761
+ },
+ {
+  "lemma": "telohranitelj",
+  "class": 762
+ },
+ {
+  "lemma": "tenk",
+  "class": 763
+ },
+ {
+  "lemma": "tepih",
+  "class": 764
+ },
+ {
+  "lemma": "termometar",
+  "class": 765
+ },
+ {
+  "lemma": "tetovaža",
+  "class": 766
+ },
+ {
+  "lemma": "tiganj",
+  "class": 767
+ },
+ {
+  "lemma": "tigar",
+  "class": 768
+ },
+ {
+  "lemma": "tinejdžer",
+  "class": 769
+ },
+ {
+  "lemma": "tofu",
+  "class": 770
+ },
+ {
+  "lemma": "top",
+  "class": 771
+ },
+ {
+  "lemma": "toranj",
+  "class": 357
+ },
+ {
+  "lemma": "torba",
+  "class": 772
+ },
+ {
+  "lemma": "torbica",
+  "class": 773
+ },
+ {
+  "lemma": "tornado",
+  "class": 774
+ },
+ {
+  "lemma": "torta",
+  "class": 775
+ },
+ {
+  "lemma": "tovar",
+  "class": 776
+ },
+ {
+  "lemma": "trajekt",
+  "class": 777
+ },
+ {
+  "lemma": "traktor",
+  "class": 778
+ },
+ {
+  "lemma": "trava",
+  "class": 779
+ },
+ {
+  "lemma": "travnjak",
+  "class": 780
+ },
+ {
+  "lemma": "tražiti",
+  "class": 781
+ },
+ {
+  "lemma": "trepavica",
+  "class": 782
+ },
+ {
+  "lemma": "tresti",
+  "class": 783
+ },
+ {
+  "lemma": "trg",
+  "class": 784
+ },
+ {
+  "lemma": "trgovac",
+  "class": 785
+ },
+ {
+  "lemma": "trkač",
+  "class": 786
+ },
+ {
+  "lemma": "tron",
+  "class": 787
+ },
+ {
+  "lemma": "trougao",
+  "class": 788
+ },
+ {
+  "lemma": "trošiti",
+  "class": 789
+ },
+ {
+  "lemma": "trpezarija",
+  "class": 790
+ },
+ {
+  "lemma": "trska",
+  "class": 791
+ },
+ {
+  "lemma": "tunel",
+  "class": 792
+ },
+ {
+  "lemma": "turist",
+  "class": 793
+ },
+ {
+  "lemma": "tvrđava",
+  "class": 794
+ },
+ {
+  "lemma": "udica",
+  "class": 795
+ },
+ {
+  "lemma": "udovica",
+  "class": 796
+ },
+ {
+  "lemma": "ugalj",
+  "class": 797
+ },
+ {
+  "lemma": "ujesti",
+  "class": 798
+ },
+ {
+  "lemma": "ulaziti",
+  "class": 799
+ },
+ {
+  "lemma": "uličica",
+  "class": 800
+ },
+ {
+  "lemma": "ulje",
+  "class": 801
+ },
+ {
+  "lemma": "umak",
+  "class": 715
+ },
+ {
+  "lemma": "univerzitet",
+  "class": 802
+ },
+ {
+  "lemma": "unuk",
+  "class": 803
+ },
+ {
+  "lemma": "unuka",
+  "class": 804
+ },
+ {
+  "lemma": "upisati",
+  "class": 805
+ },
+ {
+  "lemma": "upravljač",
+  "class": 806
+ },
+ {
+  "lemma": "usisivač",
+  "class": 807
+ },
+ {
+  "lemma": "usna",
+  "class": 808
+ },
+ {
+  "lemma": "usta",
+  "class": 809
+ },
+ {
+  "lemma": "ustajati",
+  "class": 810
+ },
+ {
+  "lemma": "uzeti",
+  "class": 811
+ },
+ {
+  "lemma": "učenik",
+  "class": 812
+ },
+ {
+  "lemma": "učitelj",
+  "class": 472
+ },
+ {
+  "lemma": "učiteljica",
+  "class": 813
+ },
+ {
+  "lemma": "uže",
+  "class": 320
+ },
+ {
+  "lemma": "vaga",
+  "class": 814
+ },
+ {
+  "lemma": "val",
+  "class": 815
+ },
+ {
+  "lemma": "varnica",
+  "class": 238
+ },
+ {
+  "lemma": "vatra",
+  "class": 816
+ },
+ {
+  "lemma": "vatrogasac",
+  "class": 817
+ },
+ {
+  "lemma": "vaza",
+  "class": 818
+ },
+ {
+  "lemma": "venac",
+  "class": 819
+ },
+ {
+  "lemma": "vepar",
+  "class": 820
+ },
+ {
+  "lemma": "veranda",
+  "class": 821
+ },
+ {
+  "lemma": "veslo",
+  "class": 822
+ },
+ {
+  "lemma": "vetar",
+  "class": 823
+ },
+ {
+  "lemma": "veverica",
+  "class": 824
+ },
+ {
+  "lemma": "večera",
+  "class": 825
+ },
+ {
+  "lemma": "vežbati",
+  "class": 826
+ },
+ {
+  "lemma": "vidra",
+  "class": 827
+ },
+ {
+  "lemma": "vikati",
+  "class": 828
+ },
+ {
+  "lemma": "viljuška",
+  "class": 829
+ },
+ {
+  "lemma": "vino",
+  "class": 830
+ },
+ {
+  "lemma": "vinograd",
+  "class": 831
+ },
+ {
+  "lemma": "violina",
+  "class": 832
+ },
+ {
+  "lemma": "vir",
+  "class": 833
+ },
+ {
+  "lemma": "vitez",
+  "class": 834
+ },
+ {
+  "lemma": "višnja",
+  "class": 835
+ },
+ {
+  "lemma": "vlak",
+  "class": 836
+ },
+ {
+  "lemma": "voda",
+  "class": 837
+ },
+ {
+  "lemma": "vodopad",
+  "class": 838
+ },
+ {
+  "lemma": "vojnik",
+  "class": 839
+ },
+ {
+  "lemma": "volan",
+  "class": 806
+ },
+ {
+  "lemma": "voleti",
+  "class": 840
+ },
+ {
+  "lemma": "votka",
+  "class": 841
+ },
+ {
+  "lemma": "voz",
+  "class": 836
+ },
+ {
+  "lemma": "vozač",
+  "class": 842
+ },
+ {
+  "lemma": "voće",
+  "class": 843
+ },
+ {
+  "lemma": "vrabac",
+  "class": 844
+ },
+ {
+  "lemma": "vrana",
+  "class": 845
+ },
+ {
+  "lemma": "vrat",
+  "class": 846
+ },
+ {
+  "lemma": "vrt",
+  "class": 847
+ },
+ {
+  "lemma": "vrtić",
+  "class": 848
+ },
+ {
+  "lemma": "vrtlar",
+  "class": 849
+ },
+ {
+  "lemma": "vuk",
+  "class": 850
+ },
+ {
+  "lemma": "vukodlak",
+  "class": 851
+ },
+ {
+  "lemma": "vulkan",
+  "class": 852
+ },
+ {
+  "lemma": "zagrljaj",
+  "class": 853
+ },
+ {
+  "lemma": "zahvalnica",
+  "class": 854
+ },
+ {
+  "lemma": "zaliv",
+  "class": 855
+ },
+ {
+  "lemma": "zamka",
+  "class": 856
+ },
+ {
+  "lemma": "zaručnik",
+  "class": 857
+ },
+ {
+  "lemma": "zastava",
+  "class": 858
+ },
+ {
+  "lemma": "zatvarati",
+  "class": 859
+ },
+ {
+  "lemma": "zebra",
+  "class": 860
+ },
+ {
+  "lemma": "zec",
+  "class": 861
+ },
+ {
+  "lemma": "zet",
+  "class": 862
+ },
+ {
+  "lemma": "zgrada",
+  "class": 863
+ },
+ {
+  "lemma": "zid",
+  "class": 864
+ },
+ {
+  "lemma": "zlato",
+  "class": 865
+ },
+ {
+  "lemma": "zmija",
+  "class": 866
+ },
+ {
+  "lemma": "zombi",
+  "class": 867
+ },
+ {
+  "lemma": "zraka",
+  "class": 868
+ },
+ {
+  "lemma": "zub",
+  "class": 869
+ },
+ {
+  "lemma": "zubar",
+  "class": 870
+ },
+ {
+  "lemma": "zujati",
+  "class": 871
+ },
+ {
+  "lemma": "zvati",
+  "class": 872
+ },
+ {
+  "lemma": "zvezda",
+  "class": 873
+ },
+ {
+  "lemma": "zviždati",
+  "class": 874
+ },
+ {
+  "lemma": "zvonce",
+  "class": 875
+ },
+ {
+  "lemma": "zvono",
+  "class": 876
+ },
+ {
+  "lemma": "ćerka",
+  "class": 368
+ },
+ {
+  "lemma": "ćup",
+  "class": 877
+ },
+ {
+  "lemma": "ćutati",
+  "class": 878
+ },
+ {
+  "lemma": "čaj",
+  "class": 879
+ },
+ {
+  "lemma": "čarapa",
+  "class": 880
+ },
+ {
+  "lemma": "čarobnjak",
+  "class": 881
+ },
+ {
+  "lemma": "časopis",
+  "class": 882
+ },
+ {
+  "lemma": "čaša",
+  "class": 883
+ },
+ {
+  "lemma": "čekati",
+  "class": 884
+ },
+ {
+  "lemma": "čekić",
+  "class": 885
+ },
+ {
+  "lemma": "čelo",
+  "class": 886
+ },
+ {
+  "lemma": "četkica",
+  "class": 887
+ },
+ {
+  "lemma": "češalj",
+  "class": 888
+ },
+ {
+  "lemma": "čitati",
+  "class": 889
+ },
+ {
+  "lemma": "čokolada",
+  "class": 890
+ },
+ {
+  "lemma": "čovek",
+  "class": 891
+ },
+ {
+  "lemma": "čuti",
+  "class": 892
+ },
+ {
+  "lemma": "đumbir",
+  "class": 893
+ },
+ {
+  "lemma": "šaka",
+  "class": 668
+ },
+ {
+  "lemma": "šakal",
+  "class": 894
+ },
+ {
+  "lemma": "šal",
+  "class": 895
+ },
+ {
+  "lemma": "šalter",
+  "class": 896
+ },
+ {
+  "lemma": "šampanjac",
+  "class": 897
+ },
+ {
+  "lemma": "šampion",
+  "class": 898
+ },
+ {
+  "lemma": "šampon",
+  "class": 899
+ },
+ {
+  "lemma": "šank",
+  "class": 900
+ },
+ {
+  "lemma": "šapa",
+  "class": 901
+ },
+ {
+  "lemma": "šaputati",
+  "class": 902
+ },
+ {
+  "lemma": "šargarepa",
+  "class": 903
+ },
+ {
+  "lemma": "šator",
+  "class": 904
+ },
+ {
+  "lemma": "šetati",
+  "class": 905
+ },
+ {
+  "lemma": "šetnja",
+  "class": 906
+ },
+ {
+  "lemma": "šećer",
+  "class": 907
+ },
+ {
+  "lemma": "šešir",
+  "class": 908
+ },
+ {
+  "lemma": "šibica",
+  "class": 909
+ },
+ {
+  "lemma": "šija",
+  "class": 846
+ },
+ {
+  "lemma": "šimpanza",
+  "class": 910
+ },
+ {
+  "lemma": "šina",
+  "class": 911
+ },
+ {
+  "lemma": "šiti",
+  "class": 912
+ },
+ {
+  "lemma": "šišmiš",
+  "class": 913
+ },
+ {
+  "lemma": "škare",
+  "class": 415
+ },
+ {
+  "lemma": "škola",
+  "class": 914
+ },
+ {
+  "lemma": "škorpion",
+  "class": 915
+ },
+ {
+  "lemma": "šljiva",
+  "class": 916
+ },
+ {
+  "lemma": "šnicla",
+  "class": 917
+ },
+ {
+  "lemma": "šolja",
+  "class": 918
+ },
+ {
+  "lemma": "špageti",
+  "class": 919
+ },
+ {
+  "lemma": "štakor",
+  "class": 526
+ },
+ {
+  "lemma": "štampač",
+  "class": 920
+ },
+ {
+  "lemma": "štedeti",
+  "class": 921
+ },
+ {
+  "lemma": "štene",
+  "class": 922
+ },
+ {
+  "lemma": "šuma",
+  "class": 923
+ },
+ {
+  "lemma": "šunka",
+  "class": 924
+ },
+ {
+  "lemma": "šutirati",
+  "class": 925
+ },
+ {
+  "lemma": "šuškati",
+  "class": 926
+ },
+ {
+  "lemma": "žaba",
+  "class": 927
+ },
+ {
+  "lemma": "žabac",
+  "class": 928
+ },
+ {
+  "lemma": "žbun",
+  "class": 200
+ },
+ {
+  "lemma": "žena",
+  "class": 929
+ },
+ {
+  "lemma": "žirafa",
+  "class": 930
+ },
+ {
+  "lemma": "žuriti",
+  "class": 931
+ },
+ {
+  "lemma": "žvakati",
+  "class": 932
+ }
+]
