@@ -165,6 +165,11 @@ def gen_phase(phase, want):
             try:
                 png = comfy_generate(prompt, f"crnogorski/cand/{lemma}/s{seed}", seed)
             except Exception as e:
+                if S.paused(WORK):   # `stop` прервал текущую картинку — это пауза, не сбой
+                    S.free_comfy(clear_queue=True)
+                    prog.update(lemma, paused=True)
+                    print("\nпауза: текущая картинка прервана, ComfyUI выгружен")
+                    return False
                 print(f"\nОШИБКА {lemma}: {e}")
                 return False
             dst = webp_path(lemma, seed)
