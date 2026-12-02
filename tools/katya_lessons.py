@@ -5074,6 +5074,89 @@ L.append(dict(id='k63', title='Nama je lijepo, a vama? Nam i nama', section=S4, 
     echo('Hvala vam na pomoći!', 'Спасибо вам за помощь!'),
 ]))
 
+# --- Урок 64 ---
+# «Кого»: me / mene, te / tebe рядом со знакомыми Volim te и kod mene. Правило то же,
+# что у «кому»: краткое без ударения вторым словом, полное — когда выделяют,
+# сравнивают, отвечают одним словом. Энклитики в прошедшем и будущем: sam te, ću te.
+TEBE = ('te — краткое «тебя», tebe — полное. Как с tebi: полное — первым словом, когда сравнивают '
+        'и когда отвечают одним словом.')
+TE = 'te — краткое «тебя», без ударения, встаёт вторым: Volim te. Čekam te.'
+TE_TEBE = ('Без выделения — te, вторым словом: Volim te. Когда сравнивают, «тебя, а не…», — '
+           'полное tebe.')
+ME = 'me — краткое «меня»: Vidiš li me? — Ты меня видишь? Не путай с mi — «мне» и «мы».'
+MENE = ('mene — полное «меня». Знакомо: Dođi kod mene — после предлога всегда полное. И когда '
+        'выделяют: Mene voli — любит именно меня.')
+KOGA = 'koga — «кого?». Отвечают одним словом, полным: Koga čekaš? — Tebe.'
+SAM_TE = 'te встаёт после sam и ću: čekala sam te, sjutra ću te čekati.'
+L.append(dict(id='k64', title='Čuješ li me? Me i mene', section=S4, words=[
+    ('te', 'тебя'), ('tebe', 'тебя'), ('me', 'меня'), ('mene', 'меня'), ('koga', 'кого'),
+    ('učitelj', 'учитель')],
+    ex=[
+    pick('Volim te.\nTebe volim.\n\nЧем отличаются?',
+         ['Во второй выделено «тебя»: люблю именно тебя.', 'Вторая — про прошлое.',
+          'Ничем, вторая — ошибка.'],
+         'Во второй выделено «тебя»: люблю именно тебя.', explanation=TEBE, label='Сравни'),
+    dict(new('te', 'тебя', ['тебя', 'тебе', 'ты']), explanation=TE),
+    dict(new('tebe', 'тебя', ['тебя', 'тебе', 'тобой']),
+         explanation='tebe — полное «тебя». После предлога всегда полное: kod tebe — у тебя.'),
+    gaps('te или tebe', [
+        ('Volim ___.', ['te'], 'Я тебя люблю.'),
+        ('Volim ___, a ne Sandru.', ['tebe'], 'Я люблю тебя, а не Сандру.'),
+        ('Čekam ___.', ['te'], 'Я тебя жду.'),
+        ('Čekam ___, a ne Katarinu.', ['tebe'], 'Я жду тебя, а не Катарину.'),
+    ], ['tebi', 'ti', 'me'], TE_TEBE),
+    dict(new('me', 'меня', ['меня', 'мне', 'мой']), explanation=ME),
+    dict(phrase('Čuješ li me?', 'Ты меня слышишь?',
+                ['Ты меня слышишь?', 'Ты меня видишь?', 'Ты меня любишь?']),
+         explanation='Так спрашивают по телефону. li вторым, me сразу за ним: čuješ li me.'),
+    dict(new('mene', 'меня', ['меня', 'мне', 'мной']), explanation=MENE),
+    dict(pairs(('me', 'mene'), ('te', 'tebe'), ('mi', 'meni'), ('ti', 'tebi')),
+         explanation='Сверху «кого» — меня, тебя. Снизу знакомое «кому» — мне, тебе.'),
+    dict(new('koga', 'кого', ['кого', 'кому', 'кто']), explanation=KOGA),
+    pick('— Koga čekaš, Katarina?\n— Tebe!\n— Mene? Zašto?\n\nКого ждёт Катарина?',
+         ['Того, кто спросил.', 'Сандру.', 'Никого.'], 'Того, кто спросил.',
+         explanation='Ответ одним словом — полный: Tebe! Переспрашивают тоже полным: Mene?',
+         label='Мини-диалог'),
+    pick('— Koga voliš?\n— ___', ['Tebe.', 'Te.', 'Ti.'], 'Tebe.',
+         explanation='На koga? — полное: Tebe. А ti — это «ты».', label='Мини-диалог'),
+    gaps('было и будет', [
+        ('Čekala ___ ___.', ['sam', 'te'], 'Я тебя ждала.'),
+        ('Sjutra ___ ___ čekati.', ['ću', 'te'], 'Завтра я буду тебя ждать.'),
+        ('Vidio ___ ___ juče.', ['si', 'me'], 'Ты видел меня вчера.'),
+    ], ['je', 'tebe', 'mi'], SAM_TE),
+    pick('Мне нравится море. — Sviđa ___ se more.', ['mi', 'me', 'meni'], 'mi',
+         explanation='Нравится — кому? — mi. А me — «меня»: čuješ li me.', label='Повторение'),
+    bank('Ты меня слышишь?', 'Čuješ li me?', ['me', 'li', 'čuješ']),
+    dict(new('učitelj', 'учитель', ['учитель', 'ученик', 'врач']),
+         explanation='učitelj — учитель, мужской род. Учительница — učiteljica.'),
+    dict(rubank('Mene učitelj voli, a tebe ne.', 'Меня учитель любит, а тебя нет.',
+                ['нет', 'тебя', 'а', 'любит', 'учитель', 'меня']),
+         also=['Учитель любит меня, а тебя нет.', 'Учитель меня любит, а тебя нет.'],
+         explanation='«Меня» и «тебя» сравнивают, поэтому обе полные: mene, tebe.'),
+    pick('Нам весело, а вам? — Nama je veselo, a ___?', ['vama', 'vam', 'vas'], 'vama',
+         explanation='После a — полное «кому»: a vama?', label='Повторение'),
+    earbank('Čekam te sjutra ujutru kod kuće.', 'Я жду тебя завтра утром дома.',
+            ['kuće', 'kod', 'ujutru', 'sjutra', 'te', 'čekam']),
+    dict(bank('Вчера я тебя видела в городе.', 'Juče sam te vidjela u gradu.',
+              ['gradu', 'u', 'vidjela', 'te', 'sam', 'juče']), explanation=SAM_TE),
+    pick('Плохая связь по телефону. Что спросить?',
+         ['Čuješ li me?', 'Vidiš li me?', 'Voliš li me?'], 'Čuješ li me?', label='Выбери фразу'),
+    dict(rubank('Sjutra ću te čekati u gradu.', 'Завтра я буду ждать тебя в городе.',
+                ['городе', 'в', 'ждать', 'тебя', 'буду', 'я', 'завтра']),
+         also=['Завтра я буду тебя ждать в городе.'], explanation=SAM_TE),
+    dict(bank('Ты меня не слышишь, а я тебя слышу.', 'Ti me ne čuješ, a ja tebe čujem.',
+              ['čujem', 'tebe', 'ja', 'a', 'čuješ', 'ne', 'me', 'ti']),
+         explanation='Ti me ne čuješ — me вторым словом, без ударения. a ja tebe čujem — сравнивают, '
+                     'поэтому полное.'),
+    pairs(('Я тебя люблю.', 'Volim te.'), ('Ты меня слышишь?', 'Čuješ li me?'),
+          ('Кого ты ждёшь?', 'Koga čekaš?'), ('Тебя!', 'Tebe!')),
+    pick('Kad dođem u Bar, odmah ću ___ na šetalište.', ['ići', 'idem', 'išla'], 'ići',
+         explanation='После ću — начальная форма: odmah ću ići.', label='Повторение'),
+    say('Čuješ li me? Ja te ne čujem.', 'Ты меня слышишь? Я тебя не слышу.'),
+    say('Mene učitelj voli, a tebe ne.', 'Меня учитель любит, а тебя нет.'),
+    echo('Juče sam te čekala u gradu. Gdje si bio?', 'Вчера я ждала тебя в городе. Где ты был?'),
+]))
+
 # Убраны по жалобам Кати 170, 171 (30.09.2026): вопрос того же слова сразу
 # после «нового слова» повторял его. Номера остальных заданий не сдвигаются —
 # id задания это ключ карточки SRS, и по урокам 1–2 прогресс уже есть.

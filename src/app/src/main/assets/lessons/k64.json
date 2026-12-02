@@ -1,0 +1,463 @@
+{
+  "id": "k64",
+  "title": "Čuješ li me? Me i mene",
+  "exercises": [
+    {
+      "id": "k64e01",
+      "type": "choice",
+      "prompt": "Volim te.\nTebe volim.\n\nЧем отличаются?",
+      "options": [
+        "Во второй выделено «тебя»: люблю именно тебя.",
+        "Вторая — про прошлое.",
+        "Ничем, вторая — ошибка."
+      ],
+      "answer": "Во второй выделено «тебя»: люблю именно тебя.",
+      "explanation": "te — краткое «тебя», tebe — полное. Как с tebi: полное — первым словом, когда сравнивают и когда отвечают одним словом.",
+      "label": "Сравни"
+    },
+    {
+      "id": "k64e02",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "te",
+      "hint": "te — тебя",
+      "options": [
+        "тебя",
+        "тебе",
+        "ты"
+      ],
+      "answer": "тебя",
+      "explanation": "te — краткое «тебя», без ударения, встаёт вторым: Volim te. Čekam te.",
+      "example": "Vidim te. — Я тебя вижу."
+    },
+    {
+      "id": "k64e03",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "tebe",
+      "hint": "tebe — тебя",
+      "options": [
+        "тебя",
+        "тебе",
+        "тобой"
+      ],
+      "answer": "тебя",
+      "explanation": "tebe — полное «тебя». После предлога всегда полное: kod tebe — у тебя.",
+      "example": "Kod tebe je toplo. — У тебя тепло."
+    },
+    {
+      "id": "k64e04",
+      "type": "gaps",
+      "title": "te или tebe",
+      "rows": [
+        {
+          "text": "Volim ___.",
+          "answers": [
+            "te"
+          ],
+          "ru": "Я тебя люблю."
+        },
+        {
+          "text": "Volim ___, a ne Sandru.",
+          "answers": [
+            "tebe"
+          ],
+          "ru": "Я люблю тебя, а не Сандру."
+        },
+        {
+          "text": "Čekam ___.",
+          "answers": [
+            "te"
+          ],
+          "ru": "Я тебя жду."
+        },
+        {
+          "text": "Čekam ___, a ne Katarinu.",
+          "answers": [
+            "tebe"
+          ],
+          "ru": "Я жду тебя, а не Катарину."
+        }
+      ],
+      "decoys": [
+        "tebi",
+        "ti",
+        "me"
+      ],
+      "explanation": "Без выделения — te, вторым словом: Volim te. Когда сравнивают, «тебя, а не…», — полное tebe."
+    },
+    {
+      "id": "k64e05",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "me",
+      "hint": "me — меня",
+      "options": [
+        "меня",
+        "мне",
+        "мой"
+      ],
+      "answer": "меня",
+      "explanation": "me — краткое «меня»: Vidiš li me? — Ты меня видишь? Не путай с mi — «мне» и «мы».",
+      "example": "Ona me voli. — Она меня любит."
+    },
+    {
+      "id": "k64e06",
+      "type": "choice",
+      "label": "Новая фраза",
+      "prompt": "Čuješ li me?",
+      "hint": "Čuješ li me? — Ты меня слышишь?",
+      "options": [
+        "Ты меня слышишь?",
+        "Ты меня видишь?",
+        "Ты меня любишь?"
+      ],
+      "answer": "Ты меня слышишь?",
+      "explanation": "Так спрашивают по телефону. li вторым, me сразу за ним: čuješ li me."
+    },
+    {
+      "id": "k64e07",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "mene",
+      "hint": "mene — меня",
+      "options": [
+        "меня",
+        "мне",
+        "мной"
+      ],
+      "answer": "меня",
+      "explanation": "mene — полное «меня». Знакомо: Dođi kod mene — после предлога всегда полное. И когда выделяют: Mene voli — любит именно меня.",
+      "example": "Kod mene je hladno. — У меня холодно."
+    },
+    {
+      "id": "k64e08",
+      "type": "match",
+      "pairs": [
+        {
+          "ru": "me",
+          "me": "mene"
+        },
+        {
+          "ru": "te",
+          "me": "tebe"
+        },
+        {
+          "ru": "mi",
+          "me": "meni"
+        },
+        {
+          "ru": "ti",
+          "me": "tebi"
+        }
+      ],
+      "explanation": "Сверху «кого» — меня, тебя. Снизу знакомое «кому» — мне, тебе."
+    },
+    {
+      "id": "k64e09",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "koga",
+      "hint": "koga — кого",
+      "options": [
+        "кого",
+        "кому",
+        "кто"
+      ],
+      "answer": "кого",
+      "explanation": "koga — «кого?». Отвечают одним словом, полным: Koga čekaš? — Tebe.",
+      "example": "Koga vidiš? — Кого ты видишь?"
+    },
+    {
+      "id": "k64e10",
+      "type": "choice",
+      "prompt": "— Koga čekaš, Katarina?\n— Tebe!\n— Mene? Zašto?\n\nКого ждёт Катарина?",
+      "options": [
+        "Того, кто спросил.",
+        "Сандру.",
+        "Никого."
+      ],
+      "answer": "Того, кто спросил.",
+      "explanation": "Ответ одним словом — полный: Tebe! Переспрашивают тоже полным: Mene?",
+      "label": "Мини-диалог"
+    },
+    {
+      "id": "k64e11",
+      "type": "choice",
+      "prompt": "— Koga voliš?\n— ___",
+      "options": [
+        "Tebe.",
+        "Te.",
+        "Ti."
+      ],
+      "answer": "Tebe.",
+      "explanation": "На koga? — полное: Tebe. А ti — это «ты».",
+      "label": "Мини-диалог"
+    },
+    {
+      "id": "k64e12",
+      "type": "gaps",
+      "title": "было и будет",
+      "rows": [
+        {
+          "text": "Čekala ___ ___.",
+          "answers": [
+            "sam",
+            "te"
+          ],
+          "ru": "Я тебя ждала."
+        },
+        {
+          "text": "Sjutra ___ ___ čekati.",
+          "answers": [
+            "ću",
+            "te"
+          ],
+          "ru": "Завтра я буду тебя ждать."
+        },
+        {
+          "text": "Vidio ___ ___ juče.",
+          "answers": [
+            "si",
+            "me"
+          ],
+          "ru": "Ты видел меня вчера."
+        }
+      ],
+      "decoys": [
+        "je",
+        "tebe",
+        "mi"
+      ],
+      "explanation": "te встаёт после sam и ću: čekala sam te, sjutra ću te čekati."
+    },
+    {
+      "id": "k64e13",
+      "type": "choice",
+      "prompt": "Мне нравится море. — Sviđa ___ se more.",
+      "options": [
+        "mi",
+        "me",
+        "meni"
+      ],
+      "answer": "mi",
+      "explanation": "Нравится — кому? — mi. А me — «меня»: čuješ li me.",
+      "label": "Повторение"
+    },
+    {
+      "id": "k64e14",
+      "type": "word_bank",
+      "prompt": "Ты меня слышишь?",
+      "answer": "Čuješ li me?",
+      "bank": [
+        "me",
+        "li",
+        "čuješ"
+      ]
+    },
+    {
+      "id": "k64e15",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "učitelj",
+      "hint": "učitelj — учитель",
+      "options": [
+        "учитель",
+        "ученик",
+        "врач"
+      ],
+      "answer": "учитель",
+      "explanation": "učitelj — учитель, мужской род. Учительница — učiteljica.",
+      "example": "Moj brat je učitelj. — Мой брат учитель."
+    },
+    {
+      "id": "k64e16",
+      "type": "word_bank",
+      "prompt": "Mene učitelj voli, a tebe ne.",
+      "answer": "Меня учитель любит, а тебя нет.",
+      "bank": [
+        "нет",
+        "тебя",
+        "а",
+        "любит",
+        "учитель",
+        "меня"
+      ],
+      "also": [
+        "Учитель любит меня, а тебя нет.",
+        "Учитель меня любит, а тебя нет."
+      ],
+      "explanation": "«Меня» и «тебя» сравнивают, поэтому обе полные: mene, tebe."
+    },
+    {
+      "id": "k64e17",
+      "type": "choice",
+      "prompt": "Нам весело, а вам? — Nama je veselo, a ___?",
+      "options": [
+        "vama",
+        "vam",
+        "vas"
+      ],
+      "answer": "vama",
+      "explanation": "После a — полное «кому»: a vama?",
+      "label": "Повторение"
+    },
+    {
+      "id": "k64e18",
+      "type": "word_bank",
+      "prompt": "Я жду тебя завтра утром дома.",
+      "answer": "Čekam te sjutra ujutru kod kuće.",
+      "bank": [
+        "kuće",
+        "kod",
+        "ujutru",
+        "sjutra",
+        "te",
+        "čekam"
+      ],
+      "byEar": true
+    },
+    {
+      "id": "k64e19",
+      "type": "word_bank",
+      "prompt": "Вчера я тебя видела в городе.",
+      "answer": "Juče sam te vidjela u gradu.",
+      "bank": [
+        "gradu",
+        "u",
+        "vidjela",
+        "te",
+        "sam",
+        "juče"
+      ],
+      "explanation": "te встаёт после sam и ću: čekala sam te, sjutra ću te čekati."
+    },
+    {
+      "id": "k64e20",
+      "type": "choice",
+      "prompt": "Плохая связь по телефону. Что спросить?",
+      "options": [
+        "Čuješ li me?",
+        "Vidiš li me?",
+        "Voliš li me?"
+      ],
+      "answer": "Čuješ li me?",
+      "label": "Выбери фразу"
+    },
+    {
+      "id": "k64e21",
+      "type": "word_bank",
+      "prompt": "Sjutra ću te čekati u gradu.",
+      "answer": "Завтра я буду ждать тебя в городе.",
+      "bank": [
+        "городе",
+        "в",
+        "ждать",
+        "тебя",
+        "буду",
+        "я",
+        "завтра"
+      ],
+      "also": [
+        "Завтра я буду тебя ждать в городе."
+      ],
+      "explanation": "te встаёт после sam и ću: čekala sam te, sjutra ću te čekati."
+    },
+    {
+      "id": "k64e22",
+      "type": "word_bank",
+      "prompt": "Ты меня не слышишь, а я тебя слышу.",
+      "answer": "Ti me ne čuješ, a ja tebe čujem.",
+      "bank": [
+        "čujem",
+        "tebe",
+        "ja",
+        "a",
+        "čuješ",
+        "ne",
+        "me",
+        "ti"
+      ],
+      "explanation": "Ti me ne čuješ — me вторым словом, без ударения. a ja tebe čujem — сравнивают, поэтому полное."
+    },
+    {
+      "id": "k64e23",
+      "type": "match",
+      "pairs": [
+        {
+          "ru": "Я тебя люблю.",
+          "me": "Volim te."
+        },
+        {
+          "ru": "Ты меня слышишь?",
+          "me": "Čuješ li me?"
+        },
+        {
+          "ru": "Кого ты ждёшь?",
+          "me": "Koga čekaš?"
+        },
+        {
+          "ru": "Тебя!",
+          "me": "Tebe!"
+        }
+      ]
+    },
+    {
+      "id": "k64e24",
+      "type": "choice",
+      "prompt": "Kad dođem u Bar, odmah ću ___ na šetalište.",
+      "options": [
+        "ići",
+        "idem",
+        "išla"
+      ],
+      "answer": "ići",
+      "explanation": "После ću — начальная форма: odmah ću ići.",
+      "label": "Повторение"
+    },
+    {
+      "id": "k64e25",
+      "type": "speaking",
+      "phrase": "Čuješ li me? Ja te ne čujem.",
+      "translation": "Ты меня слышишь? Я тебя не слышу."
+    },
+    {
+      "id": "k64e26",
+      "type": "speaking",
+      "phrase": "Mene učitelj voli, a tebe ne.",
+      "translation": "Меня учитель любит, а тебя нет."
+    },
+    {
+      "id": "k64e27",
+      "type": "repeat",
+      "phrase": "Juče sam te čekala u gradu. Gdje si bio?",
+      "translation": "Вчера я ждала тебя в городе. Где ты был?"
+    }
+  ],
+  "words": [
+    {
+      "me": "te",
+      "ru": "тебя"
+    },
+    {
+      "me": "tebe",
+      "ru": "тебя"
+    },
+    {
+      "me": "me",
+      "ru": "меня"
+    },
+    {
+      "me": "mene",
+      "ru": "меня"
+    },
+    {
+      "me": "koga",
+      "ru": "кого"
+    },
+    {
+      "me": "učitelj",
+      "ru": "учитель"
+    }
+  ]
+}
