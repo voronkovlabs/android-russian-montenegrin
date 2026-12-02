@@ -1,0 +1,463 @@
+{
+  "id": "k63",
+  "title": "Nama je lijepo, a vama? Nam i nama",
+  "exercises": [
+    {
+      "id": "k63e01",
+      "type": "choice",
+      "prompt": "Bilo nam je lijepo.\nNama je bilo lijepo.\n\nЧем отличаются?",
+      "options": [
+        "Во второй выделено «нам»: хорошо было именно нам.",
+        "Вторая — про будущее.",
+        "Ничем, вторая — ошибка."
+      ],
+      "answer": "Во второй выделено «нам»: хорошо было именно нам.",
+      "explanation": "nama — полное «нам», nam — краткое. Как meni: полное ставят первым словом или после a, когда «нам» выделяют.",
+      "label": "Сравни"
+    },
+    {
+      "id": "k63e02",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "nama",
+      "hint": "nama — нам",
+      "options": [
+        "нам",
+        "нас",
+        "нами"
+      ],
+      "answer": "нам",
+      "explanation": "nama — полное «нам», nam — краткое. Как meni: полное ставят первым словом или после a, когда «нам» выделяют.",
+      "example": "Nama je vruće. — Нам жарко."
+    },
+    {
+      "id": "k63e03",
+      "type": "gaps",
+      "title": "nam или nama",
+      "rows": [
+        {
+          "text": "Sviđa ___ se more.",
+          "answers": [
+            "nam"
+          ],
+          "ru": "Нам нравится море."
+        },
+        {
+          "text": "A ___ se sviđa šuma.",
+          "answers": [
+            "nama"
+          ],
+          "ru": "А нам нравится лес."
+        },
+        {
+          "text": "Hladno ___ je.",
+          "answers": [
+            "nam"
+          ],
+          "ru": "Нам холодно."
+        },
+        {
+          "text": "A ___ je vruće.",
+          "answers": [
+            "nama"
+          ],
+          "ru": "А нам жарко."
+        }
+      ],
+      "decoys": [
+        "vam",
+        "vama",
+        "mi"
+      ],
+      "explanation": "Вторым словом, без ударения — nam: Sviđa nam se. После a, с ударением — nama: A nama je vruće."
+    },
+    {
+      "id": "k63e04",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "vama",
+      "hint": "vama — вам",
+      "options": [
+        "вам",
+        "вас",
+        "вами"
+      ],
+      "answer": "вам",
+      "explanation": "vama — полное «вам», vam — краткое, как в Hvala vam. Знакомо по «I vama!» — «И вам!».",
+      "example": "Vama je hladno. — Вам холодно."
+    },
+    {
+      "id": "k63e05",
+      "type": "choice",
+      "prompt": "— Treba li vam pomoć?\n— Nama ne treba, hvala. A vama?\n— I nama ne treba.\n\nКому нужна помощь?",
+      "options": [
+        "Никому.",
+        "Обоим.",
+        "Тем, кто спросил."
+      ],
+      "answer": "Никому.",
+      "explanation": "Treba li vam — краткое после treba li. Nama ne treba, a vama? — сравнивают, поэтому полные.",
+      "label": "Мини-диалог"
+    },
+    {
+      "id": "k63e06",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "njima",
+      "hint": "njima — им",
+      "options": [
+        "им",
+        "их",
+        "ими"
+      ],
+      "answer": "им",
+      "explanation": "njima — полное «им», im — краткое: nije im hladno → njima nije hladno.",
+      "example": "Njima je lijepo. — Им хорошо."
+    },
+    {
+      "id": "k63e07",
+      "type": "match",
+      "pairs": [
+        {
+          "ru": "nam",
+          "me": "nama"
+        },
+        {
+          "ru": "vam",
+          "me": "vama"
+        },
+        {
+          "ru": "im",
+          "me": "njima"
+        },
+        {
+          "ru": "mi",
+          "me": "meni"
+        }
+      ],
+      "explanation": "Слева краткие, справа полные: полные длиннее и с ударением."
+    },
+    {
+      "id": "k63e08",
+      "type": "gaps",
+      "title": "вам и им",
+      "rows": [
+        {
+          "text": "Treba li ___ pomoć?",
+          "answers": [
+            "vam"
+          ],
+          "ru": "Вам нужна помощь?"
+        },
+        {
+          "text": "A ___ treba kafa.",
+          "answers": [
+            "njima"
+          ],
+          "ru": "А им нужен кофе."
+        },
+        {
+          "text": "Hladno ___ je.",
+          "answers": [
+            "im"
+          ],
+          "ru": "Им холодно."
+        },
+        {
+          "text": "A ___ je toplo?",
+          "answers": [
+            "vama"
+          ],
+          "ru": "А вам тепло?"
+        }
+      ],
+      "decoys": [
+        "nam",
+        "nama",
+        "njemu"
+      ],
+      "explanation": "Вторым словом — vam, im: treba li vam. После a — vama, njima: a njima treba kafa."
+    },
+    {
+      "id": "k63e09",
+      "type": "choice",
+      "prompt": "— Kome treba kafa?\n— ___",
+      "options": [
+        "Nama!",
+        "Nam!",
+        "Mi!"
+      ],
+      "answer": "Nama!",
+      "explanation": "На «kome?» отвечают полным: Nama! А mi — это «мы» или краткое «мне».",
+      "label": "Мини-диалог"
+    },
+    {
+      "id": "k63e10",
+      "type": "choice",
+      "prompt": "А ему жарко. — A ___ je vruće.",
+      "options": [
+        "njemu",
+        "mu",
+        "njoj"
+      ],
+      "answer": "njemu",
+      "explanation": "После a — полное: a njemu je vruće.",
+      "label": "Повторение"
+    },
+    {
+      "id": "k63e11",
+      "type": "word_bank",
+      "prompt": "Нам хорошо, а вам?",
+      "answer": "Nama je lijepo, a vama?",
+      "bank": [
+        "vama",
+        "a",
+        "lijepo",
+        "je",
+        "nama"
+      ],
+      "explanation": "Nama и vama сравнивают, поэтому обе полные."
+    },
+    {
+      "id": "k63e12",
+      "type": "word_bank",
+      "prompt": "Njima se sviđa ljeto, a nama zima.",
+      "answer": "Им нравится лето, а нам зима.",
+      "bank": [
+        "зима",
+        "нам",
+        "а",
+        "лето",
+        "нравится",
+        "им"
+      ],
+      "explanation": "njima — полное «им», im — краткое: nije im hladno → njima nije hladno."
+    },
+    {
+      "id": "k63e13",
+      "type": "choice",
+      "prompt": "Нам было хорошо на море. — Bilo ___ je lijepo na moru.",
+      "options": [
+        "nam",
+        "nama",
+        "mi"
+      ],
+      "answer": "nam",
+      "explanation": "Между bilo и je, без ударения — краткое: bilo nam je.",
+      "label": "Повторение"
+    },
+    {
+      "id": "k63e14",
+      "type": "gaps",
+      "title": "было и будет",
+      "rows": [
+        {
+          "text": "Juče ___ je bilo lijepo.",
+          "answers": [
+            "nam"
+          ],
+          "ru": "Вчера нам было хорошо."
+        },
+        {
+          "text": "A ___ je bilo hladno.",
+          "answers": [
+            "njima"
+          ],
+          "ru": "А им было холодно."
+        },
+        {
+          "text": "Sjutra će ___ biti toplo.",
+          "answers": [
+            "vam"
+          ],
+          "ru": "Завтра вам будет тепло."
+        },
+        {
+          "text": "A ___ će biti vruće.",
+          "answers": [
+            "nama"
+          ],
+          "ru": "А нам будет жарко."
+        }
+      ],
+      "decoys": [
+        "im",
+        "vama",
+        "meni"
+      ],
+      "explanation": "Краткое прячется между словами: juče nam je, sjutra će vam. Полное стоит впереди: a njima je bilo hladno."
+    },
+    {
+      "id": "k63e15",
+      "type": "word_bank",
+      "prompt": "Спасибо вам за помощь.",
+      "answer": "Hvala vam na pomoći.",
+      "bank": [
+        "pomoći",
+        "na",
+        "vam",
+        "hvala"
+      ],
+      "byEar": true
+    },
+    {
+      "id": "k63e16",
+      "type": "choice",
+      "prompt": "В магазине:\n— Hvala vam puno.\n— Hvala vama! Doviđenja!\n\nКто кого благодарит?",
+      "options": [
+        "Оба благодарят друг друга.",
+        "Только покупатель.",
+        "Только продавец."
+      ],
+      "answer": "Оба благодарят друг друга.",
+      "explanation": "Hvala vam — обычное «спасибо вам», краткое после hvala. Hvala vama! — «это вам спасибо»: благодарят в ответ, «вам» выделяют, поэтому полное.",
+      "label": "Мини-диалог"
+    },
+    {
+      "id": "k63e17",
+      "type": "word_bank",
+      "prompt": "Им нравится музыка, а нам нет.",
+      "answer": "Njima se sviđa muzika, a nama ne.",
+      "bank": [
+        "ne",
+        "nama",
+        "a",
+        "muzika",
+        "sviđa",
+        "se",
+        "njima"
+      ],
+      "explanation": "njima — полное «им», im — краткое: nije im hladno → njima nije hladno."
+    },
+    {
+      "id": "k63e18",
+      "type": "choice",
+      "prompt": "Соседи говорят: «Nama je hladno». Вы с подругой отвечаете: «А нам тепло».",
+      "options": [
+        "A nama je toplo.",
+        "A nam je toplo.",
+        "A mi je toplo."
+      ],
+      "answer": "A nama je toplo.",
+      "explanation": "После a — полное: a nama je toplo.",
+      "label": "Выбери фразу"
+    },
+    {
+      "id": "k63e19",
+      "type": "word_bank",
+      "prompt": "Нам нравится море, а им лес.",
+      "answer": "Nama se sviđa more, a njima šuma.",
+      "bank": [
+        "šuma",
+        "njima",
+        "a",
+        "more",
+        "sviđa",
+        "se",
+        "nama"
+      ],
+      "byEar": true
+    },
+    {
+      "id": "k63e20",
+      "type": "word_bank",
+      "prompt": "Bilo nam je lijepo, a njima hladno.",
+      "answer": "Нам было хорошо, а им холодно.",
+      "bank": [
+        "холодно",
+        "им",
+        "а",
+        "хорошо",
+        "было",
+        "нам"
+      ],
+      "explanation": "Вторым словом, без ударения — nam: Sviđa nam se. После a, с ударением — nama: A nama je vruće."
+    },
+    {
+      "id": "k63e21",
+      "type": "word_bank",
+      "prompt": "Вчера нам пришло письмо, а им пришла открытка.",
+      "answer": "Juče nam je došlo pismo, a njima je došla razglednica.",
+      "bank": [
+        "razglednica",
+        "došla",
+        "je",
+        "njima",
+        "a",
+        "pismo",
+        "došlo",
+        "je",
+        "nam",
+        "juče"
+      ],
+      "explanation": "nam — после juče, перед je: juče nam je došlo. njima — после a, само впереди: a njima je došla."
+    },
+    {
+      "id": "k63e22",
+      "type": "match",
+      "pairs": [
+        {
+          "ru": "Нам нравится.",
+          "me": "Sviđa nam se."
+        },
+        {
+          "ru": "А им — нет.",
+          "me": "A njima ne."
+        },
+        {
+          "ru": "Вам нужна помощь?",
+          "me": "Treba li vam pomoć?"
+        },
+        {
+          "ru": "Кому холодно? — Нам.",
+          "me": "Kome je hladno? — Nama."
+        }
+      ]
+    },
+    {
+      "id": "k63e23",
+      "type": "choice",
+      "prompt": "Вчера не было воды. — Juče nije ___ vode.",
+      "options": [
+        "bilo",
+        "bila",
+        "bio"
+      ],
+      "answer": "bilo",
+      "explanation": "Не было — всегда nije bilo: juče nije bilo vode.",
+      "label": "Повторение"
+    },
+    {
+      "id": "k63e24",
+      "type": "speaking",
+      "phrase": "Nama je lijepo, a vama?",
+      "translation": "Нам хорошо, а вам?"
+    },
+    {
+      "id": "k63e25",
+      "type": "speaking",
+      "phrase": "Njima se sviđa ova muzika, a nama ne.",
+      "translation": "Им нравится эта музыка, а нам нет."
+    },
+    {
+      "id": "k63e26",
+      "type": "repeat",
+      "phrase": "Hvala vam na pomoći!",
+      "translation": "Спасибо вам за помощь!"
+    }
+  ],
+  "words": [
+    {
+      "me": "nama",
+      "ru": "нам"
+    },
+    {
+      "me": "vama",
+      "ru": "вам"
+    },
+    {
+      "me": "njima",
+      "ru": "им"
+    }
+  ]
+}

@@ -4987,6 +4987,93 @@ L.append(dict(id='k62', title='Meni da, a tebi? Mi i meni', section=S4, words=[
     echo('Sviđa mi se more, a tebi?', 'Мне нравится море, а тебе?'),
 ]))
 
+# --- Урок 63 ---
+# «Кому» во множественном: nama, vama, njima рядом со знакомыми nam, vam, im
+# (bilo nam je lijepo, hvala vam, nije im hladno). Правило то же, что в уроке 62.
+NAMA = ('nama — полное «нам», nam — краткое. Как meni: полное ставят первым словом или после a, '
+        'когда «нам» выделяют.')
+NAM_NAMA = ('Вторым словом, без ударения — nam: Sviđa nam se. После a, с ударением — nama: '
+            'A nama je vruće.')
+VAMA = 'vama — полное «вам», vam — краткое, как в Hvala vam. Знакомо по «I vama!» — «И вам!».'
+NJIMA = 'njima — полное «им», im — краткое: nije im hladno → njima nije hladno.'
+L.append(dict(id='k63', title='Nama je lijepo, a vama? Nam i nama', section=S4, words=[
+    ('nama', 'нам'), ('vama', 'вам'), ('njima', 'им')],
+    ex=[
+    pick('Bilo nam je lijepo.\nNama je bilo lijepo.\n\nЧем отличаются?',
+         ['Во второй выделено «нам»: хорошо было именно нам.', 'Вторая — про будущее.',
+          'Ничем, вторая — ошибка.'],
+         'Во второй выделено «нам»: хорошо было именно нам.', explanation=NAMA, label='Сравни'),
+    dict(new('nama', 'нам', ['нам', 'нас', 'нами']), explanation=NAMA),
+    gaps('nam или nama', [
+        ('Sviđa ___ se more.', ['nam'], 'Нам нравится море.'),
+        ('A ___ se sviđa šuma.', ['nama'], 'А нам нравится лес.'),
+        ('Hladno ___ je.', ['nam'], 'Нам холодно.'),
+        ('A ___ je vruće.', ['nama'], 'А нам жарко.'),
+    ], ['vam', 'vama', 'mi'], NAM_NAMA),
+    dict(new('vama', 'вам', ['вам', 'вас', 'вами']), explanation=VAMA),
+    pick('— Treba li vam pomoć?\n— Nama ne treba, hvala. A vama?\n— I nama ne treba.\n\n'
+         'Кому нужна помощь?',
+         ['Никому.', 'Обоим.', 'Тем, кто спросил.'], 'Никому.',
+         explanation='Treba li vam — краткое после treba li. Nama ne treba, a vama? — сравнивают, '
+                     'поэтому полные.', label='Мини-диалог'),
+    dict(new('njima', 'им', ['им', 'их', 'ими']), explanation=NJIMA),
+    dict(pairs(('nam', 'nama'), ('vam', 'vama'), ('im', 'njima'), ('mi', 'meni')),
+         explanation='Слева краткие, справа полные: полные длиннее и с ударением.'),
+    gaps('вам и им', [
+        ('Treba li ___ pomoć?', ['vam'], 'Вам нужна помощь?'),
+        ('A ___ treba kafa.', ['njima'], 'А им нужен кофе.'),
+        ('Hladno ___ je.', ['im'], 'Им холодно.'),
+        ('A ___ je toplo?', ['vama'], 'А вам тепло?'),
+    ], ['nam', 'nama', 'njemu'],
+         'Вторым словом — vam, im: treba li vam. После a — vama, njima: a njima treba kafa.'),
+    pick('— Kome treba kafa?\n— ___', ['Nama!', 'Nam!', 'Mi!'], 'Nama!',
+         explanation='На «kome?» отвечают полным: Nama! А mi — это «мы» или краткое «мне».',
+         label='Мини-диалог'),
+    pick('А ему жарко. — A ___ je vruće.', ['njemu', 'mu', 'njoj'], 'njemu',
+         explanation='После a — полное: a njemu je vruće.', label='Повторение'),
+    dict(bank('Нам хорошо, а вам?', 'Nama je lijepo, a vama?', ['vama', 'a', 'lijepo', 'je', 'nama']),
+         explanation='Nama и vama сравнивают, поэтому обе полные.'),
+    dict(rubank('Njima se sviđa ljeto, a nama zima.', 'Им нравится лето, а нам зима.',
+                ['зима', 'нам', 'а', 'лето', 'нравится', 'им']), explanation=NJIMA),
+    pick('Нам было хорошо на море. — Bilo ___ je lijepo na moru.', ['nam', 'nama', 'mi'], 'nam',
+         explanation='Между bilo и je, без ударения — краткое: bilo nam je.', label='Повторение'),
+    gaps('было и будет', [
+        ('Juče ___ je bilo lijepo.', ['nam'], 'Вчера нам было хорошо.'),
+        ('A ___ je bilo hladno.', ['njima'], 'А им было холодно.'),
+        ('Sjutra će ___ biti toplo.', ['vam'], 'Завтра вам будет тепло.'),
+        ('A ___ će biti vruće.', ['nama'], 'А нам будет жарко.'),
+    ], ['im', 'vama', 'meni'],
+         'Краткое прячется между словами: juče nam je, sjutra će vam. Полное стоит впереди: '
+         'a njima je bilo hladno.'),
+    earbank('Hvala vam na pomoći.', 'Спасибо вам за помощь.', ['pomoći', 'na', 'vam', 'hvala']),
+    pick('В магазине:\n— Hvala vam puno.\n— Hvala vama! Doviđenja!\n\nКто кого благодарит?',
+         ['Оба благодарят друг друга.', 'Только покупатель.', 'Только продавец.'],
+         'Оба благодарят друг друга.',
+         explanation='Hvala vam — обычное «спасибо вам», краткое после hvala. Hvala vama! — «это вам '
+                     'спасибо»: благодарят в ответ, «вам» выделяют, поэтому полное.', label='Мини-диалог'),
+    dict(bank('Им нравится музыка, а нам нет.', 'Njima se sviđa muzika, a nama ne.',
+              ['ne', 'nama', 'a', 'muzika', 'sviđa', 'se', 'njima']), explanation=NJIMA),
+    pick('Соседи говорят: «Nama je hladno». Вы с подругой отвечаете: «А нам тепло».',
+         ['A nama je toplo.', 'A nam je toplo.', 'A mi je toplo.'], 'A nama je toplo.',
+         explanation='После a — полное: a nama je toplo.', label='Выбери фразу'),
+    earbank('Nama se sviđa more, a njima šuma.', 'Нам нравится море, а им лес.',
+            ['šuma', 'njima', 'a', 'more', 'sviđa', 'se', 'nama']),
+    dict(rubank('Bilo nam je lijepo, a njima hladno.', 'Нам было хорошо, а им холодно.',
+                ['холодно', 'им', 'а', 'хорошо', 'было', 'нам']), explanation=NAM_NAMA),
+    dict(bank('Вчера нам пришло письмо, а им пришла открытка.',
+              'Juče nam je došlo pismo, a njima je došla razglednica.',
+              ['razglednica', 'došla', 'je', 'njima', 'a', 'pismo', 'došlo', 'je', 'nam', 'juče']),
+         explanation='nam — после juče, перед je: juče nam je došlo. njima — после a, само впереди: '
+                     'a njima je došla.'),
+    pairs(('Нам нравится.', 'Sviđa nam se.'), ('А им — нет.', 'A njima ne.'),
+          ('Вам нужна помощь?', 'Treba li vam pomoć?'), ('Кому холодно? — Нам.', 'Kome je hladno? — Nama.')),
+    pick('Вчера не было воды. — Juče nije ___ vode.', ['bilo', 'bila', 'bio'], 'bilo',
+         explanation='Не было — всегда nije bilo: juče nije bilo vode.', label='Повторение'),
+    say('Nama je lijepo, a vama?', 'Нам хорошо, а вам?'),
+    say('Njima se sviđa ova muzika, a nama ne.', 'Им нравится эта музыка, а нам нет.'),
+    echo('Hvala vam na pomoći!', 'Спасибо вам за помощь!'),
+]))
+
 # Убраны по жалобам Кати 170, 171 (30.09.2026): вопрос того же слова сразу
 # после «нового слова» повторял его. Номера остальных заданий не сдвигаются —
 # id задания это ключ карточки SRS, и по урокам 1–2 прогресс уже есть.
