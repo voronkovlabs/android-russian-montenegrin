@@ -386,6 +386,12 @@
       "title": "Nije bilo struje. Ne bacajte smeće!",
       "file": "k61.json",
       "section": "Раздел 4"
+    },
+    {
+      "id": "k62",
+      "title": "Meni da, a tebi? Mi i meni",
+      "file": "k62.json",
+      "section": "Раздел 4"
     }
   ]
 }

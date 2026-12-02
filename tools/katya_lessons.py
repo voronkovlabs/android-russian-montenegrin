@@ -4897,6 +4897,96 @@ L.append(dict(id='k61', title='Nije bilo struje. Ne bacajte smeće!', section=S4
     echo('Sjutra će biti gužva na moru.', 'Завтра на море будет многолюдно.'),
 ]))
 
+# --- Урок 62 ---
+# «Кому» полностью: meni, tebi, njemu, njoj рядом со знакомыми mi, ti, mu, joj.
+# Краткое — вторым словом, без ударения; полное — в начале, после a, ответом
+# одним словом. Повторение: sviđa se, hladno mi je, bilo / biće, treba li ti.
+MENI = ('meni — полное «мне», mi — краткое. Полное ставят первым словом или после a, '
+        'когда «мне» выделяют: Meni se sviđa — нравится именно мне.')
+MI_MENI = ('Вторым словом, без ударения — mi: Sviđa mi se. После a, с ударением — meni: '
+           'A meni je toplo.')
+TEBI = ('tebi — полное «тебе», ti — краткое. Знакомо по «I tebi!» — «И тебе!»: '
+        'одно слово с ударением, значит полное.')
+NJEMU = 'njemu — полное «ему», mu — краткое: sviđa mu se → njemu se sviđa.'
+NJOJ = 'njoj — полное «ей», joj — краткое: hladno joj je → njoj je hladno.'
+KOME = 'kome — «кому?». Отвечают одним словом, и оно полное: Kome je hladno? — Meni.'
+L.append(dict(id='k62', title='Meni da, a tebi? Mi i meni', section=S4, words=[
+    ('meni', 'мне'), ('tebi', 'тебе'), ('njemu', 'ему'), ('njoj', 'ей'), ('kome', 'кому'),
+    ('razglednica', 'открытка')],
+    ex=[
+    pick('Sviđa mi se more.\nMeni se sviđa more.\n\nЧем отличаются?',
+         ['Во второй выделено «мне»: нравится именно мне.', 'Вторая — про прошлое.',
+          'Ничем, вторая — ошибка.'],
+         'Во второй выделено «мне»: нравится именно мне.', explanation=MENI, label='Сравни'),
+    dict(new('meni', 'мне', ['мне', 'меня', 'мной']), explanation=MENI),
+    gaps('mi или meni', [
+        ('Sviđa ___ se more.', ['mi'], 'Мне нравится море.'),
+        ('A ___ se sviđa šuma.', ['meni'], 'А мне нравится лес.'),
+        ('Hladno ___ je.', ['mi'], 'Мне холодно.'),
+        ('A ___ je toplo.', ['meni'], 'А мне тепло.'),
+    ], ['ti', 'tebi', 'je'], MI_MENI),
+    dict(new('tebi', 'тебе', ['тебе', 'тебя', 'тобой']), explanation=TEBI),
+    pick('— Sviđa li ti se more danas, Katarina?\n— Meni se sviđa. A tebi, Sandra?\n'
+         '— Meni ne, meni je hladno.\n\nКому не нравится море?',
+         ['Сандре.', 'Катарине.', 'Обеим.'], 'Сандре.',
+         explanation='«Мне» и «тебе» сравнивают, поэтому полные: Meni se sviđa. A tebi? Meni ne.',
+         label='Мини-диалог'),
+    dict(new('njemu', 'ему', ['ему', 'его', 'им']), explanation=NJEMU),
+    dict(new('njoj', 'ей', ['ей', 'её', 'ему']), explanation=NJOJ),
+    dict(pairs(('mi', 'meni'), ('ti', 'tebi'), ('mu', 'njemu'), ('joj', 'njoj')),
+         explanation='Слева краткие, справа полные: полные длиннее и с ударением.'),
+    gaps('ему и ей', [
+        ('Sviđa ___ se kafa.', ['mu'], 'Ему нравится кофе.'),
+        ('A ___ se sviđa čaj.', ['njoj'], 'А ей нравится чай.'),
+        ('Hladno ___ je.', ['joj'], 'Ей холодно.'),
+        ('A ___ je vruće.', ['njemu'], 'А ему жарко.'),
+    ], ['mi', 'meni', 'tebi'],
+         'Вторым словом — mu, joj: sviđa mu se. После a — njemu, njoj: a njoj se sviđa.'),
+    dict(new('kome', 'кому', ['кому', 'кто', 'кого']), explanation=KOME),
+    pick('— Kome je hladno?\n— ___', ['Meni.', 'Mi.', 'Ja.'], 'Meni.',
+         explanation='На «kome?» отвечают полным: Meni. Краткое mi одно не стоит.', label='Мини-диалог'),
+    dict(bank('Мне холодно, а тебе?', 'Hladno mi je, a tebi?', ['tebi', 'a', 'je', 'mi', 'hladno']),
+         explanation='Hladno mi je — mi вторым словом. a tebi — после a полное.'),
+    dict(rubank('Njemu se sviđa more, a njoj ne.', 'Ему нравится море, а ей нет.',
+                ['нет', 'ей', 'а', 'море', 'нравится', 'ему']),
+         also=['Ему море нравится, а ей нет.'], explanation=NJEMU),
+    pick('Тебе нужна помощь? — Treba li ___ pomoć?', ['ti', 'tebi', 'te'], 'ti',
+         explanation='После treba li, без ударения — краткое: Treba li ti pomoć?', label='Повторение'),
+    gaps('было и будет', [
+        ('Juče ___ je bilo hladno.', ['mi'], 'Вчера мне было холодно.'),
+        ('A ___ je bilo toplo.', ['meni'], 'А мне было тепло.'),
+        ('Sjutra će ___ biti toplo.', ['ti'], 'Завтра тебе будет тепло.'),
+        ('A ___ će biti hladno.', ['njemu'], 'А ему будет холодно.'),
+    ], ['joj', 'njoj', 'tebi'],
+         'Краткое прячется между словами: juče mi je, sjutra će ti. Полное стоит впереди: '
+         'a meni je bilo toplo.'),
+    pick('Вчера не было света. — Juče ___ bilo struje.', ['nije', 'nema', 'neće'], 'nije',
+         explanation='Не было — nije bilo: juče nije bilo struje.', label='Повторение'),
+    earbank('Njoj se sviđa crvena haljina.', 'Ей нравится красное платье.',
+            ['haljina', 'crvena', 'sviđa', 'se', 'njoj']),
+    dict(bank('А мне нравится чай.', 'A meni se sviđa čaj.', ['čaj', 'sviđa', 'se', 'meni', 'a']),
+         explanation=MI_MENI),
+    dict(rubank('Bilo joj je hladno, a njemu toplo.', 'Ей было холодно, а ему тепло.',
+                ['тепло', 'ему', 'а', 'холодно', 'было', 'ей']), explanation=NJOJ),
+    earbank('Treba li ti pomoć?', 'Тебе нужна помощь?', ['pomoć', 'ti', 'li', 'treba']),
+    pick('Подруга говорит: «Sviđa mi se more». Ты хочешь сказать: «А мне — нет».',
+         ['A meni ne.', 'A mi ne.', 'A ja ne.'], 'A meni ne.',
+         explanation='После a — полное: a meni ne.', label='Выбери фразу'),
+    dict(new('razglednica', 'открытка', ['открытка', 'письмо', 'марка']),
+         explanation='razglednica — открытка с видом, женского рода: lijepa razglednica.'),
+    dict(bank('Вчера мне пришло письмо от мамы, а ему пришла открытка от бабушки.',
+              'Juče mi je došlo pismo od mame, a njemu je došla razglednica od babe.',
+              ['babe', 'od', 'razglednica', 'došla', 'je', 'njemu', 'a',
+               'mame', 'od', 'pismo', 'došlo', 'je', 'mi', 'juče']),
+         explanation='mi — после juče, перед je: juče mi je došlo. njemu — после a, само впереди: '
+                     'a njemu je došla. pismo среднего рода — došlo, razglednica женского — došla.'),
+    pairs(('Мне нравится.', 'Sviđa mi se.'), ('А мне — нет.', 'A meni ne.'),
+          ('Тебе нужна помощь?', 'Treba li ti pomoć?'), ('Кому холодно?', 'Kome je hladno?')),
+    say('Meni je hladno, a tebi je toplo.', 'Мне холодно, а тебе тепло.'),
+    say('Njemu se sviđa more, a njoj ne.', 'Ему нравится море, а ей нет.'),
+    echo('Sviđa mi se more, a tebi?', 'Мне нравится море, а тебе?'),
+]))
+
 # Убраны по жалобам Кати 170, 171 (30.09.2026): вопрос того же слова сразу
 # после «нового слова» повторял его. Номера остальных заданий не сдвигаются —
 # id задания это ключ карточки SRS, и по урокам 1–2 прогресс уже есть.

@@ -1,0 +1,497 @@
+{
+  "id": "k62",
+  "title": "Meni da, a tebi? Mi i meni",
+  "exercises": [
+    {
+      "id": "k62e01",
+      "type": "choice",
+      "prompt": "Sviđa mi se more.\nMeni se sviđa more.\n\nЧем отличаются?",
+      "options": [
+        "Во второй выделено «мне»: нравится именно мне.",
+        "Вторая — про прошлое.",
+        "Ничем, вторая — ошибка."
+      ],
+      "answer": "Во второй выделено «мне»: нравится именно мне.",
+      "explanation": "meni — полное «мне», mi — краткое. Полное ставят первым словом или после a, когда «мне» выделяют: Meni se sviđa — нравится именно мне.",
+      "label": "Сравни"
+    },
+    {
+      "id": "k62e02",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "meni",
+      "hint": "meni — мне",
+      "options": [
+        "мне",
+        "меня",
+        "мной"
+      ],
+      "answer": "мне",
+      "explanation": "meni — полное «мне», mi — краткое. Полное ставят первым словом или после a, когда «мне» выделяют: Meni se sviđa — нравится именно мне.",
+      "example": "Meni treba kafa. — Мне нужен кофе."
+    },
+    {
+      "id": "k62e03",
+      "type": "gaps",
+      "title": "mi или meni",
+      "rows": [
+        {
+          "text": "Sviđa ___ se more.",
+          "answers": [
+            "mi"
+          ],
+          "ru": "Мне нравится море."
+        },
+        {
+          "text": "A ___ se sviđa šuma.",
+          "answers": [
+            "meni"
+          ],
+          "ru": "А мне нравится лес."
+        },
+        {
+          "text": "Hladno ___ je.",
+          "answers": [
+            "mi"
+          ],
+          "ru": "Мне холодно."
+        },
+        {
+          "text": "A ___ je toplo.",
+          "answers": [
+            "meni"
+          ],
+          "ru": "А мне тепло."
+        }
+      ],
+      "decoys": [
+        "ti",
+        "tebi",
+        "je"
+      ],
+      "explanation": "Вторым словом, без ударения — mi: Sviđa mi se. После a, с ударением — meni: A meni je toplo."
+    },
+    {
+      "id": "k62e04",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "tebi",
+      "hint": "tebi — тебе",
+      "options": [
+        "тебе",
+        "тебя",
+        "тобой"
+      ],
+      "answer": "тебе",
+      "explanation": "tebi — полное «тебе», ti — краткое. Знакомо по «I tebi!» — «И тебе!»: одно слово с ударением, значит полное.",
+      "example": "Tebi treba voda. — Тебе нужна вода."
+    },
+    {
+      "id": "k62e05",
+      "type": "choice",
+      "prompt": "— Sviđa li ti se more danas, Katarina?\n— Meni se sviđa. A tebi, Sandra?\n— Meni ne, meni je hladno.\n\nКому не нравится море?",
+      "options": [
+        "Сандре.",
+        "Катарине.",
+        "Обеим."
+      ],
+      "answer": "Сандре.",
+      "explanation": "«Мне» и «тебе» сравнивают, поэтому полные: Meni se sviđa. A tebi? Meni ne.",
+      "label": "Мини-диалог"
+    },
+    {
+      "id": "k62e06",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "njemu",
+      "hint": "njemu — ему",
+      "options": [
+        "ему",
+        "его",
+        "им"
+      ],
+      "answer": "ему",
+      "explanation": "njemu — полное «ему», mu — краткое: sviđa mu se → njemu se sviđa.",
+      "example": "Njemu treba pomoć. — Ему нужна помощь."
+    },
+    {
+      "id": "k62e07",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "njoj",
+      "hint": "njoj — ей",
+      "options": [
+        "ей",
+        "её",
+        "ему"
+      ],
+      "answer": "ей",
+      "explanation": "njoj — полное «ей», joj — краткое: hladno joj je → njoj je hladno.",
+      "example": "Njoj je toplo. — Ей тепло."
+    },
+    {
+      "id": "k62e08",
+      "type": "match",
+      "pairs": [
+        {
+          "ru": "mi",
+          "me": "meni"
+        },
+        {
+          "ru": "ti",
+          "me": "tebi"
+        },
+        {
+          "ru": "mu",
+          "me": "njemu"
+        },
+        {
+          "ru": "joj",
+          "me": "njoj"
+        }
+      ],
+      "explanation": "Слева краткие, справа полные: полные длиннее и с ударением."
+    },
+    {
+      "id": "k62e09",
+      "type": "gaps",
+      "title": "ему и ей",
+      "rows": [
+        {
+          "text": "Sviđa ___ se kafa.",
+          "answers": [
+            "mu"
+          ],
+          "ru": "Ему нравится кофе."
+        },
+        {
+          "text": "A ___ se sviđa čaj.",
+          "answers": [
+            "njoj"
+          ],
+          "ru": "А ей нравится чай."
+        },
+        {
+          "text": "Hladno ___ je.",
+          "answers": [
+            "joj"
+          ],
+          "ru": "Ей холодно."
+        },
+        {
+          "text": "A ___ je vruće.",
+          "answers": [
+            "njemu"
+          ],
+          "ru": "А ему жарко."
+        }
+      ],
+      "decoys": [
+        "mi",
+        "meni",
+        "tebi"
+      ],
+      "explanation": "Вторым словом — mu, joj: sviđa mu se. После a — njemu, njoj: a njoj se sviđa."
+    },
+    {
+      "id": "k62e10",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "kome",
+      "hint": "kome — кому",
+      "options": [
+        "кому",
+        "кто",
+        "кого"
+      ],
+      "answer": "кому",
+      "explanation": "kome — «кому?». Отвечают одним словом, и оно полное: Kome je hladno? — Meni.",
+      "example": "Kome je toplo? — Кому тепло?"
+    },
+    {
+      "id": "k62e11",
+      "type": "choice",
+      "prompt": "— Kome je hladno?\n— ___",
+      "options": [
+        "Meni.",
+        "Mi.",
+        "Ja."
+      ],
+      "answer": "Meni.",
+      "explanation": "На «kome?» отвечают полным: Meni. Краткое mi одно не стоит.",
+      "label": "Мини-диалог"
+    },
+    {
+      "id": "k62e12",
+      "type": "word_bank",
+      "prompt": "Мне холодно, а тебе?",
+      "answer": "Hladno mi je, a tebi?",
+      "bank": [
+        "tebi",
+        "a",
+        "je",
+        "mi",
+        "hladno"
+      ],
+      "explanation": "Hladno mi je — mi вторым словом. a tebi — после a полное."
+    },
+    {
+      "id": "k62e13",
+      "type": "word_bank",
+      "prompt": "Njemu se sviđa more, a njoj ne.",
+      "answer": "Ему нравится море, а ей нет.",
+      "bank": [
+        "нет",
+        "ей",
+        "а",
+        "море",
+        "нравится",
+        "ему"
+      ],
+      "also": [
+        "Ему море нравится, а ей нет."
+      ],
+      "explanation": "njemu — полное «ему», mu — краткое: sviđa mu se → njemu se sviđa."
+    },
+    {
+      "id": "k62e14",
+      "type": "choice",
+      "prompt": "Тебе нужна помощь? — Treba li ___ pomoć?",
+      "options": [
+        "ti",
+        "tebi",
+        "te"
+      ],
+      "answer": "ti",
+      "explanation": "После treba li, без ударения — краткое: Treba li ti pomoć?",
+      "label": "Повторение"
+    },
+    {
+      "id": "k62e15",
+      "type": "gaps",
+      "title": "было и будет",
+      "rows": [
+        {
+          "text": "Juče ___ je bilo hladno.",
+          "answers": [
+            "mi"
+          ],
+          "ru": "Вчера мне было холодно."
+        },
+        {
+          "text": "A ___ je bilo toplo.",
+          "answers": [
+            "meni"
+          ],
+          "ru": "А мне было тепло."
+        },
+        {
+          "text": "Sjutra će ___ biti toplo.",
+          "answers": [
+            "ti"
+          ],
+          "ru": "Завтра тебе будет тепло."
+        },
+        {
+          "text": "A ___ će biti hladno.",
+          "answers": [
+            "njemu"
+          ],
+          "ru": "А ему будет холодно."
+        }
+      ],
+      "decoys": [
+        "joj",
+        "njoj",
+        "tebi"
+      ],
+      "explanation": "Краткое прячется между словами: juče mi je, sjutra će ti. Полное стоит впереди: a meni je bilo toplo."
+    },
+    {
+      "id": "k62e16",
+      "type": "choice",
+      "prompt": "Вчера не было света. — Juče ___ bilo struje.",
+      "options": [
+        "nije",
+        "nema",
+        "neće"
+      ],
+      "answer": "nije",
+      "explanation": "Не было — nije bilo: juče nije bilo struje.",
+      "label": "Повторение"
+    },
+    {
+      "id": "k62e17",
+      "type": "word_bank",
+      "prompt": "Ей нравится красное платье.",
+      "answer": "Njoj se sviđa crvena haljina.",
+      "bank": [
+        "haljina",
+        "crvena",
+        "sviđa",
+        "se",
+        "njoj"
+      ],
+      "byEar": true
+    },
+    {
+      "id": "k62e18",
+      "type": "word_bank",
+      "prompt": "А мне нравится чай.",
+      "answer": "A meni se sviđa čaj.",
+      "bank": [
+        "čaj",
+        "sviđa",
+        "se",
+        "meni",
+        "a"
+      ],
+      "explanation": "Вторым словом, без ударения — mi: Sviđa mi se. После a, с ударением — meni: A meni je toplo."
+    },
+    {
+      "id": "k62e19",
+      "type": "word_bank",
+      "prompt": "Bilo joj je hladno, a njemu toplo.",
+      "answer": "Ей было холодно, а ему тепло.",
+      "bank": [
+        "тепло",
+        "ему",
+        "а",
+        "холодно",
+        "было",
+        "ей"
+      ],
+      "explanation": "njoj — полное «ей», joj — краткое: hladno joj je → njoj je hladno."
+    },
+    {
+      "id": "k62e20",
+      "type": "word_bank",
+      "prompt": "Тебе нужна помощь?",
+      "answer": "Treba li ti pomoć?",
+      "bank": [
+        "pomoć",
+        "ti",
+        "li",
+        "treba"
+      ],
+      "byEar": true
+    },
+    {
+      "id": "k62e21",
+      "type": "choice",
+      "prompt": "Подруга говорит: «Sviđa mi se more». Ты хочешь сказать: «А мне — нет».",
+      "options": [
+        "A meni ne.",
+        "A mi ne.",
+        "A ja ne."
+      ],
+      "answer": "A meni ne.",
+      "explanation": "После a — полное: a meni ne.",
+      "label": "Выбери фразу"
+    },
+    {
+      "id": "k62e22",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "razglednica",
+      "hint": "razglednica — открытка",
+      "options": [
+        "открытка",
+        "письмо",
+        "марка"
+      ],
+      "answer": "открытка",
+      "explanation": "razglednica — открытка с видом, женского рода: lijepa razglednica.",
+      "example": "Ovo je lijepa razglednica. — Это красивая открытка."
+    },
+    {
+      "id": "k62e23",
+      "type": "word_bank",
+      "prompt": "Вчера мне пришло письмо от мамы, а ему пришла открытка от бабушки.",
+      "answer": "Juče mi je došlo pismo od mame, a njemu je došla razglednica od babe.",
+      "bank": [
+        "babe",
+        "od",
+        "razglednica",
+        "došla",
+        "je",
+        "njemu",
+        "a",
+        "mame",
+        "od",
+        "pismo",
+        "došlo",
+        "je",
+        "mi",
+        "juče"
+      ],
+      "explanation": "mi — после juče, перед je: juče mi je došlo. njemu — после a, само впереди: a njemu je došla. pismo среднего рода — došlo, razglednica женского — došla."
+    },
+    {
+      "id": "k62e24",
+      "type": "match",
+      "pairs": [
+        {
+          "ru": "Мне нравится.",
+          "me": "Sviđa mi se."
+        },
+        {
+          "ru": "А мне — нет.",
+          "me": "A meni ne."
+        },
+        {
+          "ru": "Тебе нужна помощь?",
+          "me": "Treba li ti pomoć?"
+        },
+        {
+          "ru": "Кому холодно?",
+          "me": "Kome je hladno?"
+        }
+      ]
+    },
+    {
+      "id": "k62e25",
+      "type": "speaking",
+      "phrase": "Meni je hladno, a tebi je toplo.",
+      "translation": "Мне холодно, а тебе тепло."
+    },
+    {
+      "id": "k62e26",
+      "type": "speaking",
+      "phrase": "Njemu se sviđa more, a njoj ne.",
+      "translation": "Ему нравится море, а ей нет."
+    },
+    {
+      "id": "k62e27",
+      "type": "repeat",
+      "phrase": "Sviđa mi se more, a tebi?",
+      "translation": "Мне нравится море, а тебе?"
+    }
+  ],
+  "words": [
+    {
+      "me": "meni",
+      "ru": "мне"
+    },
+    {
+      "me": "tebi",
+      "ru": "тебе"
+    },
+    {
+      "me": "njemu",
+      "ru": "ему"
+    },
+    {
+      "me": "njoj",
+      "ru": "ей"
+    },
+    {
+      "me": "kome",
+      "ru": "кому"
+    },
+    {
+      "me": "razglednica",
+      "ru": "открытка"
+    }
+  ]
+}
