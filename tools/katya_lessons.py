@@ -5634,6 +5634,93 @@ L.append(dict(id='k69', title='Koliko često? Uvijek, ponekad, rijetko', section
     echo('Koliko često ideš na more?', 'Как часто ты ходишь на море?'),
 ]))
 
+# --- Урок 70, абсурдный ---
+# Десятки 30–90 и как из них складываются двузначные: sedamdeset tri. Какое слово
+# после числа — решает последнее слово: jedna kornjača, dvije kornjače, pet kornjača.
+# Крокодилы гуляли, черепахи будут есть картошку фри, зубы кусают яблоко.
+DESET = 'Десятки — число + deset, как по-русски: dvadeset, trideset.'
+SLOZENO = ('Сначала десятки, потом единицы, отдельными словами, как по-русски: sedamdeset tri — '
+           'семьдесят три. Можно и с i: sedamdeset i tri.')
+POSLIJE = ('Какое слово после числа, решает последнее слово числа: dvadeset jedna kornjača, '
+           'trideset dvije kornjače, pedeset osam kornjača — как jedna, dvije, pet.')
+KROKODILI = ('tri — значит krokodila, как tri krokodila. С dva, tri, četiri в прошедшем мужской '
+             'род получает -a: su šetala. Так в книгах; в разговоре услышишь и su šetali.')
+OD_PET = ('С пяти и дальше глагол как с «оно»: pedeset pasa jede. По-русски так тоже можно: '
+          '«пятьдесят собак ест».')
+L.append(dict(id='k70', title='Sedamdeset tri krokodila. Brojevi do devedeset', section=S5, words=[
+    ('trideset', 'тридцать'), ('četrdeset', 'сорок'), ('pedeset', 'пятьдесят'),
+    ('šezdeset', 'шестьдесят'), ('sedamdeset', 'семьдесят'), ('osamdeset', 'восемьдесят'),
+    ('devedeset', 'девяносто'), ('zub', 'зуб'), ('gristi', 'кусать')],
+    ex=[
+    pick('Я пью чай три раза в день. — Pijem čaj tri ___ dnevno.', ['puta', 'put', 'sata'], 'puta',
+         explanation='dva, tri, pet — всегда puta.', label='Повторение'),
+    dict(new('trideset', 'тридцать', ['тридцать', 'тринадцать', 'три']),
+         explanation='tri + deset = trideset. Как dvadeset: dva + deset.'),
+    dict(new('četrdeset', 'сорок', ['сорок', 'четырнадцать', 'четыре']),
+         explanation='četiri + deset, одно i выпадает: četrdeset. Не похоже на «сорок», зато '
+                     'похоже на četrnaest.'),
+    dict(new('pedeset', 'пятьдесят', ['пятьдесят', 'пятнадцать', 'пять']),
+         explanation='pet + deset, t звучит как d: pedeset.'),
+    dict(new('šezdeset', 'шестьдесят', ['шестьдесят', 'шестнадцать', 'шесть']),
+         explanation='šest + deset: t выпадает, š звучит как ž — šezdeset.'),
+    dict(pairs(('20', 'dvadeset'), ('30', 'trideset'), ('40', 'četrdeset'), ('50', 'pedeset'),
+               ('60', 'šezdeset')), explanation=DESET),
+    dict(new('sedamdeset', 'семьдесят', ['семьдесят', 'семнадцать', 'семь']),
+         explanation='sedam + deset = sedamdeset.'),
+    dict(new('osamdeset', 'восемьдесят', ['восемьдесят', 'восемнадцать', 'восемь']),
+         explanation='osam + deset = osamdeset.'),
+    dict(new('devedeset', 'девяносто', ['девяносто', 'девятнадцать', 'девять']),
+         explanation='devet + deset, t выпадает: devedeset. Не похоже на «девяносто», зато всё по '
+                     'одному правилу.'),
+    dict(pairs(('13', 'trinaest'), ('30', 'trideset'), ('15', 'petnaest'), ('50', 'pedeset'),
+               ('90', 'devedeset')),
+         explanation='-naest — «-надцать», -deset — «-десят».'),
+    pick('Как сказать 73?', ['sedamdeset tri', 'tri sedamdeset', 'sedamnaest tri'], 'sedamdeset tri',
+         explanation=SLOZENO, label='Выбери верное'),
+    pick('Sedamdeset tri krokodila su šetala u šumi.',
+         ['Семьдесят три крокодила гуляли в лесу.', 'Тридцать семь крокодилов гуляли в лесу.',
+          'Семьдесят три крокодила спали в лесу.'],
+         'Семьдесят три крокодила гуляли в лесу.', explanation=KROKODILI, label='Переведи'),
+    gaps('kornjača или kornjače', [
+        ('dvadeset jedna ___', ['kornjača'], 'двадцать одна черепаха'),
+        ('trideset dvije ___', ['kornjače'], 'тридцать две черепахи'),
+        ('četrdeset tri ___', ['kornjače'], 'сорок три черепахи'),
+        ('pedeset osam ___', ['kornjača'], 'пятьдесят восемь черепах'),
+    ], ['kornjaču'], POSLIJE),
+    dict(bank('Пятьдесят восемь черепах будут есть картошку фри.',
+              'Pedeset osam kornjača će jesti pomfrit.',
+              ['pomfrit', 'jesti', 'će', 'kornjača', 'osam', 'pedeset']),
+         explanation='osam — от пяти: kornjača. Будущее: će jesti.'),
+    dict(new('zub', 'зуб', ['зуб', 'рот', 'нос']),
+         explanation='zub — зуб, мужской род: dva zuba, pet zuba.'),
+    dict(new('gristi', 'кусать', ['кусать', 'жевать', 'глотать'], label='Новый глагол'),
+         explanation='gristi — кусать: grizem, grizeš, grize, grizemo, grizete, grizu.'),
+    dict(bank('Тридцать два зуба кусают яблоко.', 'Trideset dva zuba grizu jabuku.',
+              ['jabuku', 'grizu', 'zuba', 'dva', 'trideset']),
+         explanation='dva — значит zuba, как dva brata. Они кусают — grizu.'),
+    pick('Пятьдесят собак едят куриный суп. — Pedeset pasa ___ pileću supu.', ['jede', 'jedu', 'jedem'],
+         'jede', explanation=OD_PET, label='Вставь слово'),
+    dict(earbank('Šezdeset pet mačaka spava na jednom krevetu.', 'Шестьдесят пять кошек спят на одной кровати.',
+            ['krevetu', 'jednom', 'na', 'spava', 'mačaka', 'pet', 'šezdeset']),
+         explanation='na jednom krevetu — на одной кровати: jedan → jednom, как krevet → krevetu.'),
+    dict(rubank('Četrdeset krava će piti kafu u kafiću.', 'Сорок коров будут пить кофе в кафе.',
+                ['кафе', 'в', 'кофе', 'пить', 'будут', 'коров', 'сорок']),
+         explanation='četrdeset — от пяти: krava, как deset krava.'),
+    pick('Koliko je trideset i četrdeset?', ['sedamdeset', 'sedamnaest', 'četrdeset tri'], 'sedamdeset',
+         explanation='30 + 40 = 70.', label='Сосчитай'),
+    pick('Koliko je dvadeset i dvadeset dva?', ['četrdeset dva', 'dvadeset četiri', 'četrnaest'],
+         'četrdeset dva', explanation='20 + 22 = 42.', label='Сосчитай'),
+    pick('Кошка всегда спит. — Mačka ___ spava.', ['uvijek', 'često', 'nikad'], 'uvijek',
+         explanation='uvijek — всегда.', label='Повторение'),
+    pick('Ты считаешь коней на пляже. Их сорок четыре. Что скажешь?',
+         ['Ovdje ima četrdeset četiri konja!', 'Ovdje ima četrnaest konja!',
+          'Ovdje ima četiri konja!'], 'Ovdje ima četrdeset četiri konja!',
+         explanation='Ovdje ima… — здесь есть… četiri — значит konja, как dva brata.', label='Что скажешь?'),
+    say('Sedamdeset tri krokodila su šetala u šumi.', 'Семьдесят три крокодила гуляли в лесу.'),
+    say('Pedeset osam kornjača će jesti pomfrit.', 'Пятьдесят восемь черепах будут есть картошку фри.'),
+    echo('Trideset dva zuba grizu jabuku.', 'Тридцать два зуба кусают яблоко.'),
+]))
+
 # Убраны по жалобам Кати 170, 171 (30.09.2026): вопрос того же слова сразу
 # после «нового слова» повторял его. Номера остальных заданий не сдвигаются —
 # id задания это ключ карточки SRS, и по урокам 1–2 прогресс уже есть.

@@ -441,6 +441,12 @@
       "title": "Koliko često? Uvijek, ponekad, rijetko",
       "file": "k69.json",
       "section": "Раздел 5"
+    },
+    {
+      "id": "k70",
+      "title": "Sedamdeset tri krokodila. Brojevi do devedeset",
+      "file": "k70.json",
+      "section": "Раздел 5"
     }
   ]
 }

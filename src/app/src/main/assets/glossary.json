@@ -1990,7 +1990,11 @@
   "devetnaest": "девятнадцать",
   "odlaziti": "уходить, уезжать",
   "odlazi": "уходит, уезжает (odlaziti)",
-  "rijetko": "редко"
+  "rijetko": "редко",
+  "konja": "коня, коней (от konj)",
+  "grizu": "кусают (от gristi)",
+  "grizem": "кусаю (от gristi)",
+  "zuba": "зуба, зубов (от zub)"
  },
  "ru": {
   "а": "a",

@@ -1,0 +1,456 @@
+{
+  "id": "k70",
+  "title": "Sedamdeset tri krokodila. Brojevi do devedeset",
+  "exercises": [
+    {
+      "id": "k70e01",
+      "type": "choice",
+      "prompt": "Я пью чай три раза в день. — Pijem čaj tri ___ dnevno.",
+      "options": [
+        "puta",
+        "put",
+        "sata"
+      ],
+      "answer": "puta",
+      "explanation": "dva, tri, pet — всегда puta.",
+      "label": "Повторение"
+    },
+    {
+      "id": "k70e02",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "trideset",
+      "hint": "trideset — тридцать",
+      "options": [
+        "тридцать",
+        "тринадцать",
+        "три"
+      ],
+      "answer": "тридцать",
+      "explanation": "tri + deset = trideset. Как dvadeset: dva + deset.",
+      "example": "Imam trideset godina. — Мне тридцать лет."
+    },
+    {
+      "id": "k70e03",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "četrdeset",
+      "hint": "četrdeset — сорок",
+      "options": [
+        "сорок",
+        "четырнадцать",
+        "четыре"
+      ],
+      "answer": "сорок",
+      "explanation": "četiri + deset, одно i выпадает: četrdeset. Не похоже на «сорок», зато похоже на četrnaest.",
+      "example": "Baba ima četrdeset krava. — У бабушки сорок коров."
+    },
+    {
+      "id": "k70e04",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "pedeset",
+      "hint": "pedeset — пятьдесят",
+      "options": [
+        "пятьдесят",
+        "пятнадцать",
+        "пять"
+      ],
+      "answer": "пятьдесят",
+      "explanation": "pet + deset, t звучит как d: pedeset.",
+      "example": "Otac ima pedeset godina. — Отцу пятьдесят лет."
+    },
+    {
+      "id": "k70e05",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "šezdeset",
+      "hint": "šezdeset — шестьдесят",
+      "options": [
+        "шестьдесят",
+        "шестнадцать",
+        "шесть"
+      ],
+      "answer": "шестьдесят",
+      "explanation": "šest + deset: t выпадает, š звучит как ž — šezdeset.",
+      "example": "Šezdeset dana sam bila na moru. — Шестьдесят дней я была на море."
+    },
+    {
+      "id": "k70e06",
+      "type": "match",
+      "pairs": [
+        {
+          "ru": "20",
+          "me": "dvadeset"
+        },
+        {
+          "ru": "30",
+          "me": "trideset"
+        },
+        {
+          "ru": "40",
+          "me": "četrdeset"
+        },
+        {
+          "ru": "50",
+          "me": "pedeset"
+        },
+        {
+          "ru": "60",
+          "me": "šezdeset"
+        }
+      ],
+      "explanation": "Десятки — число + deset, как по-русски: dvadeset, trideset."
+    },
+    {
+      "id": "k70e07",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "sedamdeset",
+      "hint": "sedamdeset — семьдесят",
+      "options": [
+        "семьдесят",
+        "семнадцать",
+        "семь"
+      ],
+      "answer": "семьдесят",
+      "explanation": "sedam + deset = sedamdeset.",
+      "example": "Djed ima sedamdeset godina. — Дедушке семьдесят лет."
+    },
+    {
+      "id": "k70e08",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "osamdeset",
+      "hint": "osamdeset — восемьдесят",
+      "options": [
+        "восемьдесят",
+        "восемнадцать",
+        "восемь"
+      ],
+      "answer": "восемьдесят",
+      "explanation": "osam + deset = osamdeset.",
+      "example": "Imamo osamdeset jaja. — У нас восемьдесят яиц."
+    },
+    {
+      "id": "k70e09",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "devedeset",
+      "hint": "devedeset — девяносто",
+      "options": [
+        "девяносто",
+        "девятнадцать",
+        "девять"
+      ],
+      "answer": "девяносто",
+      "explanation": "devet + deset, t выпадает: devedeset. Не похоже на «девяносто», зато всё по одному правилу.",
+      "example": "Baka ima devedeset godina. — Бабуле девяносто лет."
+    },
+    {
+      "id": "k70e10",
+      "type": "match",
+      "pairs": [
+        {
+          "ru": "13",
+          "me": "trinaest"
+        },
+        {
+          "ru": "30",
+          "me": "trideset"
+        },
+        {
+          "ru": "15",
+          "me": "petnaest"
+        },
+        {
+          "ru": "50",
+          "me": "pedeset"
+        },
+        {
+          "ru": "90",
+          "me": "devedeset"
+        }
+      ],
+      "explanation": "-naest — «-надцать», -deset — «-десят»."
+    },
+    {
+      "id": "k70e11",
+      "type": "choice",
+      "prompt": "Как сказать 73?",
+      "options": [
+        "sedamdeset tri",
+        "tri sedamdeset",
+        "sedamnaest tri"
+      ],
+      "answer": "sedamdeset tri",
+      "explanation": "Сначала десятки, потом единицы, отдельными словами, как по-русски: sedamdeset tri — семьдесят три. Можно и с i: sedamdeset i tri.",
+      "label": "Выбери верное"
+    },
+    {
+      "id": "k70e12",
+      "type": "choice",
+      "prompt": "Sedamdeset tri krokodila su šetala u šumi.",
+      "options": [
+        "Семьдесят три крокодила гуляли в лесу.",
+        "Тридцать семь крокодилов гуляли в лесу.",
+        "Семьдесят три крокодила спали в лесу."
+      ],
+      "answer": "Семьдесят три крокодила гуляли в лесу.",
+      "explanation": "tri — значит krokodila, как tri krokodila. С dva, tri, četiri в прошедшем мужской род получает -a: su šetala. Так в книгах; в разговоре услышишь и su šetali.",
+      "label": "Переведи"
+    },
+    {
+      "id": "k70e13",
+      "type": "gaps",
+      "title": "kornjača или kornjače",
+      "rows": [
+        {
+          "text": "dvadeset jedna ___",
+          "answers": [
+            "kornjača"
+          ],
+          "ru": "двадцать одна черепаха"
+        },
+        {
+          "text": "trideset dvije ___",
+          "answers": [
+            "kornjače"
+          ],
+          "ru": "тридцать две черепахи"
+        },
+        {
+          "text": "četrdeset tri ___",
+          "answers": [
+            "kornjače"
+          ],
+          "ru": "сорок три черепахи"
+        },
+        {
+          "text": "pedeset osam ___",
+          "answers": [
+            "kornjača"
+          ],
+          "ru": "пятьдесят восемь черепах"
+        }
+      ],
+      "decoys": [
+        "kornjaču"
+      ],
+      "explanation": "Какое слово после числа, решает последнее слово числа: dvadeset jedna kornjača, trideset dvije kornjače, pedeset osam kornjača — как jedna, dvije, pet."
+    },
+    {
+      "id": "k70e14",
+      "type": "word_bank",
+      "prompt": "Пятьдесят восемь черепах будут есть картошку фри.",
+      "answer": "Pedeset osam kornjača će jesti pomfrit.",
+      "bank": [
+        "pomfrit",
+        "jesti",
+        "će",
+        "kornjača",
+        "osam",
+        "pedeset"
+      ],
+      "explanation": "osam — от пяти: kornjača. Будущее: će jesti."
+    },
+    {
+      "id": "k70e15",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "zub",
+      "hint": "zub — зуб",
+      "options": [
+        "зуб",
+        "рот",
+        "нос"
+      ],
+      "answer": "зуб",
+      "explanation": "zub — зуб, мужской род: dva zuba, pet zuba.",
+      "example": "Ovo je moj zub. — Это мой зуб."
+    },
+    {
+      "id": "k70e16",
+      "type": "choice",
+      "label": "Новый глагол",
+      "prompt": "gristi",
+      "hint": "gristi — кусать",
+      "options": [
+        "кусать",
+        "жевать",
+        "глотать"
+      ],
+      "answer": "кусать",
+      "explanation": "gristi — кусать: grizem, grizeš, grize, grizemo, grizete, grizu.",
+      "example": "Mačka ne voli gristi. — Кошка не любит кусаться."
+    },
+    {
+      "id": "k70e17",
+      "type": "word_bank",
+      "prompt": "Тридцать два зуба кусают яблоко.",
+      "answer": "Trideset dva zuba grizu jabuku.",
+      "bank": [
+        "jabuku",
+        "grizu",
+        "zuba",
+        "dva",
+        "trideset"
+      ],
+      "explanation": "dva — значит zuba, как dva brata. Они кусают — grizu."
+    },
+    {
+      "id": "k70e18",
+      "type": "choice",
+      "prompt": "Пятьдесят собак едят куриный суп. — Pedeset pasa ___ pileću supu.",
+      "options": [
+        "jede",
+        "jedu",
+        "jedem"
+      ],
+      "answer": "jede",
+      "explanation": "С пяти и дальше глагол как с «оно»: pedeset pasa jede. По-русски так тоже можно: «пятьдесят собак ест».",
+      "label": "Вставь слово"
+    },
+    {
+      "id": "k70e19",
+      "type": "word_bank",
+      "prompt": "Шестьдесят пять кошек спят на одной кровати.",
+      "answer": "Šezdeset pet mačaka spava na jednom krevetu.",
+      "bank": [
+        "krevetu",
+        "jednom",
+        "na",
+        "spava",
+        "mačaka",
+        "pet",
+        "šezdeset"
+      ],
+      "byEar": true,
+      "explanation": "na jednom krevetu — на одной кровати: jedan → jednom, как krevet → krevetu."
+    },
+    {
+      "id": "k70e20",
+      "type": "word_bank",
+      "prompt": "Četrdeset krava će piti kafu u kafiću.",
+      "answer": "Сорок коров будут пить кофе в кафе.",
+      "bank": [
+        "кафе",
+        "в",
+        "кофе",
+        "пить",
+        "будут",
+        "коров",
+        "сорок"
+      ],
+      "explanation": "četrdeset — от пяти: krava, как deset krava."
+    },
+    {
+      "id": "k70e21",
+      "type": "choice",
+      "prompt": "Koliko je trideset i četrdeset?",
+      "options": [
+        "sedamdeset",
+        "sedamnaest",
+        "četrdeset tri"
+      ],
+      "answer": "sedamdeset",
+      "explanation": "30 + 40 = 70.",
+      "label": "Сосчитай"
+    },
+    {
+      "id": "k70e22",
+      "type": "choice",
+      "prompt": "Koliko je dvadeset i dvadeset dva?",
+      "options": [
+        "četrdeset dva",
+        "dvadeset četiri",
+        "četrnaest"
+      ],
+      "answer": "četrdeset dva",
+      "explanation": "20 + 22 = 42.",
+      "label": "Сосчитай"
+    },
+    {
+      "id": "k70e23",
+      "type": "choice",
+      "prompt": "Кошка всегда спит. — Mačka ___ spava.",
+      "options": [
+        "uvijek",
+        "često",
+        "nikad"
+      ],
+      "answer": "uvijek",
+      "explanation": "uvijek — всегда.",
+      "label": "Повторение"
+    },
+    {
+      "id": "k70e24",
+      "type": "choice",
+      "prompt": "Ты считаешь коней на пляже. Их сорок четыре. Что скажешь?",
+      "options": [
+        "Ovdje ima četrdeset četiri konja!",
+        "Ovdje ima četrnaest konja!",
+        "Ovdje ima četiri konja!"
+      ],
+      "answer": "Ovdje ima četrdeset četiri konja!",
+      "explanation": "Ovdje ima… — здесь есть… četiri — значит konja, как dva brata.",
+      "label": "Что скажешь?"
+    },
+    {
+      "id": "k70e25",
+      "type": "speaking",
+      "phrase": "Sedamdeset tri krokodila su šetala u šumi.",
+      "translation": "Семьдесят три крокодила гуляли в лесу."
+    },
+    {
+      "id": "k70e26",
+      "type": "speaking",
+      "phrase": "Pedeset osam kornjača će jesti pomfrit.",
+      "translation": "Пятьдесят восемь черепах будут есть картошку фри."
+    },
+    {
+      "id": "k70e27",
+      "type": "repeat",
+      "phrase": "Trideset dva zuba grizu jabuku.",
+      "translation": "Тридцать два зуба кусают яблоко."
+    }
+  ],
+  "words": [
+    {
+      "me": "trideset",
+      "ru": "тридцать"
+    },
+    {
+      "me": "četrdeset",
+      "ru": "сорок"
+    },
+    {
+      "me": "pedeset",
+      "ru": "пятьдесят"
+    },
+    {
+      "me": "šezdeset",
+      "ru": "шестьдесят"
+    },
+    {
+      "me": "sedamdeset",
+      "ru": "семьдесят"
+    },
+    {
+      "me": "osamdeset",
+      "ru": "восемьдесят"
+    },
+    {
+      "me": "devedeset",
+      "ru": "девяносто"
+    },
+    {
+      "me": "zub",
+      "ru": "зуб"
+    },
+    {
+      "me": "gristi",
+      "ru": "кусать"
+    }
+  ]
+}
