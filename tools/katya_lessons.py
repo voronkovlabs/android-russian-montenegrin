@@ -5558,6 +5558,82 @@ L.append(dict(id='k68', title='Od osam do dvadeset. Brojevi do dvadeset', sectio
     echo('Osamnaest, devetnaest, dvadeset.', '18, 19, 20.'),
 ]))
 
+# --- Урок 69 ---
+# Как часто: uvijek, često, ponekad, rijetko (и знакомое nikad); put — раз:
+# jedan put, dva puta, dvadeset puta; jednom, dnevno. Счёт — числами 13–20.
+CESTO = 'Слово «как часто» обычно стоит перед глаголом: Često pijem kafu. Ona rijetko spava.'
+PUT = ('put — раз. Считают так: jedan put, а дальше всегда puta: dva puta, pet puta, '
+       'dvadeset puta. Проще, чем sat — sata — sati.')
+L.append(dict(id='k69', title='Koliko često? Uvijek, ponekad, rijetko', section=S5, words=[
+    ('uvijek', 'всегда'), ('često', 'часто'), ('ponekad', 'иногда'), ('rijetko', 'редко'),
+    ('Koliko često?', 'Как часто?'), ('put', 'раз'), ('jednom', 'один раз, однажды'),
+    ('dnevno', 'в день')],
+    ex=[
+    pick('Магазин работает с восьми до двадцати. — Prodavnica radi ___ osam do dvadeset.',
+         ['od', 'u', 'na'], 'od', explanation='С… до… — od… do…', label='Повторение'),
+    dict(new('uvijek', 'всегда', ['всегда', 'часто', 'никогда']),
+         explanation='uvijek — всегда. Через ije, как lijep.'),
+    dict(new('često', 'часто', ['часто', 'редко', 'всегда']), explanation='često — часто.'),
+    dict(new('ponekad', 'иногда', ['иногда', 'никогда', 'однажды']),
+         explanation='ponekad — иногда, не всегда.'),
+    dict(new('rijetko', 'редко', ['редко', 'рано', 'рядом']),
+         explanation='rijetko — редко. Тоже через ije.'),
+    dict(pairs(('всегда', 'uvijek'), ('часто', 'često'), ('иногда', 'ponekad'), ('редко', 'rijetko'),
+               ('никогда', 'nikad')), explanation='nikad — знакомое «никогда».'),
+    gaps('как часто', [
+        ('Ja ___ pijem kafu ujutru.', ['uvijek'], 'Я всегда пью кофе утром.'),
+        ('Idem na more ___, ali ne svaki dan.', ['često'], 'Я хожу на море часто, но не каждый день.'),
+        ('Ona ___ spava kod kuće.', ['rijetko'], 'Она редко спит дома.'),
+        ('Mi ___ jedemo ribu.', ['ponekad'], 'Мы иногда едим рыбу.'),
+    ], ['nikad', 'svaki'], CESTO),
+    dict(phrase('Koliko često?', 'Как часто?', ['Как часто?', 'Сколько стоит?', 'Как долго?']),
+         explanation='koliko — сколько, često — часто: Koliko često piješ kafu?'),
+    dict(new('put', 'раз', ['раз', 'день', 'час']), explanation=PUT),
+    gaps('put или puta', [
+        ('jedan ___', ['put'], 'один раз'),
+        ('tri ___', ['puta'], 'три раза'),
+        ('petnaest ___', ['puta'], 'пятнадцать раз'),
+        ('dvadeset ___', ['puta'], 'двадцать раз'),
+    ], ['putu', 'sata'], PUT),
+    dict(new('jednom', 'один раз', ['один раз', 'одна', 'вместе']),
+         explanation='jednom — один раз, то же, что jedan put. И ещё «однажды»: Jednom sam…'),
+    dict(new('dnevno', 'в день', ['в день', 'днём', 'каждый день']),
+         explanation='dnevno — в день: tri puta dnevno — три раза в день. Не путай с danju — днём.'),
+    dict(bank('Я пью кофе три раза в день.', 'Pijem kafu tri puta dnevno.',
+              ['dnevno', 'puta', 'tri', 'kafu', 'pijem']), explanation=PUT),
+    pick('— Koliko često šetaš psa, Marija?\n— Dva puta dnevno: ujutru i uveče.\n\n'
+         'Сколько раз в день Мария гуляет с собакой?', ['Два.', 'Один.', 'Ни разу.'], 'Два.',
+         explanation='dva puta dnevno — два раза в день. šetati psa — гулять с собакой: psa — «кого?» от pas.', label='Мини-диалог'),
+    earbank('Uvijek se budim u sedam.', 'Я всегда просыпаюсь в семь.',
+            ['sedam', 'u', 'budim', 'se', 'uvijek']),
+    dict(bank('Я была на море двадцать раз.', 'Bila sam na moru dvadeset puta.',
+              ['puta', 'dvadeset', 'moru', 'na', 'sam', 'bila'],
+              also=['Dvadeset puta sam bila na moru.']), explanation=PUT),
+    dict(rubank('Mačka jede dva puta dnevno.', 'Кошка ест два раза в день.',
+                ['день', 'в', 'раза', 'два', 'ест', 'кошка'])),
+    pick('Я пью чай четыре раза в день. Сколько раз за пять дней?',
+         ['dvadeset', 'devet', 'četrnaest'], 'dvadeset',
+         explanation='četiri puta pet — dvadeset.', label='Сосчитай'),
+    pick('Я гуляю три раза в день. Сколько раз за шесть дней?',
+         ['osamnaest', 'devet', 'šesnaest'], 'osamnaest',
+         explanation='tri puta šest — osamnaest.', label='Сосчитай'),
+    pick('Поезд уходит в шестнадцать часов. — Voz ___ u šesnaest sati.',
+         ['odlazi', 'odlaziti', 'otišao'], 'odlazi',
+         explanation='Сейчас и по расписанию — odlazi.', label='Повторение'),
+    pick('Ты пьёшь чай каждый день, по пять чашек. Тебя спрашивают: Koliko često piješ čaj?',
+         ['Pet puta dnevno.', 'Rijetko.', 'Nikad ne pijem čaj.'], 'Pet puta dnevno.',
+         explanation='pet puta dnevno — пять раз в день.', label='Что скажешь?'),
+    dict(bank('Она никогда не ест рыбу.', 'Ona nikad ne jede ribu.',
+              ['ribu', 'jede', 'ne', 'nikad', 'ona']),
+         explanation='Как по-русски, два отрицания: nikad ne — никогда не.'),
+    dict(bank('Кафе иногда открывается в полдень.', 'Kafić se ponekad otvara u podne.',
+              ['podne', 'u', 'otvara', 'ponekad', 'se', 'kafić']),
+         explanation='se встаёт вторым, сразу за kafić, а ponekad — после него.'),
+    say('Uvijek, često, ponekad, rijetko, nikad.', 'Всегда, часто, иногда, редко, никогда.'),
+    say('Pijem kafu tri puta dnevno.', 'Я пью кофе три раза в день.'),
+    echo('Koliko često ideš na more?', 'Как часто ты ходишь на море?'),
+]))
+
 # Убраны по жалобам Кати 170, 171 (30.09.2026): вопрос того же слова сразу
 # после «нового слова» повторял его. Номера остальных заданий не сдвигаются —
 # id задания это ключ карточки SRS, и по урокам 1–2 прогресс уже есть.

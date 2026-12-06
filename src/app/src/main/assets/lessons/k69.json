@@ -1,0 +1,451 @@
+{
+  "id": "k69",
+  "title": "Koliko često? Uvijek, ponekad, rijetko",
+  "exercises": [
+    {
+      "id": "k69e01",
+      "type": "choice",
+      "prompt": "Магазин работает с восьми до двадцати. — Prodavnica radi ___ osam do dvadeset.",
+      "options": [
+        "od",
+        "u",
+        "na"
+      ],
+      "answer": "od",
+      "explanation": "С… до… — od… do…",
+      "label": "Повторение"
+    },
+    {
+      "id": "k69e02",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "uvijek",
+      "hint": "uvijek — всегда",
+      "options": [
+        "всегда",
+        "часто",
+        "никогда"
+      ],
+      "answer": "всегда",
+      "explanation": "uvijek — всегда. Через ije, как lijep.",
+      "example": "Mačka uvijek spava. — Кошка всегда спит."
+    },
+    {
+      "id": "k69e03",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "često",
+      "hint": "često — часто",
+      "options": [
+        "часто",
+        "редко",
+        "всегда"
+      ],
+      "answer": "часто",
+      "explanation": "često — часто.",
+      "example": "Često pijem čaj. — Я часто пью чай."
+    },
+    {
+      "id": "k69e04",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "ponekad",
+      "hint": "ponekad — иногда",
+      "options": [
+        "иногда",
+        "никогда",
+        "однажды"
+      ],
+      "answer": "иногда",
+      "explanation": "ponekad — иногда, не всегда.",
+      "example": "Ponekad pada kiša. — Иногда идёт дождь."
+    },
+    {
+      "id": "k69e05",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "rijetko",
+      "hint": "rijetko — редко",
+      "options": [
+        "редко",
+        "рано",
+        "рядом"
+      ],
+      "answer": "редко",
+      "explanation": "rijetko — редко. Тоже через ije.",
+      "example": "Rijetko jedem supu. — Я редко ем суп."
+    },
+    {
+      "id": "k69e06",
+      "type": "match",
+      "pairs": [
+        {
+          "ru": "всегда",
+          "me": "uvijek"
+        },
+        {
+          "ru": "часто",
+          "me": "često"
+        },
+        {
+          "ru": "иногда",
+          "me": "ponekad"
+        },
+        {
+          "ru": "редко",
+          "me": "rijetko"
+        },
+        {
+          "ru": "никогда",
+          "me": "nikad"
+        }
+      ],
+      "explanation": "nikad — знакомое «никогда»."
+    },
+    {
+      "id": "k69e07",
+      "type": "gaps",
+      "title": "как часто",
+      "rows": [
+        {
+          "text": "Ja ___ pijem kafu ujutru.",
+          "answers": [
+            "uvijek"
+          ],
+          "ru": "Я всегда пью кофе утром."
+        },
+        {
+          "text": "Idem na more ___, ali ne svaki dan.",
+          "answers": [
+            "često"
+          ],
+          "ru": "Я хожу на море часто, но не каждый день."
+        },
+        {
+          "text": "Ona ___ spava kod kuće.",
+          "answers": [
+            "rijetko"
+          ],
+          "ru": "Она редко спит дома."
+        },
+        {
+          "text": "Mi ___ jedemo ribu.",
+          "answers": [
+            "ponekad"
+          ],
+          "ru": "Мы иногда едим рыбу."
+        }
+      ],
+      "decoys": [
+        "nikad",
+        "svaki"
+      ],
+      "explanation": "Слово «как часто» обычно стоит перед глаголом: Često pijem kafu. Ona rijetko spava."
+    },
+    {
+      "id": "k69e08",
+      "type": "choice",
+      "label": "Новая фраза",
+      "prompt": "Koliko često?",
+      "hint": "Koliko često? — Как часто?",
+      "options": [
+        "Как часто?",
+        "Сколько стоит?",
+        "Как долго?"
+      ],
+      "answer": "Как часто?",
+      "explanation": "koliko — сколько, često — часто: Koliko često piješ kafu?"
+    },
+    {
+      "id": "k69e09",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "put",
+      "hint": "put — раз",
+      "options": [
+        "раз",
+        "день",
+        "час"
+      ],
+      "answer": "раз",
+      "explanation": "put — раз. Считают так: jedan put, а дальше всегда puta: dva puta, pet puta, dvadeset puta. Проще, чем sat — sata — sati.",
+      "example": "Vidjela sam ga jedan put. — Я видела его один раз."
+    },
+    {
+      "id": "k69e10",
+      "type": "gaps",
+      "title": "put или puta",
+      "rows": [
+        {
+          "text": "jedan ___",
+          "answers": [
+            "put"
+          ],
+          "ru": "один раз"
+        },
+        {
+          "text": "tri ___",
+          "answers": [
+            "puta"
+          ],
+          "ru": "три раза"
+        },
+        {
+          "text": "petnaest ___",
+          "answers": [
+            "puta"
+          ],
+          "ru": "пятнадцать раз"
+        },
+        {
+          "text": "dvadeset ___",
+          "answers": [
+            "puta"
+          ],
+          "ru": "двадцать раз"
+        }
+      ],
+      "decoys": [
+        "putu",
+        "sata"
+      ],
+      "explanation": "put — раз. Считают так: jedan put, а дальше всегда puta: dva puta, pet puta, dvadeset puta. Проще, чем sat — sata — sati."
+    },
+    {
+      "id": "k69e11",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "jednom",
+      "hint": "jednom — один раз",
+      "options": [
+        "один раз",
+        "одна",
+        "вместе"
+      ],
+      "answer": "один раз",
+      "explanation": "jednom — один раз, то же, что jedan put. И ещё «однажды»: Jednom sam…",
+      "example": "Jednom sam vidjela krokodila. — Однажды я видела крокодила."
+    },
+    {
+      "id": "k69e12",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "dnevno",
+      "hint": "dnevno — в день",
+      "options": [
+        "в день",
+        "днём",
+        "каждый день"
+      ],
+      "answer": "в день",
+      "explanation": "dnevno — в день: tri puta dnevno — три раза в день. Не путай с danju — днём.",
+      "example": "Spavam osam sati dnevno. — Я сплю восемь часов в день."
+    },
+    {
+      "id": "k69e13",
+      "type": "word_bank",
+      "prompt": "Я пью кофе три раза в день.",
+      "answer": "Pijem kafu tri puta dnevno.",
+      "bank": [
+        "dnevno",
+        "puta",
+        "tri",
+        "kafu",
+        "pijem"
+      ],
+      "explanation": "put — раз. Считают так: jedan put, а дальше всегда puta: dva puta, pet puta, dvadeset puta. Проще, чем sat — sata — sati."
+    },
+    {
+      "id": "k69e14",
+      "type": "choice",
+      "prompt": "— Koliko često šetaš psa, Marija?\n— Dva puta dnevno: ujutru i uveče.\n\nСколько раз в день Мария гуляет с собакой?",
+      "options": [
+        "Два.",
+        "Один.",
+        "Ни разу."
+      ],
+      "answer": "Два.",
+      "explanation": "dva puta dnevno — два раза в день. šetati psa — гулять с собакой: psa — «кого?» от pas.",
+      "label": "Мини-диалог"
+    },
+    {
+      "id": "k69e15",
+      "type": "word_bank",
+      "prompt": "Я всегда просыпаюсь в семь.",
+      "answer": "Uvijek se budim u sedam.",
+      "bank": [
+        "sedam",
+        "u",
+        "budim",
+        "se",
+        "uvijek"
+      ],
+      "byEar": true
+    },
+    {
+      "id": "k69e16",
+      "type": "word_bank",
+      "prompt": "Я была на море двадцать раз.",
+      "answer": "Bila sam na moru dvadeset puta.",
+      "bank": [
+        "puta",
+        "dvadeset",
+        "moru",
+        "na",
+        "sam",
+        "bila"
+      ],
+      "also": [
+        "Dvadeset puta sam bila na moru."
+      ],
+      "explanation": "put — раз. Считают так: jedan put, а дальше всегда puta: dva puta, pet puta, dvadeset puta. Проще, чем sat — sata — sati."
+    },
+    {
+      "id": "k69e17",
+      "type": "word_bank",
+      "prompt": "Mačka jede dva puta dnevno.",
+      "answer": "Кошка ест два раза в день.",
+      "bank": [
+        "день",
+        "в",
+        "раза",
+        "два",
+        "ест",
+        "кошка"
+      ]
+    },
+    {
+      "id": "k69e18",
+      "type": "choice",
+      "prompt": "Я пью чай четыре раза в день. Сколько раз за пять дней?",
+      "options": [
+        "dvadeset",
+        "devet",
+        "četrnaest"
+      ],
+      "answer": "dvadeset",
+      "explanation": "četiri puta pet — dvadeset.",
+      "label": "Сосчитай"
+    },
+    {
+      "id": "k69e19",
+      "type": "choice",
+      "prompt": "Я гуляю три раза в день. Сколько раз за шесть дней?",
+      "options": [
+        "osamnaest",
+        "devet",
+        "šesnaest"
+      ],
+      "answer": "osamnaest",
+      "explanation": "tri puta šest — osamnaest.",
+      "label": "Сосчитай"
+    },
+    {
+      "id": "k69e20",
+      "type": "choice",
+      "prompt": "Поезд уходит в шестнадцать часов. — Voz ___ u šesnaest sati.",
+      "options": [
+        "odlazi",
+        "odlaziti",
+        "otišao"
+      ],
+      "answer": "odlazi",
+      "explanation": "Сейчас и по расписанию — odlazi.",
+      "label": "Повторение"
+    },
+    {
+      "id": "k69e21",
+      "type": "choice",
+      "prompt": "Ты пьёшь чай каждый день, по пять чашек. Тебя спрашивают: Koliko često piješ čaj?",
+      "options": [
+        "Pet puta dnevno.",
+        "Rijetko.",
+        "Nikad ne pijem čaj."
+      ],
+      "answer": "Pet puta dnevno.",
+      "explanation": "pet puta dnevno — пять раз в день.",
+      "label": "Что скажешь?"
+    },
+    {
+      "id": "k69e22",
+      "type": "word_bank",
+      "prompt": "Она никогда не ест рыбу.",
+      "answer": "Ona nikad ne jede ribu.",
+      "bank": [
+        "ribu",
+        "jede",
+        "ne",
+        "nikad",
+        "ona"
+      ],
+      "explanation": "Как по-русски, два отрицания: nikad ne — никогда не."
+    },
+    {
+      "id": "k69e23",
+      "type": "word_bank",
+      "prompt": "Кафе иногда открывается в полдень.",
+      "answer": "Kafić se ponekad otvara u podne.",
+      "bank": [
+        "podne",
+        "u",
+        "otvara",
+        "ponekad",
+        "se",
+        "kafić"
+      ],
+      "explanation": "se встаёт вторым, сразу за kafić, а ponekad — после него."
+    },
+    {
+      "id": "k69e24",
+      "type": "speaking",
+      "phrase": "Uvijek, često, ponekad, rijetko, nikad.",
+      "translation": "Всегда, часто, иногда, редко, никогда."
+    },
+    {
+      "id": "k69e25",
+      "type": "speaking",
+      "phrase": "Pijem kafu tri puta dnevno.",
+      "translation": "Я пью кофе три раза в день."
+    },
+    {
+      "id": "k69e26",
+      "type": "repeat",
+      "phrase": "Koliko često ideš na more?",
+      "translation": "Как часто ты ходишь на море?"
+    }
+  ],
+  "words": [
+    {
+      "me": "uvijek",
+      "ru": "всегда"
+    },
+    {
+      "me": "često",
+      "ru": "часто"
+    },
+    {
+      "me": "ponekad",
+      "ru": "иногда"
+    },
+    {
+      "me": "rijetko",
+      "ru": "редко"
+    },
+    {
+      "me": "Koliko često?",
+      "ru": "Как часто?"
+    },
+    {
+      "me": "put",
+      "ru": "раз"
+    },
+    {
+      "me": "jednom",
+      "ru": "один раз, однажды"
+    },
+    {
+      "me": "dnevno",
+      "ru": "в день"
+    }
+  ]
+}
