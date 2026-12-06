@@ -1,0 +1,476 @@
+{
+  "id": "k65",
+  "title": "Krokodil se zaljubio. Ga i njega, je i nju",
+  "exercises": [
+    {
+      "id": "k65e01",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "ptica",
+      "hint": "ptica — птица",
+      "options": [
+        "птица",
+        "рыба",
+        "кошка"
+      ],
+      "answer": "птица",
+      "explanation": "ptica — птица, женский род: bijela ptica.",
+      "example": "Ptica pije vodu. — Птица пьёт воду."
+    },
+    {
+      "id": "k65e02",
+      "type": "choice",
+      "label": "Новый глагол",
+      "prompt": "zaljubiti se",
+      "hint": "zaljubiti se — влюбиться",
+      "options": [
+        "влюбиться",
+        "поссориться",
+        "познакомиться"
+      ],
+      "answer": "влюбиться",
+      "explanation": "zaljubiti se u… — влюбиться в… se как в zovem se: zaljubio se, zaljubila sam se. В кого — u + «кого»: u pticu, u nju.",
+      "example": "Zaljubila sam se u more. — Я влюбилась в море."
+    },
+    {
+      "id": "k65e03",
+      "type": "choice",
+      "label": "Новая фраза",
+      "prompt": "Krokodil se zaljubio u bijelu pticu.",
+      "hint": "Krokodil se zaljubio u bijelu pticu. — Крокодил влюбился в белую птицу.",
+      "options": [
+        "Крокодил влюбился в белую птицу.",
+        "Крокодил съел белую птицу.",
+        "Птица влюбилась в крокодила."
+      ],
+      "answer": "Крокодил влюбился в белую птицу.",
+      "explanation": "u + «кого»: ptica → u pticu, как Vidim Milicu."
+    },
+    {
+      "id": "k65e04",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "nju",
+      "hint": "nju — её",
+      "options": [
+        "её",
+        "ей",
+        "она"
+      ],
+      "answer": "её",
+      "explanation": "nju — полное «её». После предлога всегда полное: zaljubio se u nju — влюбился в неё. И когда сравнивают: nju, a ne tebe.",
+      "example": "Volim nju, a ne Vesnu. — Я люблю её, а не Весну."
+    },
+    {
+      "id": "k65e05",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "je",
+      "hint": "je — её",
+      "options": [
+        "её",
+        "есть",
+        "она"
+      ],
+      "answer": "её",
+      "explanation": "je — краткое «её»: Volim je. Vidim je. Это другое je, не «есть»: Ona je ovdje — она здесь, Vidim je — вижу её.",
+      "example": "Čekam je kod kuće. — Жду её дома."
+    },
+    {
+      "id": "k65e06",
+      "type": "gaps",
+      "title": "je или nju",
+      "rows": [
+        {
+          "text": "Volim ___.",
+          "answers": [
+            "je"
+          ],
+          "ru": "Я её люблю."
+        },
+        {
+          "text": "Zaljubio se u ___.",
+          "answers": [
+            "nju"
+          ],
+          "ru": "Он влюбился в неё."
+        },
+        {
+          "text": "Čekam ___.",
+          "answers": [
+            "je"
+          ],
+          "ru": "Я её жду."
+        },
+        {
+          "text": "Čekam ___, a ne tebe.",
+          "answers": [
+            "nju"
+          ],
+          "ru": "Я жду её, а не тебя."
+        }
+      ],
+      "decoys": [
+        "joj",
+        "njoj",
+        "ga"
+      ],
+      "explanation": "Без выделения — je, вторым словом: Volim je. После u и когда сравнивают — nju."
+    },
+    {
+      "id": "k65e07",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "jutros",
+      "hint": "jutros — сегодня утром",
+      "options": [
+        "сегодня утром",
+        "завтра утром",
+        "вчера вечером"
+      ],
+      "answer": "сегодня утром",
+      "explanation": "jutros — сегодня утром, одним словом. Вчера утром — juče ujutru.",
+      "example": "Jutros sam pila kafu. — Сегодня утром я пила кофе."
+    },
+    {
+      "id": "k65e08",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "jezero",
+      "hint": "jezero — озеро",
+      "options": [
+        "озеро",
+        "море",
+        "река"
+      ],
+      "answer": "озеро",
+      "explanation": "jezero — озеро, средний род. На озере — na jezeru, как na moru.",
+      "example": "Jezero je veliko. — Озеро большое."
+    },
+    {
+      "id": "k65e09",
+      "type": "choice",
+      "prompt": "Он увидел её сегодня утром на озере. — Vidio ___ je jutros na jezeru.",
+      "options": [
+        "ju",
+        "je",
+        "nju"
+      ],
+      "answer": "ju",
+      "explanation": "Её — je, но рядом с je прошедшего вышло бы je je. Поэтому «её» здесь ju: vidio ju je.",
+      "label": "Вставь слово"
+    },
+    {
+      "id": "k65e10",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "ga",
+      "hint": "ga — его",
+      "options": [
+        "его",
+        "ему",
+        "он"
+      ],
+      "answer": "его",
+      "explanation": "ga — краткое «его»: Vidim ga. И о человеке, и о вещи мужского рода: kaput — vidim ga.",
+      "example": "Ne vidim ga. — Я его не вижу."
+    },
+    {
+      "id": "k65e11",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "njega",
+      "hint": "njega — его",
+      "options": [
+        "его",
+        "ему",
+        "ней"
+      ],
+      "answer": "его",
+      "explanation": "njega — полное «его»: после предлога и когда выделяют. Zaljubila se u njega — влюбилась в него.",
+      "example": "Kod njega je toplo. — У него тепло."
+    },
+    {
+      "id": "k65e12",
+      "type": "match",
+      "pairs": [
+        {
+          "ru": "ga",
+          "me": "njega"
+        },
+        {
+          "ru": "je",
+          "me": "nju"
+        },
+        {
+          "ru": "me",
+          "me": "mene"
+        },
+        {
+          "ru": "te",
+          "me": "tebe"
+        }
+      ],
+      "explanation": "Слева краткие, справа полные: полные длиннее и с ударением."
+    },
+    {
+      "id": "k65e13",
+      "type": "choice",
+      "label": "Новый глагол",
+      "prompt": "primijetiti",
+      "hint": "primijetiti — заметить",
+      "options": [
+        "заметить",
+        "забыть",
+        "позвать"
+      ],
+      "answer": "заметить",
+      "explanation": "primijetiti — заметить, обратить внимание. Прошедшее: primijetio, primijetila.",
+      "example": "Nisam primijetila. — Я не заметила."
+    },
+    {
+      "id": "k65e14",
+      "type": "choice",
+      "label": "Новое выражение",
+      "prompt": "tek sada",
+      "hint": "tek sada — только сейчас",
+      "options": [
+        "только сейчас",
+        "уже давно",
+        "прямо сейчас"
+      ],
+      "answer": "только сейчас",
+      "explanation": "tek sada — только сейчас, не раньше.",
+      "example": "Tek sada sam kod kuće. — Я только сейчас дома."
+    },
+    {
+      "id": "k65e15",
+      "type": "word_bank",
+      "prompt": "Ptica je vidjela krokodila i ranije.",
+      "answer": "Птица видела крокодила и раньше.",
+      "bank": [
+        "раньше",
+        "и",
+        "крокодила",
+        "видела",
+        "птица"
+      ],
+      "explanation": "krokodil → krokodila: кого? — как Zoran → Zorana: Vidim Zorana."
+    },
+    {
+      "id": "k65e16",
+      "type": "gaps",
+      "title": "кто кого видел",
+      "rows": [
+        {
+          "text": "Vidio ___ ___ jutros.",
+          "answers": [
+            "ju",
+            "je"
+          ],
+          "ru": "Он видел её сегодня утром."
+        },
+        {
+          "text": "Primijetila ___ ___ tek sada.",
+          "answers": [
+            "ga",
+            "je"
+          ],
+          "ru": "Она заметила его только сейчас."
+        },
+        {
+          "text": "Vidjela ___ ___ juče.",
+          "answers": [
+            "sam",
+            "ga"
+          ],
+          "ru": "Я видела его вчера."
+        }
+      ],
+      "decoys": [
+        "njega",
+        "nju",
+        "mu"
+      ],
+      "explanation": "Сначала sam, si — потом ga: vidjela sam ga. Но ga и ju встают перед je: vidio ju je, primijetila ga je."
+    },
+    {
+      "id": "k65e17",
+      "type": "choice",
+      "prompt": "Кого ты ждёшь? — ___ čekaš?",
+      "options": [
+        "Koga",
+        "Kome",
+        "Ko"
+      ],
+      "answer": "Koga",
+      "explanation": "Кого? — koga. Кому? — kome.",
+      "label": "Повторение"
+    },
+    {
+      "id": "k65e18",
+      "type": "choice",
+      "prompt": "Мне нравится озеро. — Sviđa ___ se jezero.",
+      "options": [
+        "mi",
+        "me",
+        "meni"
+      ],
+      "answer": "mi",
+      "explanation": "Нравится — кому? — mi. А me — «меня».",
+      "label": "Повторение"
+    },
+    {
+      "id": "k65e19",
+      "type": "word_bank",
+      "prompt": "Крокодил влюбился в белую птицу.",
+      "answer": "Krokodil se zaljubio u bijelu pticu.",
+      "bank": [
+        "pticu",
+        "bijelu",
+        "u",
+        "zaljubio",
+        "se",
+        "krokodil"
+      ]
+    },
+    {
+      "id": "k65e20",
+      "type": "word_bank",
+      "prompt": "Он увидел её сегодня утром на озере.",
+      "answer": "Vidio ju je jutros na jezeru.",
+      "bank": [
+        "jezeru",
+        "na",
+        "jutros",
+        "je",
+        "ju",
+        "vidio"
+      ],
+      "byEar": true
+    },
+    {
+      "id": "k65e21",
+      "type": "word_bank",
+      "prompt": "Ptica se zaljubila u njega.",
+      "answer": "Птица влюбилась в него.",
+      "bank": [
+        "него",
+        "в",
+        "влюбилась",
+        "птица"
+      ],
+      "explanation": "njega — полное «его»: после предлога и когда выделяют. Zaljubila se u njega — влюбилась в него."
+    },
+    {
+      "id": "k65e22",
+      "type": "word_bank",
+      "prompt": "Птица видела крокодила и раньше, но заметила его только сейчас.",
+      "answer": "Ptica je vidjela krokodila i ranije, ali ga je primijetila tek sada.",
+      "bank": [
+        "sada",
+        "tek",
+        "primijetila",
+        "je",
+        "ga",
+        "ali",
+        "ranije",
+        "i",
+        "krokodila",
+        "vidjela",
+        "je",
+        "ptica"
+      ],
+      "explanation": "Сначала sam, si — потом ga: vidjela sam ga. Но ga и ju встают перед je: vidio ju je, primijetila ga je."
+    },
+    {
+      "id": "k65e23",
+      "type": "word_bank",
+      "prompt": "Volim je, a ona voli njega.",
+      "answer": "Я люблю её, а она любит его.",
+      "bank": [
+        "его",
+        "любит",
+        "она",
+        "а",
+        "её",
+        "люблю",
+        "я"
+      ],
+      "explanation": "Volim je — без выделения, краткое. A ona voli njega — сравнивают, полное."
+    },
+    {
+      "id": "k65e24",
+      "type": "choice",
+      "prompt": "Крокодил хочет сказать птице: «Я тебя люблю». Что он скажет?",
+      "options": [
+        "Volim te.",
+        "Volim je.",
+        "Volim ga."
+      ],
+      "answer": "Volim te.",
+      "explanation": "Тебя — te. je — её, ga — его.",
+      "label": "Выбери фразу"
+    },
+    {
+      "id": "k65e25",
+      "type": "speaking",
+      "phrase": "Krokodil se zaljubio u bijelu pticu.",
+      "translation": "Крокодил влюбился в белую птицу."
+    },
+    {
+      "id": "k65e26",
+      "type": "speaking",
+      "phrase": "Vidio ju je jutros na jezeru.",
+      "translation": "Он увидел её сегодня утром на озере."
+    },
+    {
+      "id": "k65e27",
+      "type": "repeat",
+      "phrase": "Ptica ga je primijetila tek sada.",
+      "translation": "Птица заметила его только сейчас."
+    }
+  ],
+  "words": [
+    {
+      "me": "ptica",
+      "ru": "птица"
+    },
+    {
+      "me": "zaljubiti se",
+      "ru": "влюбиться"
+    },
+    {
+      "me": "nju",
+      "ru": "её"
+    },
+    {
+      "me": "je",
+      "ru": "её"
+    },
+    {
+      "me": "jutros",
+      "ru": "сегодня утром"
+    },
+    {
+      "me": "jezero",
+      "ru": "озеро"
+    },
+    {
+      "me": "ga",
+      "ru": "его"
+    },
+    {
+      "me": "njega",
+      "ru": "его"
+    },
+    {
+      "me": "primijetiti",
+      "ru": "заметить"
+    },
+    {
+      "me": "tek sada",
+      "ru": "только сейчас"
+    }
+  ]
+}

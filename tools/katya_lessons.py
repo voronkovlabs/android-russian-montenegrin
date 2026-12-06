@@ -5157,6 +5157,91 @@ L.append(dict(id='k64', title='Čuješ li me? Me i mene', section=S4, words=[
     echo('Juče sam te čekala u gradu. Gdje si bio?', 'Вчера я ждала тебя в городе. Где ты был?'),
 ]))
 
+# --- Урок 65, абсурдный ---
+# «Его» и «её»: ga / njega, je / nju и ju — «её» перед je прошедшего (vidio ju je).
+# Крокодил влюбился в белую птицу, птица заметила его только сейчас.
+ZALJUBITI = ('zaljubiti se u… — влюбиться в… se как в zovem se: zaljubio se, zaljubila sam se. '
+             'В кого — u + «кого»: u pticu, u nju.')
+NJU = ('nju — полное «её». После предлога всегда полное: zaljubio se u nju — влюбился в неё. '
+       'И когда сравнивают: nju, a ne tebe.')
+JE = ('je — краткое «её»: Volim je. Vidim je. Это другое je, не «есть»: Ona je ovdje — она здесь, '
+      'Vidim je — вижу её.')
+JE_NJU = 'Без выделения — je, вторым словом: Volim je. После u и когда сравнивают — nju.'
+JU = ('Её — je, но рядом с je прошедшего вышло бы je je. Поэтому «её» здесь ju: vidio ju je.')
+GA = ('ga — краткое «его»: Vidim ga. И о человеке, и о вещи мужского рода: kaput — vidim ga.')
+NJEGA = ('njega — полное «его»: после предлога и когда выделяют. Zaljubila se u njega — '
+         'влюбилась в него.')
+GA_JE = ('Сначала sam, si — потом ga: vidjela sam ga. Но ga и ju встают перед je: vidio ju je, '
+         'primijetila ga je.')
+L.append(dict(id='k65', title='Krokodil se zaljubio. Ga i njega, je i nju', section=S4, words=[
+    ('ptica', 'птица'), ('zaljubiti se', 'влюбиться'), ('nju', 'её'), ('je', 'её'),
+    ('jutros', 'сегодня утром'), ('jezero', 'озеро'), ('ga', 'его'), ('njega', 'его'),
+    ('primijetiti', 'заметить'), ('tek sada', 'только сейчас')],
+    ex=[
+    dict(new('ptica', 'птица', ['птица', 'рыба', 'кошка']),
+         explanation='ptica — птица, женский род: bijela ptica.'),
+    dict(new('zaljubiti se', 'влюбиться', ['влюбиться', 'поссориться', 'познакомиться'],
+             label='Новый глагол'), explanation=ZALJUBITI),
+    dict(phrase('Krokodil se zaljubio u bijelu pticu.', 'Крокодил влюбился в белую птицу.',
+                ['Крокодил влюбился в белую птицу.', 'Крокодил съел белую птицу.',
+                 'Птица влюбилась в крокодила.']),
+         explanation='u + «кого»: ptica → u pticu, как Vidim Milicu.'),
+    dict(new('nju', 'её', ['её', 'ей', 'она']), explanation=NJU),
+    dict(new('je', 'её', ['её', 'есть', 'она']), explanation=JE),
+    gaps('je или nju', [
+        ('Volim ___.', ['je'], 'Я её люблю.'),
+        ('Zaljubio se u ___.', ['nju'], 'Он влюбился в неё.'),
+        ('Čekam ___.', ['je'], 'Я её жду.'),
+        ('Čekam ___, a ne tebe.', ['nju'], 'Я жду её, а не тебя.'),
+    ], ['joj', 'njoj', 'ga'], JE_NJU),
+    dict(new('jutros', 'сегодня утром', ['сегодня утром', 'завтра утром', 'вчера вечером']),
+         explanation='jutros — сегодня утром, одним словом. Вчера утром — juče ujutru.'),
+    dict(new('jezero', 'озеро', ['озеро', 'море', 'река']),
+         explanation='jezero — озеро, средний род. На озере — na jezeru, как na moru.'),
+    pick('Он увидел её сегодня утром на озере. — Vidio ___ je jutros na jezeru.',
+         ['ju', 'je', 'nju'], 'ju', explanation=JU, label='Вставь слово'),
+    dict(new('ga', 'его', ['его', 'ему', 'он']), explanation=GA),
+    dict(new('njega', 'его', ['его', 'ему', 'ней']), explanation=NJEGA),
+    dict(pairs(('ga', 'njega'), ('je', 'nju'), ('me', 'mene'), ('te', 'tebe')),
+         explanation='Слева краткие, справа полные: полные длиннее и с ударением.'),
+    dict(new('primijetiti', 'заметить', ['заметить', 'забыть', 'позвать'], label='Новый глагол'),
+         explanation='primijetiti — заметить, обратить внимание. Прошедшее: primijetio, primijetila.'),
+    dict(new('tek sada', 'только сейчас', ['только сейчас', 'уже давно', 'прямо сейчас'],
+             label='Новое выражение'),
+         explanation='tek sada — только сейчас, не раньше.'),
+    dict(rubank('Ptica je vidjela krokodila i ranije.', 'Птица видела крокодила и раньше.',
+                ['раньше', 'и', 'крокодила', 'видела', 'птица']),
+         explanation='krokodil → krokodila: кого? — как Zoran → Zorana: Vidim Zorana.'),
+    gaps('кто кого видел', [
+        ('Vidio ___ ___ jutros.', ['ju', 'je'], 'Он видел её сегодня утром.'),
+        ('Primijetila ___ ___ tek sada.', ['ga', 'je'], 'Она заметила его только сейчас.'),
+        ('Vidjela ___ ___ juče.', ['sam', 'ga'], 'Я видела его вчера.'),
+    ], ['njega', 'nju', 'mu'], GA_JE),
+    pick('Кого ты ждёшь? — ___ čekaš?', ['Koga', 'Kome', 'Ko'], 'Koga',
+         explanation='Кого? — koga. Кому? — kome.', label='Повторение'),
+    pick('Мне нравится озеро. — Sviđa ___ se jezero.', ['mi', 'me', 'meni'], 'mi',
+         explanation='Нравится — кому? — mi. А me — «меня».', label='Повторение'),
+    bank('Крокодил влюбился в белую птицу.', 'Krokodil se zaljubio u bijelu pticu.',
+         ['pticu', 'bijelu', 'u', 'zaljubio', 'se', 'krokodil']),
+    earbank('Vidio ju je jutros na jezeru.', 'Он увидел её сегодня утром на озере.',
+            ['jezeru', 'na', 'jutros', 'je', 'ju', 'vidio']),
+    dict(rubank('Ptica se zaljubila u njega.', 'Птица влюбилась в него.',
+                ['него', 'в', 'влюбилась', 'птица']), explanation=NJEGA),
+    dict(bank('Птица видела крокодила и раньше, но заметила его только сейчас.',
+              'Ptica je vidjela krokodila i ranije, ali ga je primijetila tek sada.',
+              ['sada', 'tek', 'primijetila', 'je', 'ga', 'ali', 'ranije', 'i', 'krokodila',
+               'vidjela', 'je', 'ptica']), explanation=GA_JE),
+    dict(rubank('Volim je, a ona voli njega.', 'Я люблю её, а она любит его.',
+                ['его', 'любит', 'она', 'а', 'её', 'люблю', 'я']),
+         explanation='Volim je — без выделения, краткое. A ona voli njega — сравнивают, полное.'),
+    pick('Крокодил хочет сказать птице: «Я тебя люблю». Что он скажет?',
+         ['Volim te.', 'Volim je.', 'Volim ga.'], 'Volim te.',
+         explanation='Тебя — te. je — её, ga — его.', label='Выбери фразу'),
+    say('Krokodil se zaljubio u bijelu pticu.', 'Крокодил влюбился в белую птицу.'),
+    say('Vidio ju je jutros na jezeru.', 'Он увидел её сегодня утром на озере.'),
+    echo('Ptica ga je primijetila tek sada.', 'Птица заметила его только сейчас.'),
+]))
+
 # Убраны по жалобам Кати 170, 171 (30.09.2026): вопрос того же слова сразу
 # после «нового слова» повторял его. Номера остальных заданий не сдвигаются —
 # id задания это ключ карточки SRS, и по урокам 1–2 прогресс уже есть.

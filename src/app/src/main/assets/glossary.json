@@ -1958,7 +1958,17 @@
   "koga": "кого",
   "učitelj": "учитель",
   "sandru": "Сандру (от Sandra)",
-  "katarinu": "Катарину (от Katarina)"
+  "katarinu": "Катарину (от Katarina)",
+  "ptica": "птица",
+  "pticu": "птицу (от ptica)",
+  "zaljubiti": "влюбиться (zaljubiti se)",
+  "zaljubio": "влюбился (от zaljubiti se)",
+  "zaljubila": "влюбилась (от zaljubiti se)",
+  "jezero": "озеро",
+  "jezeru": "на озере (от jezero)",
+  "primijetiti": "заметить",
+  "primijetila": "заметила (от primijetiti)",
+  "krokodila": "крокодила (от krokodil)"
  },
  "ru": {
   "а": "a",
@@ -2682,6 +2692,10 @@
   "открытка": "razglednica",
   "открытку": "razglednicu",
   "кого": "koga",
-  "учитель": "učitelj"
+  "учитель": "učitelj",
+  "птица": "ptica",
+  "озеро": "jezero",
+  "влюбиться": "zaljubiti se",
+  "заметить": "primijetiti"
  }
 }
