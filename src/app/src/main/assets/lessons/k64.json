@@ -58,11 +58,11 @@
           "ru": "Я тебя люблю."
         },
         {
-          "text": "Volim ___, a ne Sandru.",
+          "text": "Volim ___, a ne Gordanu.",
           "answers": [
             "tebe"
           ],
-          "ru": "Я люблю тебя, а не Сандру."
+          "ru": "Я люблю тебя, а не Гордану."
         },
         {
           "text": "Čekam ___.",
@@ -72,11 +72,11 @@
           "ru": "Я тебя жду."
         },
         {
-          "text": "Čekam ___, a ne Katarinu.",
+          "text": "Čekam ___, a ne Dragana.",
           "answers": [
             "tebe"
           ],
-          "ru": "Я жду тебя, а не Катарину."
+          "ru": "Я жду тебя, а не Драгана."
         }
       ],
       "decoys": [
@@ -171,10 +171,10 @@
     {
       "id": "k64e10",
       "type": "choice",
-      "prompt": "— Koga čekaš, Katarina?\n— Tebe!\n— Mene? Zašto?\n\nКого ждёт Катарина?",
+      "prompt": "— Koga čekaš, Milena?\n— Tebe!\n— Mene? Zašto?\n\nКого ждёт Милена?",
       "options": [
         "Того, кто спросил.",
-        "Сандру.",
+        "Зорана.",
         "Никого."
       ],
       "answer": "Того, кто спросил.",
