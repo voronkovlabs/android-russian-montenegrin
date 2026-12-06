@@ -423,6 +423,12 @@
       "file": "kt4.json",
       "section": "Раздел 4",
       "test": true
+    },
+    {
+      "id": "k67",
+      "title": "Koliko je sati? Vrijeme i sat",
+      "file": "k67.json",
+      "section": "Раздел 5"
     }
   ]
 }

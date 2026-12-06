@@ -1975,7 +1975,14 @@
   "njih": "их (полное)",
   "roditelji": "родители",
   "roditelje": "родителей (от roditelji)",
-  "čekaju": "ждут (от čekati)"
+  "čekaju": "ждут (от čekati)",
+  "otvara": "открывается (otvarati se)",
+  "zatvara": "закрывается (zatvarati se)",
+  "otvarati": "открывать (otvarati se — открываться)",
+  "zatvarati": "закрывать (zatvarati se — закрываться)",
+  "buditi": "будить (buditi se — просыпаться)",
+  "budim": "бужу (budim se — просыпаюсь)",
+  "budiš": "будишь (budiš se — просыпаешься)"
  },
  "ru": {
   "а": "a",

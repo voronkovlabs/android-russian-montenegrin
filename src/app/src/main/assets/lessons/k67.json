@@ -1,0 +1,471 @@
+{
+  "id": "k67",
+  "title": "Koliko je sati? Vrijeme i sat",
+  "exercises": [
+    {
+      "id": "k67e01",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "vrijeme",
+      "hint": "vrijeme — время",
+      "options": [
+        "время",
+        "место",
+        "вечер"
+      ],
+      "answer": "время",
+      "explanation": "vrijeme — время, средний род: vrijeme je… — время, пора.",
+      "example": "Sada je vrijeme za čaj. — Сейчас время для чая."
+    },
+    {
+      "id": "k67e02",
+      "type": "choice",
+      "label": "Новая фраза",
+      "prompt": "Kakvo je vrijeme danas?",
+      "hint": "Kakvo je vrijeme danas? — Какая сегодня погода?",
+      "options": [
+        "Какая сегодня погода?",
+        "Сколько сегодня времени?",
+        "Какой сегодня день?"
+      ],
+      "answer": "Какая сегодня погода?",
+      "explanation": "vrijeme — и время, и погода. Kakvo — kakav для среднего рода, как vrijeme."
+    },
+    {
+      "id": "k67e03",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "sat",
+      "hint": "sat — час",
+      "options": [
+        "час",
+        "день",
+        "год"
+      ],
+      "answer": "час",
+      "explanation": "sat — и час, и часы на руке: Ovo je moj sat — это мои часы.",
+      "example": "Ovo je moj sat. — Это мои часы."
+    },
+    {
+      "id": "k67e04",
+      "type": "choice",
+      "label": "Новая фраза",
+      "prompt": "Koliko je sati?",
+      "hint": "Koliko je sati? — Который час?",
+      "options": [
+        "Который час?",
+        "Сколько стоит?",
+        "Где часы?"
+      ],
+      "answer": "Который час?",
+      "explanation": "Буквально «сколько есть часов». После koliko — «чего?»: sati."
+    },
+    {
+      "id": "k67e05",
+      "type": "gaps",
+      "title": "sat, sata или sati",
+      "rows": [
+        {
+          "text": "Sada je jedan ___.",
+          "answers": [
+            "sat"
+          ],
+          "ru": "Сейчас час."
+        },
+        {
+          "text": "Sada je dva ___.",
+          "answers": [
+            "sata"
+          ],
+          "ru": "Сейчас два часа."
+        },
+        {
+          "text": "Sada je četiri ___.",
+          "answers": [
+            "sata"
+          ],
+          "ru": "Сейчас четыре часа."
+        },
+        {
+          "text": "Sada je sedam ___.",
+          "answers": [
+            "sati"
+          ],
+          "ru": "Сейчас семь часов."
+        }
+      ],
+      "decoys": [
+        "sati",
+        "satu"
+      ],
+      "explanation": "Как с dan: jedan dan, dva dana, pet dana. Так и с часами: jedan sat, dva — četiri sata, от пяти — sati."
+    },
+    {
+      "id": "k67e06",
+      "type": "match",
+      "pairs": [
+        {
+          "ru": "час",
+          "me": "jedan sat"
+        },
+        {
+          "ru": "три часа",
+          "me": "tri sata"
+        },
+        {
+          "ru": "шесть часов",
+          "me": "šest sati"
+        },
+        {
+          "ru": "одиннадцать часов",
+          "me": "jedanaest sati"
+        }
+      ]
+    },
+    {
+      "id": "k67e07",
+      "type": "choice",
+      "prompt": "Sada je osam sati.",
+      "options": [
+        "Сейчас восемь часов.",
+        "Сейчас семь часов.",
+        "Сейчас девять часов."
+      ],
+      "answer": "Сейчас восемь часов.",
+      "byEar": true
+    },
+    {
+      "id": "k67e08",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "pola",
+      "hint": "pola — половина",
+      "options": [
+        "половина",
+        "четверть",
+        "минута"
+      ],
+      "answer": "половина",
+      "explanation": "pola osam — полвосьмого, то есть 7:30, как по-русски: половина до восьми. Не 8:30!",
+      "example": "Sada je pola deset. — Сейчас полдесятого."
+    },
+    {
+      "id": "k67e09",
+      "type": "choice",
+      "prompt": "Сейчас 7:30. — Sada je pola ___.",
+      "options": [
+        "osam",
+        "sedam",
+        "devet"
+      ],
+      "answer": "osam",
+      "explanation": "pola osam — полвосьмого, то есть 7:30, как по-русски: половина до восьми. Не 8:30!",
+      "label": "Вставь слово"
+    },
+    {
+      "id": "k67e10",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "podne",
+      "hint": "podne — полдень",
+      "options": [
+        "полдень",
+        "полночь",
+        "утро"
+      ],
+      "answer": "полдень",
+      "explanation": "podne — полдень, двенадцать часов дня. В полдень — u podne.",
+      "example": "U podne jedem supu. — В полдень я ем суп."
+    },
+    {
+      "id": "k67e11",
+      "type": "choice",
+      "label": "Новая фраза",
+      "prompt": "U koliko sati?",
+      "hint": "U koliko sati? — Во сколько?",
+      "options": [
+        "Во сколько?",
+        "Сколько стоит?",
+        "Который час?"
+      ],
+      "answer": "Во сколько?",
+      "explanation": "«Во сколько» — u koliko sati. Отвечают так же с u: u osam (sati), u podne."
+    },
+    {
+      "id": "k67e12",
+      "type": "choice",
+      "label": "Новый глагол",
+      "prompt": "otvarati se",
+      "hint": "otvarati se — открываться",
+      "options": [
+        "открываться",
+        "закрываться",
+        "просыпаться"
+      ],
+      "answer": "открываться",
+      "explanation": "otvarati se — открываться: otvara se. se как в zvati se: prodavnica se otvara.",
+      "example": "Prozor se otvara. — Окно открывается."
+    },
+    {
+      "id": "k67e13",
+      "type": "choice",
+      "label": "Новый глагол",
+      "prompt": "zatvarati se",
+      "hint": "zatvarati se — закрываться",
+      "options": [
+        "закрываться",
+        "открываться",
+        "ложиться"
+      ],
+      "answer": "закрываться",
+      "explanation": "zatvarati se — закрываться: zatvara se. Пара к otvarati se.",
+      "example": "Kafić se zatvara uveče. — Кафе закрывается вечером."
+    },
+    {
+      "id": "k67e14",
+      "type": "word_bank",
+      "prompt": "Во сколько открывается магазин?",
+      "answer": "U koliko sati se otvara prodavnica?",
+      "bank": [
+        "prodavnica",
+        "otvara",
+        "se",
+        "sati",
+        "koliko",
+        "u"
+      ],
+      "also": [
+        "U koliko sati se prodavnica otvara?"
+      ],
+      "explanation": "se встаёт вторым: Prodavnica se otvara. После вопроса — сразу за ним: U koliko sati se otvara?"
+    },
+    {
+      "id": "k67e15",
+      "type": "choice",
+      "prompt": "— U koliko sati se otvara prodavnica?\n— U osam ujutru. A zatvara se u deset uveče.\n\nСколько часов в день работает магазин?",
+      "options": [
+        "Четырнадцать.",
+        "Десять.",
+        "Два."
+      ],
+      "answer": "Четырнадцать.",
+      "explanation": "С восьми утра до десяти вечера — четырнадцать часов.",
+      "label": "Мини-диалог"
+    },
+    {
+      "id": "k67e16",
+      "type": "gaps",
+      "title": "куда встаёт se",
+      "rows": [
+        {
+          "text": "Prodavnica ___ otvara u osam.",
+          "answers": [
+            "se"
+          ],
+          "ru": "Магазин открывается в восемь."
+        },
+        {
+          "text": "Kafić ___ ___ u podne.",
+          "answers": [
+            "se",
+            "otvara"
+          ],
+          "ru": "Кафе открывается в полдень."
+        },
+        {
+          "text": "U koliko sati ___ ___ prodavnica?",
+          "answers": [
+            "se",
+            "zatvara"
+          ],
+          "ru": "Во сколько закрывается магазин?"
+        }
+      ],
+      "decoys": [
+        "je",
+        "sam"
+      ],
+      "explanation": "se встаёт вторым: Prodavnica se otvara. После вопроса — сразу за ним: U koliko sati se otvara?"
+    },
+    {
+      "id": "k67e17",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "obično",
+      "hint": "obično — обычно",
+      "options": [
+        "обычно",
+        "всегда",
+        "никогда"
+      ],
+      "answer": "обычно",
+      "explanation": "Знакомо по kao i obično — как обычно. Одно obično — просто «обычно»: obično pijem kafu.",
+      "example": "Obično pijem čaj. — Обычно я пью чай."
+    },
+    {
+      "id": "k67e18",
+      "type": "choice",
+      "label": "Новый глагол",
+      "prompt": "buditi se",
+      "hint": "buditi se — просыпаться",
+      "options": [
+        "просыпаться",
+        "засыпать",
+        "умываться"
+      ],
+      "answer": "просыпаться",
+      "explanation": "buditi se — просыпаться: budim se, budiš se, budi se. se как в zovem se.",
+      "example": "Budim se ujutru. — Я просыпаюсь утром."
+    },
+    {
+      "id": "k67e19",
+      "type": "word_bank",
+      "prompt": "Когда ты обычно просыпаешься?",
+      "answer": "Kad se obično budiš?",
+      "bank": [
+        "budiš",
+        "obično",
+        "se",
+        "kad"
+      ],
+      "explanation": "se сразу после первого слова: Kad se obično budiš?"
+    },
+    {
+      "id": "k67e20",
+      "type": "word_bank",
+      "prompt": "Obično se budim u sedam sati.",
+      "answer": "Обычно я просыпаюсь в семь часов.",
+      "bank": [
+        "часов",
+        "семь",
+        "в",
+        "просыпаюсь",
+        "я",
+        "обычно"
+      ],
+      "also": [
+        "Я обычно просыпаюсь в семь часов."
+      ],
+      "explanation": "Как с dan: jedan dan, dva dana, pet dana. Так и с часами: jedan sat, dva — četiri sata, от пяти — sati."
+    },
+    {
+      "id": "k67e21",
+      "type": "choice",
+      "prompt": "Завтра я буду просыпаться в шесть. — Sjutra ___ se buditi u šest.",
+      "options": [
+        "ću",
+        "sam",
+        "je"
+      ],
+      "answer": "ću",
+      "explanation": "Будущее: ću и начальная форма. ću первым, se за ним: sjutra ću se buditi.",
+      "label": "Повторение"
+    },
+    {
+      "id": "k67e22",
+      "type": "word_bank",
+      "prompt": "Магазин закрывается в девять вечера.",
+      "answer": "Prodavnica se zatvara u devet uveče.",
+      "bank": [
+        "uveče",
+        "devet",
+        "u",
+        "zatvara",
+        "se",
+        "prodavnica"
+      ],
+      "byEar": true
+    },
+    {
+      "id": "k67e23",
+      "type": "word_bank",
+      "prompt": "Сейчас полдень, а мы уже на море.",
+      "answer": "Sada je podne, a mi smo već na moru.",
+      "bank": [
+        "moru",
+        "na",
+        "već",
+        "smo",
+        "mi",
+        "a",
+        "podne",
+        "je",
+        "sada"
+      ],
+      "explanation": "Sada je podne — как Sada je pet sati, только без числа."
+    },
+    {
+      "id": "k67e24",
+      "type": "choice",
+      "prompt": "Ты на улице, а часов у тебя нет. Что спросишь у прохожего?",
+      "options": [
+        "Izvinite, koliko je sati?",
+        "Izvinite, koliko košta?",
+        "Izvinite, gdje je sat?"
+      ],
+      "answer": "Izvinite, koliko je sati?",
+      "explanation": "Izvinite — вежливо, на «вы», к незнакомому.",
+      "label": "Что скажешь?"
+    },
+    {
+      "id": "k67e25",
+      "type": "speaking",
+      "phrase": "Koliko je sati? Sada je pola osam.",
+      "translation": "Который час? Сейчас полвосьмого."
+    },
+    {
+      "id": "k67e26",
+      "type": "speaking",
+      "phrase": "U koliko sati se otvara prodavnica?",
+      "translation": "Во сколько открывается магазин?"
+    },
+    {
+      "id": "k67e27",
+      "type": "repeat",
+      "phrase": "Obično se budim u sedam sati.",
+      "translation": "Обычно я просыпаюсь в семь часов."
+    }
+  ],
+  "words": [
+    {
+      "me": "vrijeme",
+      "ru": "время; погода"
+    },
+    {
+      "me": "sat",
+      "ru": "час; часы"
+    },
+    {
+      "me": "Koliko je sati?",
+      "ru": "Который час?"
+    },
+    {
+      "me": "U koliko sati?",
+      "ru": "Во сколько?"
+    },
+    {
+      "me": "pola",
+      "ru": "половина"
+    },
+    {
+      "me": "podne",
+      "ru": "полдень"
+    },
+    {
+      "me": "otvarati se",
+      "ru": "открываться"
+    },
+    {
+      "me": "zatvarati se",
+      "ru": "закрываться"
+    },
+    {
+      "me": "obično",
+      "ru": "обычно"
+    },
+    {
+      "me": "buditi se",
+      "ru": "просыпаться"
+    }
+  ]
+}

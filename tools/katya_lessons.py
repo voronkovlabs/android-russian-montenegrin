@@ -5390,6 +5390,98 @@ L.append(dict(id='kt4', title='Тест: Раздел 4', section=S4, test=True,
          ['kuće', 'kod', 'čekaju', 'nas', 'roditelji']),
 ]))
 
+S5 = 'Раздел 5'
+
+# --- Урок 67 ---
+# Раздел 5 начинается со времени по часам.
+# vrijeme (время и погода), sat — час и часы, Koliko je sati?, pola osam, podne;
+# «во сколько открывается магазин», «когда ты обычно просыпаешься».
+SATI = ('Как с dan: jedan dan, dva dana, pet dana. Так и с часами: jedan sat, dva — četiri sata, '
+        'от пяти — sati.')
+POLA = ('pola osam — полвосьмого, то есть 7:30, как по-русски: половина до восьми. '
+        'Не 8:30!')
+SE_OTVARA = 'se встаёт вторым: Prodavnica se otvara. После вопроса — сразу за ним: U koliko sati se otvara?'
+L.append(dict(id='k67', title='Koliko je sati? Vrijeme i sat', section=S5, words=[
+    ('vrijeme', 'время; погода'), ('sat', 'час; часы'), ('Koliko je sati?', 'Который час?'),
+    ('U koliko sati?', 'Во сколько?'), ('pola', 'половина'), ('podne', 'полдень'),
+    ('otvarati se', 'открываться'), ('zatvarati se', 'закрываться'), ('obično', 'обычно'),
+    ('buditi se', 'просыпаться')],
+    ex=[
+    dict(new('vrijeme', 'время', ['время', 'место', 'вечер']),
+         explanation='vrijeme — время, средний род: vrijeme je… — время, пора.'),
+    dict(phrase('Kakvo je vrijeme danas?', 'Какая сегодня погода?',
+                ['Какая сегодня погода?', 'Сколько сегодня времени?', 'Какой сегодня день?']),
+         explanation='vrijeme — и время, и погода. Kakvo — kakav для среднего рода, как vrijeme.'),
+    dict(new('sat', 'час', ['час', 'день', 'год']),
+         explanation='sat — и час, и часы на руке: Ovo je moj sat — это мои часы.'),
+    dict(phrase('Koliko je sati?', 'Который час?',
+                ['Который час?', 'Сколько стоит?', 'Где часы?']),
+         explanation='Буквально «сколько есть часов». После koliko — «чего?»: sati.'),
+    gaps('sat, sata или sati', [
+        ('Sada je jedan ___.', ['sat'], 'Сейчас час.'),
+        ('Sada je dva ___.', ['sata'], 'Сейчас два часа.'),
+        ('Sada je četiri ___.', ['sata'], 'Сейчас четыре часа.'),
+        ('Sada je sedam ___.', ['sati'], 'Сейчас семь часов.'),
+    ], ['sati', 'satu'], SATI),
+    pairs(('час', 'jedan sat'), ('три часа', 'tri sata'), ('шесть часов', 'šest sati'),
+          ('одиннадцать часов', 'jedanaest sati')),
+    ear('Sada je osam sati.', ['Сейчас восемь часов.', 'Сейчас семь часов.', 'Сейчас девять часов.'],
+        'Сейчас восемь часов.'),
+    dict(new('pola', 'половина', ['половина', 'четверть', 'минута']), explanation=POLA),
+    pick('Сейчас 7:30. — Sada je pola ___.', ['osam', 'sedam', 'devet'], 'osam',
+         explanation=POLA, label='Вставь слово'),
+    dict(new('podne', 'полдень', ['полдень', 'полночь', 'утро']),
+         explanation='podne — полдень, двенадцать часов дня. В полдень — u podne.'),
+    dict(phrase('U koliko sati?', 'Во сколько?', ['Во сколько?', 'Сколько стоит?', 'Который час?']),
+         explanation='«Во сколько» — u koliko sati. Отвечают так же с u: u osam (sati), u podne.'),
+    dict(new('otvarati se', 'открываться', ['открываться', 'закрываться', 'просыпаться'],
+             label='Новый глагол'),
+         explanation='otvarati se — открываться: otvara se. se как в zvati se: prodavnica se otvara.'),
+    dict(new('zatvarati se', 'закрываться', ['закрываться', 'открываться', 'ложиться'],
+             label='Новый глагол'),
+         explanation='zatvarati se — закрываться: zatvara se. Пара к otvarati se.'),
+    dict(bank('Во сколько открывается магазин?', 'U koliko sati se otvara prodavnica?',
+              ['prodavnica', 'otvara', 'se', 'sati', 'koliko', 'u'],
+              also=['U koliko sati se prodavnica otvara?']), explanation=SE_OTVARA),
+    pick('— U koliko sati se otvara prodavnica?\n— U osam ujutru. A zatvara se u deset uveče.\n\n'
+         'Сколько часов в день работает магазин?',
+         ['Четырнадцать.', 'Десять.', 'Два.'], 'Четырнадцать.',
+         explanation='С восьми утра до десяти вечера — четырнадцать часов.', label='Мини-диалог'),
+    gaps('куда встаёт se', [
+        ('Prodavnica ___ otvara u osam.', ['se'], 'Магазин открывается в восемь.'),
+        ('Kafić ___ ___ u podne.', ['se', 'otvara'], 'Кафе открывается в полдень.'),
+        ('U koliko sati ___ ___ prodavnica?', ['se', 'zatvara'], 'Во сколько закрывается магазин?'),
+    ], ['je', 'sam'], SE_OTVARA),
+    dict(new('obično', 'обычно', ['обычно', 'всегда', 'никогда']),
+         explanation='Знакомо по kao i obično — как обычно. Одно obično — просто «обычно»: '
+                     'obično pijem kafu.'),
+    dict(new('buditi se', 'просыпаться', ['просыпаться', 'засыпать', 'умываться'],
+             label='Новый глагол'),
+         explanation='buditi se — просыпаться: budim se, budiš se, budi se. se как в zovem se.'),
+    dict(bank('Когда ты обычно просыпаешься?', 'Kad se obično budiš?',
+              ['budiš', 'obično', 'se', 'kad']),
+         explanation='se сразу после первого слова: Kad se obično budiš?'),
+    dict(rubank('Obično se budim u sedam sati.', 'Обычно я просыпаюсь в семь часов.',
+                ['часов', 'семь', 'в', 'просыпаюсь', 'я', 'обычно']),
+         also=['Я обычно просыпаюсь в семь часов.'], explanation=SATI),
+    pick('Завтра я буду просыпаться в шесть. — Sjutra ___ se buditi u šest.',
+         ['ću', 'sam', 'je'], 'ću',
+         explanation='Будущее: ću и начальная форма. ću первым, se за ним: sjutra ću se buditi.',
+         label='Повторение'),
+    earbank('Prodavnica se zatvara u devet uveče.', 'Магазин закрывается в девять вечера.',
+            ['uveče', 'devet', 'u', 'zatvara', 'se', 'prodavnica']),
+    dict(bank('Сейчас полдень, а мы уже на море.', 'Sada je podne, a mi smo već na moru.',
+              ['moru', 'na', 'već', 'smo', 'mi', 'a', 'podne', 'je', 'sada']),
+         explanation='Sada je podne — как Sada je pet sati, только без числа.'),
+    pick('Ты на улице, а часов у тебя нет. Что спросишь у прохожего?',
+         ['Izvinite, koliko je sati?', 'Izvinite, koliko košta?', 'Izvinite, gdje je sat?'],
+         'Izvinite, koliko je sati?', explanation='Izvinite — вежливо, на «вы», к незнакомому.',
+         label='Что скажешь?'),
+    say('Koliko je sati? Sada je pola osam.', 'Который час? Сейчас полвосьмого.'),
+    say('U koliko sati se otvara prodavnica?', 'Во сколько открывается магазин?'),
+    echo('Obično se budim u sedam sati.', 'Обычно я просыпаюсь в семь часов.'),
+]))
+
 # Убраны по жалобам Кати 170, 171 (30.09.2026): вопрос того же слова сразу
 # после «нового слова» повторял его. Номера остальных заданий не сдвигаются —
 # id задания это ключ карточки SRS, и по урокам 1–2 прогресс уже есть.
