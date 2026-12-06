@@ -5482,6 +5482,82 @@ L.append(dict(id='k67', title='Koliko je sati? Vrijeme i sat', section=S5, words
     echo('Obično se budim u sedam sati.', 'Обычно я просыпаюсь в семь часов.'),
 ]))
 
+# --- Урок 68 ---
+# Числа 13–20, время по-вокзальному (sedamnaest sati), od … do и radno vrijeme.
+NAEST = ('-naest — «-надцать»: tri + naest = trinaest, как по-русски три-на-дцать.')
+DVADESET = 'dvadeset — двадцать: dva + deset. Не путай с dvanaest — двенадцать.'
+SATA_24 = ('На вокзале, в магазинах и по радио часы считают до двадцати четырёх: 17:00 — '
+           'sedamnaest sati. С 13 до 20 всегда sati.')
+OD_DO = 'od — с, от; do — до: od osam do pet. А «во сколько» — u: u osam.'
+L.append(dict(id='k68', title='Od osam do dvadeset. Brojevi do dvadeset', section=S5, words=[
+    ('trinaest', 'тринадцать'), ('četrnaest', 'четырнадцать'), ('petnaest', 'пятнадцать'),
+    ('šesnaest', 'шестнадцать'), ('sedamnaest', 'семнадцать'), ('osamnaest', 'восемнадцать'),
+    ('devetnaest', 'девятнадцать'), ('dvadeset', 'двадцать'), ('od … do', 'с … до'),
+    ('radno vrijeme', 'часы работы'), ('odlaziti', 'уходить, уезжать')],
+    ex=[
+    pick('Сейчас одиннадцать часов. — Sada je jedanaest ___.', ['sati', 'sata', 'sat'], 'sati',
+         explanation='От пяти и дальше — sati: jedanaest sati.', label='Повторение'),
+    dict(new('trinaest', 'тринадцать', ['тринадцать', 'тридцать', 'три']), explanation=NAEST),
+    dict(new('četrnaest', 'четырнадцать', ['четырнадцать', 'сорок', 'четыре']),
+         explanation='četiri + naest, но одно i выпадает: četrnaest. Как по-русски: четыр-надцать.'),
+    dict(new('petnaest', 'пятнадцать', ['пятнадцать', 'пятьдесят', 'пять']),
+         explanation='pet + naest = petnaest.'),
+    dict(pairs(('11', 'jedanaest'), ('12', 'dvanaest'), ('13', 'trinaest'), ('14', 'četrnaest'),
+               ('15', 'petnaest')), explanation=NAEST),
+    dict(new('šesnaest', 'шестнадцать', ['шестнадцать', 'шестьдесят', 'шесть']),
+         explanation='šest + naest, t выпадает: šesnaest. По-русски тоже: шес-надцать.'),
+    dict(new('sedamnaest', 'семнадцать', ['семнадцать', 'семьдесят', 'семь']),
+         explanation='sedam + naest = sedamnaest.'),
+    dict(new('osamnaest', 'восемнадцать', ['восемнадцать', 'восемьдесят', 'восемь']),
+         explanation='osam + naest = osamnaest.'),
+    dict(new('devetnaest', 'девятнадцать', ['девятнадцать', 'девяносто', 'девять']),
+         explanation='devet + naest = devetnaest.'),
+    dict(new('dvadeset', 'двадцать', ['двадцать', 'двенадцать', 'два']), explanation=DVADESET),
+    pick('Trinaest, četrnaest, ___, šesnaest.', ['petnaest', 'pedeset', 'pet'], 'petnaest',
+         explanation='13, 14, 15, 16.', label='Вставь слово'),
+    dict(pairs(('16', 'šesnaest'), ('17', 'sedamnaest'), ('18', 'osamnaest'), ('19', 'devetnaest'),
+               ('20', 'dvadeset')), explanation=NAEST),
+    pick('Koliko je deset i deset?', ['dvadeset', 'dvanaest', 'deset'], 'dvadeset',
+         explanation='deset i deset — dvadeset.', label='Сосчитай'),
+    pick('Поезд в 17:00. Как это скажут на вокзале?',
+         ['u sedamnaest sati', 'u sedam sati', 'u sedamnaest sata'], 'u sedamnaest sati',
+         explanation=SATA_24, label='Выбери верное'),
+    dict(new('od … do', 'с … до', ['с … до', 'до … после', 'в … и'], label='Новое выражение'),
+         explanation=OD_DO),
+    dict(new('radno vrijeme', 'часы работы', ['часы работы', 'свободное время', 'рабочий день'],
+             label='Новое выражение'),
+         explanation='radno vrijeme — когда открыт магазин, кафе, аптека. Буквально «рабочее время».'),
+    pick('На двери магазина: «Radno vrijeme: 8–20».\n\nВо сколько закрывается магазин?',
+         ['В восемь вечера.', 'В восемь утра.', 'В два часа.'], 'В восемь вечера.',
+         explanation=SATA_24, label='Прочитай табличку'),
+    dict(bank('Магазин работает с восьми до двадцати часов.',
+              'Prodavnica radi od osam do dvadeset sati.',
+              ['sati', 'dvadeset', 'do', 'osam', 'od', 'radi', 'prodavnica']),
+         explanation='raditi — и «работать» о магазине: prodavnica radi. ' + OD_DO),
+    gaps('od, do или u', [
+        ('Radim ___ devet ___ pet.', ['od', 'do'], 'Я работаю с девяти до пяти.'),
+        ('Prodavnica radi ___ osam ___ podne.', ['od', 'do'], 'Магазин работает с восьми до полудня.'),
+        ('Budim se ___ sedam.', ['u'], 'Я просыпаюсь в семь.'),
+    ], ['na', 'za'], OD_DO),
+    dict(new('odlaziti', 'уходить, уезжать', ['уходить, уезжать', 'приходить', 'опаздывать'],
+             label='Новый глагол'),
+         explanation='odlaziti — уходить, уезжать, и о поезде, автобусе: voz odlazi — поезд уходит. '
+                     'Пара к знакомому otići: otišao je — ушёл.'),
+    earbank('Voz odlazi u devetnaest sati.', 'Поезд уходит в девятнадцать часов.',
+            ['sati', 'devetnaest', 'u', 'odlazi', 'voz']),
+    dict(rubank('Ćerka ima dvadeset godina, a sin trinaest.', 'Дочери двадцать лет, а сыну тринадцать.',
+                ['тринадцать', 'сыну', 'а', 'лет', 'двадцать', 'дочери']),
+         explanation='Возраст — через imati. Второй раз godina можно не повторять: a sin trinaest.'),
+    pick('Во сколько ты обычно просыпаешься? — U koliko sati ___ obično budiš?', ['se', 'si', 'je'],
+         'se', explanation='buditi se: se встаёт сразу за вопросом.', label='Повторение'),
+    dict(bank('Обычно я просыпаюсь в полдесятого.', 'Obično se budim u pola deset.',
+              ['deset', 'pola', 'u', 'budim', 'se', 'obično']),
+         explanation='pola deset — полдесятого, 9:30.'),
+    say('Trinaest, četrnaest, petnaest, šesnaest, sedamnaest.', '13, 14, 15, 16, 17.'),
+    say('Prodavnica radi od osam do dvadeset sati.', 'Магазин работает с восьми до двадцати часов.'),
+    echo('Osamnaest, devetnaest, dvadeset.', '18, 19, 20.'),
+]))
+
 # Убраны по жалобам Кати 170, 171 (30.09.2026): вопрос того же слова сразу
 # после «нового слова» повторял его. Номера остальных заданий не сдвигаются —
 # id задания это ключ карточки SRS, и по урокам 1–2 прогресс уже есть.

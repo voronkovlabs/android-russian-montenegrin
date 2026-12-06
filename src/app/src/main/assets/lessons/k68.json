@@ -1,0 +1,462 @@
+{
+  "id": "k68",
+  "title": "Od osam do dvadeset. Brojevi do dvadeset",
+  "exercises": [
+    {
+      "id": "k68e01",
+      "type": "choice",
+      "prompt": "Сейчас одиннадцать часов. — Sada je jedanaest ___.",
+      "options": [
+        "sati",
+        "sata",
+        "sat"
+      ],
+      "answer": "sati",
+      "explanation": "От пяти и дальше — sati: jedanaest sati.",
+      "label": "Повторение"
+    },
+    {
+      "id": "k68e02",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "trinaest",
+      "hint": "trinaest — тринадцать",
+      "options": [
+        "тринадцать",
+        "тридцать",
+        "три"
+      ],
+      "answer": "тринадцать",
+      "explanation": "-naest — «-надцать»: tri + naest = trinaest, как по-русски три-на-дцать.",
+      "example": "Ona ima trinaest godina. — Ей тринадцать лет."
+    },
+    {
+      "id": "k68e03",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "četrnaest",
+      "hint": "četrnaest — четырнадцать",
+      "options": [
+        "четырнадцать",
+        "сорок",
+        "четыре"
+      ],
+      "answer": "четырнадцать",
+      "explanation": "četiri + naest, но одно i выпадает: četrnaest. Как по-русски: четыр-надцать.",
+      "example": "Imam četrnaest jaja. — У меня четырнадцать яиц."
+    },
+    {
+      "id": "k68e04",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "petnaest",
+      "hint": "petnaest — пятнадцать",
+      "options": [
+        "пятнадцать",
+        "пятьдесят",
+        "пять"
+      ],
+      "answer": "пятнадцать",
+      "explanation": "pet + naest = petnaest.",
+      "example": "Pas ima petnaest godina. — Собаке пятнадцать лет."
+    },
+    {
+      "id": "k68e05",
+      "type": "match",
+      "pairs": [
+        {
+          "ru": "11",
+          "me": "jedanaest"
+        },
+        {
+          "ru": "12",
+          "me": "dvanaest"
+        },
+        {
+          "ru": "13",
+          "me": "trinaest"
+        },
+        {
+          "ru": "14",
+          "me": "četrnaest"
+        },
+        {
+          "ru": "15",
+          "me": "petnaest"
+        }
+      ],
+      "explanation": "-naest — «-надцать»: tri + naest = trinaest, как по-русски три-на-дцать."
+    },
+    {
+      "id": "k68e06",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "šesnaest",
+      "hint": "šesnaest — шестнадцать",
+      "options": [
+        "шестнадцать",
+        "шестьдесят",
+        "шесть"
+      ],
+      "answer": "шестнадцать",
+      "explanation": "šest + naest, t выпадает: šesnaest. По-русски тоже: шес-надцать.",
+      "example": "Na krevetu je šesnaest mačaka. — На кровати шестнадцать кошек."
+    },
+    {
+      "id": "k68e07",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "sedamnaest",
+      "hint": "sedamnaest — семнадцать",
+      "options": [
+        "семнадцать",
+        "семьдесят",
+        "семь"
+      ],
+      "answer": "семнадцать",
+      "explanation": "sedam + naest = sedamnaest.",
+      "example": "Sedamnaest dana sam bila na moru. — Семнадцать дней я была на море."
+    },
+    {
+      "id": "k68e08",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "osamnaest",
+      "hint": "osamnaest — восемнадцать",
+      "options": [
+        "восемнадцать",
+        "восемьдесят",
+        "восемь"
+      ],
+      "answer": "восемнадцать",
+      "explanation": "osam + naest = osamnaest.",
+      "example": "Brat ima osamnaest godina. — Брату восемнадцать лет."
+    },
+    {
+      "id": "k68e09",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "devetnaest",
+      "hint": "devetnaest — девятнадцать",
+      "options": [
+        "девятнадцать",
+        "девяносто",
+        "девять"
+      ],
+      "answer": "девятнадцать",
+      "explanation": "devet + naest = devetnaest.",
+      "example": "Imamo devetnaest krava. — У нас девятнадцать коров."
+    },
+    {
+      "id": "k68e10",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "dvadeset",
+      "hint": "dvadeset — двадцать",
+      "options": [
+        "двадцать",
+        "двенадцать",
+        "два"
+      ],
+      "answer": "двадцать",
+      "explanation": "dvadeset — двадцать: dva + deset. Не путай с dvanaest — двенадцать.",
+      "example": "Imam dvadeset godina. — Мне двадцать лет."
+    },
+    {
+      "id": "k68e11",
+      "type": "choice",
+      "prompt": "Trinaest, četrnaest, ___, šesnaest.",
+      "options": [
+        "petnaest",
+        "pedeset",
+        "pet"
+      ],
+      "answer": "petnaest",
+      "explanation": "13, 14, 15, 16.",
+      "label": "Вставь слово"
+    },
+    {
+      "id": "k68e12",
+      "type": "match",
+      "pairs": [
+        {
+          "ru": "16",
+          "me": "šesnaest"
+        },
+        {
+          "ru": "17",
+          "me": "sedamnaest"
+        },
+        {
+          "ru": "18",
+          "me": "osamnaest"
+        },
+        {
+          "ru": "19",
+          "me": "devetnaest"
+        },
+        {
+          "ru": "20",
+          "me": "dvadeset"
+        }
+      ],
+      "explanation": "-naest — «-надцать»: tri + naest = trinaest, как по-русски три-на-дцать."
+    },
+    {
+      "id": "k68e13",
+      "type": "choice",
+      "prompt": "Koliko je deset i deset?",
+      "options": [
+        "dvadeset",
+        "dvanaest",
+        "deset"
+      ],
+      "answer": "dvadeset",
+      "explanation": "deset i deset — dvadeset.",
+      "label": "Сосчитай"
+    },
+    {
+      "id": "k68e14",
+      "type": "choice",
+      "prompt": "Поезд в 17:00. Как это скажут на вокзале?",
+      "options": [
+        "u sedamnaest sati",
+        "u sedam sati",
+        "u sedamnaest sata"
+      ],
+      "answer": "u sedamnaest sati",
+      "explanation": "На вокзале, в магазинах и по радио часы считают до двадцати четырёх: 17:00 — sedamnaest sati. С 13 до 20 всегда sati.",
+      "label": "Выбери верное"
+    },
+    {
+      "id": "k68e15",
+      "type": "choice",
+      "label": "Новое выражение",
+      "prompt": "od … do",
+      "hint": "od … do — с … до",
+      "options": [
+        "с … до",
+        "до … после",
+        "в … и"
+      ],
+      "answer": "с … до",
+      "explanation": "od — с, от; do — до: od osam do pet. А «во сколько» — u: u osam.",
+      "example": "Spavam od jedanaest do sedam. — Я сплю с одиннадцати до семи."
+    },
+    {
+      "id": "k68e16",
+      "type": "choice",
+      "label": "Новое выражение",
+      "prompt": "radno vrijeme",
+      "hint": "radno vrijeme — часы работы",
+      "options": [
+        "часы работы",
+        "свободное время",
+        "рабочий день"
+      ],
+      "answer": "часы работы",
+      "explanation": "radno vrijeme — когда открыт магазин, кафе, аптека. Буквально «рабочее время».",
+      "example": "Kakvo je radno vrijeme? — Какие часы работы?"
+    },
+    {
+      "id": "k68e17",
+      "type": "choice",
+      "prompt": "На двери магазина: «Radno vrijeme: 8–20».\n\nВо сколько закрывается магазин?",
+      "options": [
+        "В восемь вечера.",
+        "В восемь утра.",
+        "В два часа."
+      ],
+      "answer": "В восемь вечера.",
+      "explanation": "На вокзале, в магазинах и по радио часы считают до двадцати четырёх: 17:00 — sedamnaest sati. С 13 до 20 всегда sati.",
+      "label": "Прочитай табличку"
+    },
+    {
+      "id": "k68e18",
+      "type": "word_bank",
+      "prompt": "Магазин работает с восьми до двадцати часов.",
+      "answer": "Prodavnica radi od osam do dvadeset sati.",
+      "bank": [
+        "sati",
+        "dvadeset",
+        "do",
+        "osam",
+        "od",
+        "radi",
+        "prodavnica"
+      ],
+      "explanation": "raditi — и «работать» о магазине: prodavnica radi. od — с, от; do — до: od osam do pet. А «во сколько» — u: u osam."
+    },
+    {
+      "id": "k68e19",
+      "type": "gaps",
+      "title": "od, do или u",
+      "rows": [
+        {
+          "text": "Radim ___ devet ___ pet.",
+          "answers": [
+            "od",
+            "do"
+          ],
+          "ru": "Я работаю с девяти до пяти."
+        },
+        {
+          "text": "Prodavnica radi ___ osam ___ podne.",
+          "answers": [
+            "od",
+            "do"
+          ],
+          "ru": "Магазин работает с восьми до полудня."
+        },
+        {
+          "text": "Budim se ___ sedam.",
+          "answers": [
+            "u"
+          ],
+          "ru": "Я просыпаюсь в семь."
+        }
+      ],
+      "decoys": [
+        "na",
+        "za"
+      ],
+      "explanation": "od — с, от; do — до: od osam do pet. А «во сколько» — u: u osam."
+    },
+    {
+      "id": "k68e20",
+      "type": "choice",
+      "label": "Новый глагол",
+      "prompt": "odlaziti",
+      "hint": "odlaziti — уходить, уезжать",
+      "options": [
+        "уходить, уезжать",
+        "приходить",
+        "опаздывать"
+      ],
+      "answer": "уходить, уезжать",
+      "explanation": "odlaziti — уходить, уезжать, и о поезде, автобусе: voz odlazi — поезд уходит. Пара к знакомому otići: otišao je — ушёл.",
+      "example": "Mačka odlazi. — Кошка уходит."
+    },
+    {
+      "id": "k68e21",
+      "type": "word_bank",
+      "prompt": "Поезд уходит в девятнадцать часов.",
+      "answer": "Voz odlazi u devetnaest sati.",
+      "bank": [
+        "sati",
+        "devetnaest",
+        "u",
+        "odlazi",
+        "voz"
+      ],
+      "byEar": true
+    },
+    {
+      "id": "k68e22",
+      "type": "word_bank",
+      "prompt": "Ćerka ima dvadeset godina, a sin trinaest.",
+      "answer": "Дочери двадцать лет, а сыну тринадцать.",
+      "bank": [
+        "тринадцать",
+        "сыну",
+        "а",
+        "лет",
+        "двадцать",
+        "дочери"
+      ],
+      "explanation": "Возраст — через imati. Второй раз godina можно не повторять: a sin trinaest."
+    },
+    {
+      "id": "k68e23",
+      "type": "choice",
+      "prompt": "Во сколько ты обычно просыпаешься? — U koliko sati ___ obično budiš?",
+      "options": [
+        "se",
+        "si",
+        "je"
+      ],
+      "answer": "se",
+      "explanation": "buditi se: se встаёт сразу за вопросом.",
+      "label": "Повторение"
+    },
+    {
+      "id": "k68e24",
+      "type": "word_bank",
+      "prompt": "Обычно я просыпаюсь в полдесятого.",
+      "answer": "Obično se budim u pola deset.",
+      "bank": [
+        "deset",
+        "pola",
+        "u",
+        "budim",
+        "se",
+        "obično"
+      ],
+      "explanation": "pola deset — полдесятого, 9:30."
+    },
+    {
+      "id": "k68e25",
+      "type": "speaking",
+      "phrase": "Trinaest, četrnaest, petnaest, šesnaest, sedamnaest.",
+      "translation": "13, 14, 15, 16, 17."
+    },
+    {
+      "id": "k68e26",
+      "type": "speaking",
+      "phrase": "Prodavnica radi od osam do dvadeset sati.",
+      "translation": "Магазин работает с восьми до двадцати часов."
+    },
+    {
+      "id": "k68e27",
+      "type": "repeat",
+      "phrase": "Osamnaest, devetnaest, dvadeset.",
+      "translation": "18, 19, 20."
+    }
+  ],
+  "words": [
+    {
+      "me": "trinaest",
+      "ru": "тринадцать"
+    },
+    {
+      "me": "četrnaest",
+      "ru": "четырнадцать"
+    },
+    {
+      "me": "petnaest",
+      "ru": "пятнадцать"
+    },
+    {
+      "me": "šesnaest",
+      "ru": "шестнадцать"
+    },
+    {
+      "me": "sedamnaest",
+      "ru": "семнадцать"
+    },
+    {
+      "me": "osamnaest",
+      "ru": "восемнадцать"
+    },
+    {
+      "me": "devetnaest",
+      "ru": "девятнадцать"
+    },
+    {
+      "me": "dvadeset",
+      "ru": "двадцать"
+    },
+    {
+      "me": "od … do",
+      "ru": "с … до"
+    },
+    {
+      "me": "radno vrijeme",
+      "ru": "часы работы"
+    },
+    {
+      "me": "odlaziti",
+      "ru": "уходить, уезжать"
+    }
+  ]
+}
