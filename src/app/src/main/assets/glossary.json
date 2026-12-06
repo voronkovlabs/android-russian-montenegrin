@@ -1968,7 +1968,14 @@
   "jezeru": "на озере (от jezero)",
   "primijetiti": "заметить",
   "primijetila": "заметила (от primijetiti)",
-  "krokodila": "крокодила (от krokodil)"
+  "krokodila": "крокодила (от krokodil)",
+  "cvijet": "цветок",
+  "gledati": "смотреть",
+  "gledam": "смотрю (от gledati)",
+  "njih": "их (полное)",
+  "roditelji": "родители",
+  "roditelje": "родителей (от roditelji)",
+  "čekaju": "ждут (от čekati)"
  },
  "ru": {
   "а": "a",
@@ -2696,6 +2703,11 @@
   "птица": "ptica",
   "озеро": "jezero",
   "влюбиться": "zaljubiti se",
-  "заметить": "primijetiti"
+  "заметить": "primijetiti",
+  "цветок": "cvijet",
+  "какой": "kakav",
+  "смотреть": "gledati",
+  "родители": "roditelji",
+  "каждый": "svaki"
  }
 }

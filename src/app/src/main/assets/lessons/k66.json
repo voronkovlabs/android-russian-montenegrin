@@ -1,0 +1,483 @@
+{
+  "id": "k66",
+  "title": "Kakav lijep cvijet! Nas, vas, ih",
+  "exercises": [
+    {
+      "id": "k66e01",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "cvijet",
+      "hint": "cvijet — цветок",
+      "options": [
+        "цветок",
+        "дерево",
+        "трава"
+      ],
+      "answer": "цветок",
+      "explanation": "cvijet — цветок, мужской род: lijep cvijet.",
+      "example": "Ovo je crveni cvijet. — Это красный цветок."
+    },
+    {
+      "id": "k66e02",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "kakav",
+      "hint": "kakav — какой",
+      "options": [
+        "какой",
+        "который",
+        "чей"
+      ],
+      "answer": "какой",
+      "explanation": "kakav — какой. Kakav lijep cvijet! — какой красивый цветок! О женском роде — kakva: Kakva lijepa ptica!",
+      "example": "Kakav lijep kaput! — Какое красивое пальто!"
+    },
+    {
+      "id": "k66e03",
+      "type": "choice",
+      "label": "Новый глагол",
+      "prompt": "gledati",
+      "hint": "gledati — смотреть",
+      "options": [
+        "смотреть",
+        "видеть",
+        "слушать"
+      ],
+      "answer": "смотреть",
+      "explanation": "gledati — смотреть: gledam, gledaš, gleda. На что смотрят — без предлога: gledam more — смотрю на море.",
+      "example": "Gledam more. — Я смотрю на море."
+    },
+    {
+      "id": "k66e04",
+      "type": "choice",
+      "label": "Новое выражение",
+      "prompt": "svaki dan",
+      "hint": "svaki dan — каждый день",
+      "options": [
+        "каждый день",
+        "весь день",
+        "через день"
+      ],
+      "answer": "каждый день",
+      "explanation": "svaki dan — каждый день.",
+      "example": "Pijem kafu svaki dan. — Я пью кофе каждый день."
+    },
+    {
+      "id": "k66e05",
+      "type": "choice",
+      "label": "Новая фраза",
+      "prompt": "Kakav lijep cvijet! Gledam ga svaki dan.",
+      "hint": "Kakav lijep cvijet! Gledam ga svaki dan. — Какой красивый цветок! Я смотрю на него каждый день.",
+      "options": [
+        "Какой красивый цветок! Я смотрю на него каждый день.",
+        "Какой красивый цветок! Я вижу его каждое утро.",
+        "Какое красивое озеро! Я смотрю на него каждый день."
+      ],
+      "answer": "Какой красивый цветок! Я смотрю на него каждый день.",
+      "explanation": "ga — «его», и о вещи мужского рода: cvijet — gledam ga. По-русски «на него», а здесь без предлога: gledati что."
+    },
+    {
+      "id": "k66e06",
+      "type": "choice",
+      "prompt": "Птица? Я вижу её. — Vidim ___.",
+      "options": [
+        "je",
+        "ju",
+        "nju"
+      ],
+      "answer": "je",
+      "explanation": "Её — je. ju только рядом с je прошедшего: vidio ju je.",
+      "label": "Повторение"
+    },
+    {
+      "id": "k66e07",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "nas",
+      "hint": "nas — нас",
+      "options": [
+        "нас",
+        "нам",
+        "мы"
+      ],
+      "answer": "нас",
+      "explanation": "nas — «нас». Краткое и полное здесь одно слово: Čekaju nas. Знакомо по kod nas — у нас.",
+      "example": "Vidiš li nas? — Ты нас видишь?"
+    },
+    {
+      "id": "k66e08",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "vas",
+      "hint": "vas — вас",
+      "options": [
+        "вас",
+        "вам",
+        "вы"
+      ],
+      "answer": "вас",
+      "explanation": "vas — «вас», одно слово на оба случая. Знакомо по Molim vas — «прошу вас», то есть «пожалуйста».",
+      "example": "Čekam vas kod kuće. — Жду вас дома."
+    },
+    {
+      "id": "k66e09",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "ih",
+      "hint": "ih — их",
+      "options": [
+        "их",
+        "им",
+        "они"
+      ],
+      "answer": "их",
+      "explanation": "ih — краткое «их», вторым словом: Vidim ih. Gledam ih.",
+      "example": "Volim ih. — Я их люблю."
+    },
+    {
+      "id": "k66e10",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "njih",
+      "hint": "njih — их",
+      "options": [
+        "их",
+        "им",
+        "ими"
+      ],
+      "answer": "их",
+      "explanation": "njih — полное «их»: после предлога и когда выделяют. Čekam njih, a ne vas.",
+      "example": "Ovo je za njih. — Это для них."
+    },
+    {
+      "id": "k66e11",
+      "type": "match",
+      "pairs": [
+        {
+          "ru": "ih",
+          "me": "njih"
+        },
+        {
+          "ru": "ga",
+          "me": "njega"
+        },
+        {
+          "ru": "je",
+          "me": "nju"
+        },
+        {
+          "ru": "me",
+          "me": "mene"
+        }
+      ],
+      "explanation": "Слева краткие, справа полные. У nas и vas пары нет: форма одна."
+    },
+    {
+      "id": "k66e12",
+      "type": "gaps",
+      "title": "ih или njih",
+      "rows": [
+        {
+          "text": "Vidim ___.",
+          "answers": [
+            "ih"
+          ],
+          "ru": "Я их вижу."
+        },
+        {
+          "text": "Čekam ___, a ne vas.",
+          "answers": [
+            "njih"
+          ],
+          "ru": "Я жду их, а не вас."
+        },
+        {
+          "text": "Gledam ___ svaki dan.",
+          "answers": [
+            "ih"
+          ],
+          "ru": "Я смотрю на них каждый день."
+        },
+        {
+          "text": "Kod ___ je toplo.",
+          "answers": [
+            "njih"
+          ],
+          "ru": "У них тепло."
+        }
+      ],
+      "decoys": [
+        "im",
+        "njima",
+        "nas"
+      ],
+      "explanation": "Без выделения — ih, вторым словом: Vidim ih. После предлога и когда сравнивают — njih."
+    },
+    {
+      "id": "k66e13",
+      "type": "choice",
+      "prompt": "— Čekate li nas, Jelena?\n— Ne, čekamo njih. Vas smo čekali juče.\n\nКого сегодня ждёт Елена?",
+      "options": [
+        "Других.",
+        "Тех, кто спросил.",
+        "Никого."
+      ],
+      "answer": "Других.",
+      "explanation": "nas и vas — одна форма. Čekamo njih — сравнивают, поэтому полное.",
+      "label": "Мини-диалог"
+    },
+    {
+      "id": "k66e14",
+      "type": "gaps",
+      "title": "было и будет",
+      "rows": [
+        {
+          "text": "Juče ___ ___ vidjela.",
+          "answers": [
+            "sam",
+            "ih"
+          ],
+          "ru": "Вчера я их видела."
+        },
+        {
+          "text": "Sjutra ___ ___ čekati.",
+          "answers": [
+            "ću",
+            "vas"
+          ],
+          "ru": "Завтра я буду вас ждать."
+        },
+        {
+          "text": "Vidio ___ ___ jutros.",
+          "answers": [
+            "nas",
+            "je"
+          ],
+          "ru": "Он видел нас сегодня утром."
+        }
+      ],
+      "decoys": [
+        "njih",
+        "im",
+        "su"
+      ],
+      "explanation": "sam, smo, ću — первыми, потом nas, vas, ih. Но перед je: vidio nas je."
+    },
+    {
+      "id": "k66e15",
+      "type": "choice",
+      "prompt": "Им холодно. — Hladno ___ je.",
+      "options": [
+        "im",
+        "ih",
+        "njih"
+      ],
+      "answer": "im",
+      "explanation": "Холодно — кому? — im. А ih — «их»: vidim ih.",
+      "label": "Повторение"
+    },
+    {
+      "id": "k66e16",
+      "type": "word_bank",
+      "prompt": "Какой красивый цветок! Я смотрю на него каждый день.",
+      "answer": "Kakav lijep cvijet! Gledam ga svaki dan.",
+      "bank": [
+        "dan",
+        "svaki",
+        "ga",
+        "gledam",
+        "cvijet",
+        "lijep",
+        "kakav"
+      ],
+      "explanation": "ga — «его», и о вещи мужского рода: cvijet — gledam ga. По-русски «на него», а здесь без предлога: gledati что."
+    },
+    {
+      "id": "k66e17",
+      "type": "choice",
+      "label": "Новое слово",
+      "prompt": "roditelji",
+      "hint": "roditelji — родители",
+      "options": [
+        "родители",
+        "родственники",
+        "дети"
+      ],
+      "answer": "родители",
+      "explanation": "roditelji — родители, множественное: roditelji su. Кого? — roditelje: čekam roditelje.",
+      "example": "Majka i otac su roditelji. — Мать и отец — это родители."
+    },
+    {
+      "id": "k66e18",
+      "type": "word_bank",
+      "prompt": "Родители ждут нас дома.",
+      "answer": "Roditelji nas čekaju kod kuće.",
+      "bank": [
+        "kuće",
+        "kod",
+        "čekaju",
+        "nas",
+        "roditelji"
+      ],
+      "byEar": true
+    },
+    {
+      "id": "k66e19",
+      "type": "word_bank",
+      "prompt": "Vidim ih svaki dan.",
+      "answer": "Я вижу их каждый день.",
+      "bank": [
+        "день",
+        "каждый",
+        "их",
+        "вижу",
+        "я"
+      ],
+      "also": [
+        "Я их вижу каждый день."
+      ],
+      "explanation": "ih — краткое «их», вторым словом: Vidim ih. Gledam ih."
+    },
+    {
+      "id": "k66e20",
+      "type": "word_bank",
+      "prompt": "Я жду их, а не вас.",
+      "answer": "Čekam njih, a ne vas.",
+      "bank": [
+        "vas",
+        "ne",
+        "a",
+        "njih",
+        "čekam"
+      ],
+      "explanation": "njih — полное «их»: после предлога и когда выделяют. Čekam njih, a ne vas."
+    },
+    {
+      "id": "k66e21",
+      "type": "word_bank",
+      "prompt": "Juče sam ih vidjela na jezeru.",
+      "answer": "Вчера я видела их на озере.",
+      "bank": [
+        "озере",
+        "на",
+        "их",
+        "видела",
+        "я",
+        "вчера"
+      ],
+      "also": [
+        "Вчера я их видела на озере."
+      ],
+      "explanation": "sam, smo, ću — первыми, потом nas, vas, ih. Но перед je: vidio nas je."
+    },
+    {
+      "id": "k66e22",
+      "type": "choice",
+      "prompt": "Друзья опаздывают. Позвони и скажи: «Мы вас ждём!»",
+      "options": [
+        "Čekamo vas!",
+        "Čekamo vam!",
+        "Čekamo vi!"
+      ],
+      "answer": "Čekamo vas!",
+      "explanation": "Ждём — кого? — vas. vam — «вам», vi — «вы».",
+      "label": "Выбери фразу"
+    },
+    {
+      "id": "k66e23",
+      "type": "word_bank",
+      "prompt": "Вчера мы их видели, а они нас не видели.",
+      "answer": "Juče smo ih vidjeli, a oni nas nisu vidjeli.",
+      "bank": [
+        "vidjeli",
+        "nisu",
+        "nas",
+        "oni",
+        "a",
+        "vidjeli",
+        "ih",
+        "smo",
+        "juče"
+      ],
+      "explanation": "smo ih — сначала smo, потом ih. oni nas nisu — nas сразу после первого слова."
+    },
+    {
+      "id": "k66e24",
+      "type": "match",
+      "pairs": [
+        {
+          "ru": "Я их вижу.",
+          "me": "Vidim ih."
+        },
+        {
+          "ru": "Нас ждут.",
+          "me": "Čekaju nas."
+        },
+        {
+          "ru": "Пожалуйста.",
+          "me": "Molim vas."
+        },
+        {
+          "ru": "Какой красивый цветок!",
+          "me": "Kakav lijep cvijet!"
+        }
+      ]
+    },
+    {
+      "id": "k66e25",
+      "type": "speaking",
+      "phrase": "Kakav lijep cvijet! Gledam ga svaki dan.",
+      "translation": "Какой красивый цветок! Я смотрю на него каждый день."
+    },
+    {
+      "id": "k66e26",
+      "type": "speaking",
+      "phrase": "Čekam njih, a ne vas.",
+      "translation": "Я жду их, а не вас."
+    },
+    {
+      "id": "k66e27",
+      "type": "repeat",
+      "phrase": "Juče smo ih vidjeli na jezeru.",
+      "translation": "Вчера мы их видели на озере."
+    }
+  ],
+  "words": [
+    {
+      "me": "cvijet",
+      "ru": "цветок"
+    },
+    {
+      "me": "kakav",
+      "ru": "какой"
+    },
+    {
+      "me": "gledati",
+      "ru": "смотреть"
+    },
+    {
+      "me": "svaki dan",
+      "ru": "каждый день"
+    },
+    {
+      "me": "nas",
+      "ru": "нас"
+    },
+    {
+      "me": "vas",
+      "ru": "вас"
+    },
+    {
+      "me": "ih",
+      "ru": "их"
+    },
+    {
+      "me": "njih",
+      "ru": "их"
+    },
+    {
+      "me": "roditelji",
+      "ru": "родители"
+    }
+  ]
+}

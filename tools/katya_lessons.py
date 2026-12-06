@@ -5242,6 +5242,93 @@ L.append(dict(id='k65', title='Krokodil se zaljubio. Ga i njega, je i nju', sect
     echo('Ptica ga je primijetila tek sada.', 'Птица заметила его только сейчас.'),
 ]))
 
+# --- Урок 66 ---
+# «Кого» во множественном: nas, vas — одна форма на оба случая, ih / njih — пара.
+# Плюс отложенный из 65 цветок: Kakav lijep cvijet! Gledam ga svaki dan.
+GA_CVIJET = ('ga — «его», и о вещи мужского рода: cvijet — gledam ga. По-русски «на него», '
+             'а здесь без предлога: gledati что.')
+NAS = 'nas — «нас». Краткое и полное здесь одно слово: Čekaju nas. Знакомо по kod nas — у нас.'
+VAS = 'vas — «вас», одно слово на оба случая. Знакомо по Molim vas — «прошу вас», то есть «пожалуйста».'
+IH = 'ih — краткое «их», вторым словом: Vidim ih. Gledam ih.'
+NJIH = 'njih — полное «их»: после предлога и когда выделяют. Čekam njih, a ne vas.'
+IH_NJIH = 'Без выделения — ih, вторым словом: Vidim ih. После предлога и когда сравнивают — njih.'
+ENKL = 'sam, smo, ću — первыми, потом nas, vas, ih. Но перед je: vidio nas je.'
+L.append(dict(id='k66', title='Kakav lijep cvijet! Nas, vas, ih', section=S4, words=[
+    ('cvijet', 'цветок'), ('kakav', 'какой'), ('gledati', 'смотреть'), ('svaki dan', 'каждый день'),
+    ('nas', 'нас'), ('vas', 'вас'), ('ih', 'их'), ('njih', 'их'),
+    ('roditelji', 'родители')],
+    ex=[
+    dict(new('cvijet', 'цветок', ['цветок', 'дерево', 'трава']),
+         explanation='cvijet — цветок, мужской род: lijep cvijet.'),
+    dict(new('kakav', 'какой', ['какой', 'который', 'чей']),
+         explanation='kakav — какой. Kakav lijep cvijet! — какой красивый цветок! О женском роде — '
+                     'kakva: Kakva lijepa ptica!'),
+    dict(new('gledati', 'смотреть', ['смотреть', 'видеть', 'слушать'], label='Новый глагол'),
+         explanation='gledati — смотреть: gledam, gledaš, gleda. На что смотрят — без предлога: '
+                     'gledam more — смотрю на море.'),
+    dict(new('svaki dan', 'каждый день', ['каждый день', 'весь день', 'через день'],
+             label='Новое выражение'), explanation='svaki dan — каждый день.'),
+    dict(phrase('Kakav lijep cvijet! Gledam ga svaki dan.',
+                'Какой красивый цветок! Я смотрю на него каждый день.',
+                ['Какой красивый цветок! Я смотрю на него каждый день.',
+                 'Какой красивый цветок! Я вижу его каждое утро.',
+                 'Какое красивое озеро! Я смотрю на него каждый день.']), explanation=GA_CVIJET),
+    pick('Птица? Я вижу её. — Vidim ___.', ['je', 'ju', 'nju'], 'je',
+         explanation='Её — je. ju только рядом с je прошедшего: vidio ju je.', label='Повторение'),
+    dict(new('nas', 'нас', ['нас', 'нам', 'мы']), explanation=NAS),
+    dict(new('vas', 'вас', ['вас', 'вам', 'вы']), explanation=VAS),
+    dict(new('ih', 'их', ['их', 'им', 'они']), explanation=IH),
+    dict(new('njih', 'их', ['их', 'им', 'ими']), explanation=NJIH),
+    dict(pairs(('ih', 'njih'), ('ga', 'njega'), ('je', 'nju'), ('me', 'mene')),
+         explanation='Слева краткие, справа полные. У nas и vas пары нет: форма одна.'),
+    gaps('ih или njih', [
+        ('Vidim ___.', ['ih'], 'Я их вижу.'),
+        ('Čekam ___, a ne vas.', ['njih'], 'Я жду их, а не вас.'),
+        ('Gledam ___ svaki dan.', ['ih'], 'Я смотрю на них каждый день.'),
+        ('Kod ___ je toplo.', ['njih'], 'У них тепло.'),
+    ], ['im', 'njima', 'nas'], IH_NJIH),
+    pick('— Čekate li nas, Jelena?\n— Ne, čekamo njih. Vas smo čekali juče.\n\n'
+         'Кого сегодня ждёт Елена?',
+         ['Других.', 'Тех, кто спросил.', 'Никого.'], 'Других.',
+         explanation='nas и vas — одна форма. Čekamo njih — сравнивают, поэтому полное.',
+         label='Мини-диалог'),
+    gaps('было и будет', [
+        ('Juče ___ ___ vidjela.', ['sam', 'ih'], 'Вчера я их видела.'),
+        ('Sjutra ___ ___ čekati.', ['ću', 'vas'], 'Завтра я буду вас ждать.'),
+        ('Vidio ___ ___ jutros.', ['nas', 'je'], 'Он видел нас сегодня утром.'),
+    ], ['njih', 'im', 'su'], ENKL),
+    pick('Им холодно. — Hladno ___ je.', ['im', 'ih', 'njih'], 'im',
+         explanation='Холодно — кому? — im. А ih — «их»: vidim ih.', label='Повторение'),
+    dict(bank('Какой красивый цветок! Я смотрю на него каждый день.',
+              'Kakav lijep cvijet! Gledam ga svaki dan.',
+              ['dan', 'svaki', 'ga', 'gledam', 'cvijet', 'lijep', 'kakav']), explanation=GA_CVIJET),
+    dict(new('roditelji', 'родители', ['родители', 'родственники', 'дети']),
+         explanation='roditelji — родители, множественное: roditelji su. Кого? — roditelje: '
+                     'čekam roditelje.'),
+    earbank('Roditelji nas čekaju kod kuće.', 'Родители ждут нас дома.',
+            ['kuće', 'kod', 'čekaju', 'nas', 'roditelji']),
+    dict(rubank('Vidim ih svaki dan.', 'Я вижу их каждый день.',
+                ['день', 'каждый', 'их', 'вижу', 'я']),
+         also=['Я их вижу каждый день.'], explanation=IH),
+    dict(bank('Я жду их, а не вас.', 'Čekam njih, a ne vas.', ['vas', 'ne', 'a', 'njih', 'čekam']),
+         explanation=NJIH),
+    dict(rubank('Juče sam ih vidjela na jezeru.', 'Вчера я видела их на озере.',
+                ['озере', 'на', 'их', 'видела', 'я', 'вчера']),
+         also=['Вчера я их видела на озере.'], explanation=ENKL),
+    pick('Друзья опаздывают. Позвони и скажи: «Мы вас ждём!»',
+         ['Čekamo vas!', 'Čekamo vam!', 'Čekamo vi!'], 'Čekamo vas!',
+         explanation='Ждём — кого? — vas. vam — «вам», vi — «вы».', label='Выбери фразу'),
+    dict(bank('Вчера мы их видели, а они нас не видели.',
+              'Juče smo ih vidjeli, a oni nas nisu vidjeli.',
+              ['vidjeli', 'nisu', 'nas', 'oni', 'a', 'vidjeli', 'ih', 'smo', 'juče']),
+         explanation='smo ih — сначала smo, потом ih. oni nas nisu — nas сразу после первого слова.'),
+    pairs(('Я их вижу.', 'Vidim ih.'), ('Нас ждут.', 'Čekaju nas.'),
+          ('Пожалуйста.', 'Molim vas.'), ('Какой красивый цветок!', 'Kakav lijep cvijet!')),
+    say('Kakav lijep cvijet! Gledam ga svaki dan.', 'Какой красивый цветок! Я смотрю на него каждый день.'),
+    say('Čekam njih, a ne vas.', 'Я жду их, а не вас.'),
+    echo('Juče smo ih vidjeli na jezeru.', 'Вчера мы их видели на озере.'),
+]))
+
 # Убраны по жалобам Кати 170, 171 (30.09.2026): вопрос того же слова сразу
 # после «нового слова» повторял его. Номера остальных заданий не сдвигаются —
 # id задания это ключ карточки SRS, и по урокам 1–2 прогресс уже есть.
