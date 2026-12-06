@@ -1,0 +1,412 @@
+{
+  "id": "kt4",
+  "title": "Тест: Раздел 4",
+  "exercises": [
+    {
+      "id": "kt4e01",
+      "type": "choice",
+      "prompt": "Мне нравятся эти очки. — ___ mi se ove naočare.",
+      "options": [
+        "Sviđaju",
+        "Sviđa",
+        "Sviđamo"
+      ],
+      "answer": "Sviđaju",
+      "label": "Вставь слово"
+    },
+    {
+      "id": "kt4e02",
+      "type": "choice",
+      "prompt": "Я буду спать. — Ja ___ spavati.",
+      "options": [
+        "ću",
+        "sam",
+        "ćeš"
+      ],
+      "answer": "ću",
+      "label": "Вставь слово"
+    },
+    {
+      "id": "kt4e03",
+      "type": "choice",
+      "prompt": "Я буду пить кофе. — ___ kafu.",
+      "options": [
+        "Piću",
+        "Pijem",
+        "Piti ću"
+      ],
+      "answer": "Piću",
+      "label": "Выбери форму"
+    },
+    {
+      "id": "kt4e04",
+      "type": "choice",
+      "prompt": "К тебе пришла гостья. Что ты у неё спросишь?",
+      "options": [
+        "Hoćeš li neko piće?",
+        "Šta ću da radim?",
+        "Pada kiša."
+      ],
+      "answer": "Hoćeš li neko piće?",
+      "label": "Что скажешь?"
+    },
+    {
+      "id": "kt4e05",
+      "type": "choice",
+      "prompt": "— Hoćeš li ići sa mnom na kafu?\n— ___, ne pijem kafu.",
+      "options": [
+        "Neću",
+        "Nisam",
+        "Nema"
+      ],
+      "answer": "Neću",
+      "label": "Мини-диалог"
+    },
+    {
+      "id": "kt4e06",
+      "type": "choice",
+      "prompt": "Кошка будет краситься. — Mačka će ___ šminkati.",
+      "options": [
+        "se",
+        "je",
+        "sam"
+      ],
+      "answer": "se",
+      "label": "Вставь слово"
+    },
+    {
+      "id": "kt4e07",
+      "type": "word_bank",
+      "prompt": "Sjutra će biti sunčano.",
+      "answer": "Завтра будет солнечно.",
+      "bank": [
+        "солнечно",
+        "будет",
+        "завтра"
+      ]
+    },
+    {
+      "id": "kt4e08",
+      "type": "match",
+      "pairs": [
+        {
+          "ru": "идёт дождь",
+          "me": "pada kiša"
+        },
+        {
+          "ru": "дует ветер",
+          "me": "duva vjetar"
+        },
+        {
+          "ru": "облачно",
+          "me": "oblačno"
+        },
+        {
+          "ru": "тепло",
+          "me": "toplo"
+        }
+      ]
+    },
+    {
+      "id": "kt4e09",
+      "type": "choice",
+      "prompt": "Я смогу прийти. — ___ doći.",
+      "options": [
+        "Moći ću",
+        "Mogu ću",
+        "Moćiću"
+      ],
+      "answer": "Moći ću",
+      "label": "Выбери форму"
+    },
+    {
+      "id": "kt4e10",
+      "type": "choice",
+      "prompt": "Пойдём на море? — ___ li ići na more?",
+      "options": [
+        "Hoćemo",
+        "Hoću",
+        "Ćemo"
+      ],
+      "answer": "Hoćemo",
+      "label": "Вставь слово"
+    },
+    {
+      "id": "kt4e11",
+      "type": "choice",
+      "prompt": "Завтра не будет идти дождь. — Sjutra ___ padati kiša.",
+      "options": [
+        "neće",
+        "nije",
+        "nema"
+      ],
+      "answer": "neće",
+      "label": "Вставь слово"
+    },
+    {
+      "id": "kt4e12",
+      "type": "choice",
+      "prompt": "Где ты будешь? — Gdje ___ biti?",
+      "options": [
+        "ćeš",
+        "ću",
+        "si"
+      ],
+      "answer": "ćeš",
+      "label": "Вставь слово"
+    },
+    {
+      "id": "kt4e13",
+      "type": "match",
+      "pairs": [
+        {
+          "ru": "понедельник",
+          "me": "ponedjeljak"
+        },
+        {
+          "ru": "вторник",
+          "me": "utorak"
+        },
+        {
+          "ru": "среда",
+          "me": "srijeda"
+        },
+        {
+          "ru": "четверг",
+          "me": "četvrtak"
+        },
+        {
+          "ru": "пятница",
+          "me": "petak"
+        },
+        {
+          "ru": "суббота",
+          "me": "subota"
+        },
+        {
+          "ru": "воскресенье",
+          "me": "nedjelja"
+        }
+      ]
+    },
+    {
+      "id": "kt4e14",
+      "type": "choice",
+      "prompt": "Вчера я спала. — Juče sam ___.",
+      "options": [
+        "spavala",
+        "spavaću",
+        "spavam"
+      ],
+      "answer": "spavala",
+      "label": "Вставь слово"
+    },
+    {
+      "id": "kt4e15",
+      "type": "match",
+      "pairs": [
+        {
+          "ru": "восемь",
+          "me": "osam"
+        },
+        {
+          "ru": "девять",
+          "me": "devet"
+        },
+        {
+          "ru": "десять",
+          "me": "deset"
+        },
+        {
+          "ru": "одиннадцать",
+          "me": "jedanaest"
+        },
+        {
+          "ru": "двенадцать",
+          "me": "dvanaest"
+        }
+      ]
+    },
+    {
+      "id": "kt4e16",
+      "type": "choice",
+      "prompt": "Завтра я буду есть рыбу. — Sjutra ću ___ ribu.",
+      "options": [
+        "jesti",
+        "jedem",
+        "jela"
+      ],
+      "answer": "jesti",
+      "label": "Вставь слово"
+    },
+    {
+      "id": "kt4e17",
+      "type": "choice",
+      "prompt": "Вчера она ходила в город. — Juče je ___ u grad.",
+      "options": [
+        "išla",
+        "išao",
+        "ići"
+      ],
+      "answer": "išla",
+      "label": "Вставь слово"
+    },
+    {
+      "id": "kt4e18",
+      "type": "choice",
+      "prompt": "Вчера мы гуляли на набережной. — Juče smo ___ na šetalištu.",
+      "options": [
+        "šetali",
+        "šetala",
+        "šetaćemo"
+      ],
+      "answer": "šetali",
+      "label": "Вставь слово"
+    },
+    {
+      "id": "kt4e19",
+      "type": "choice",
+      "prompt": "Она сказала «нет». — Ona je ___ ne.",
+      "options": [
+        "rekla",
+        "rekao",
+        "reći"
+      ],
+      "answer": "rekla",
+      "label": "Вставь слово"
+    },
+    {
+      "id": "kt4e20",
+      "type": "word_bank",
+      "prompt": "Что ты сказал?",
+      "answer": "Šta si rekao?",
+      "bank": [
+        "rekao",
+        "si",
+        "šta"
+      ]
+    },
+    {
+      "id": "kt4e21",
+      "type": "choice",
+      "prompt": "Табличка на пляже. Что на ней написано?",
+      "options": [
+        "Ne bacajte smeće!",
+        "Nema struje.",
+        "Bilo nam je lijepo."
+      ],
+      "answer": "Ne bacajte smeće!",
+      "label": "Выбери фразу"
+    },
+    {
+      "id": "kt4e22",
+      "type": "choice",
+      "prompt": "— Kome je hladno?\n— ___",
+      "options": [
+        "Meni.",
+        "Mi.",
+        "Me."
+      ],
+      "answer": "Meni.",
+      "label": "Мини-диалог"
+    },
+    {
+      "id": "kt4e23",
+      "type": "choice",
+      "prompt": "А ей нравится чай. — A ___ se sviđa čaj.",
+      "options": [
+        "njoj",
+        "joj",
+        "nju"
+      ],
+      "answer": "njoj",
+      "label": "Вставь слово"
+    },
+    {
+      "id": "kt4e24",
+      "type": "choice",
+      "prompt": "— Hvala vam puno.\n— Hvala ___!",
+      "options": [
+        "vama",
+        "vam",
+        "vas"
+      ],
+      "answer": "vama",
+      "label": "Мини-диалог"
+    },
+    {
+      "id": "kt4e25",
+      "type": "choice",
+      "prompt": "Я тебя люблю. — Volim ___.",
+      "options": [
+        "te",
+        "tebi",
+        "ti"
+      ],
+      "answer": "te",
+      "label": "Вставь слово"
+    },
+    {
+      "id": "kt4e26",
+      "type": "choice",
+      "prompt": "— Koga čekaš?\n— ___",
+      "options": [
+        "Tebe.",
+        "Te.",
+        "Tebi."
+      ],
+      "answer": "Tebe.",
+      "label": "Мини-диалог"
+    },
+    {
+      "id": "kt4e27",
+      "type": "choice",
+      "prompt": "Он увидел её сегодня утром. — Vidio ___ je jutros.",
+      "options": [
+        "ju",
+        "je",
+        "nju"
+      ],
+      "answer": "ju",
+      "label": "Вставь слово"
+    },
+    {
+      "id": "kt4e28",
+      "type": "choice",
+      "prompt": "Какой красивый цветок! Я смотрю на него каждый день. — Gledam ___ svaki dan.",
+      "options": [
+        "ga",
+        "njega",
+        "mu"
+      ],
+      "answer": "ga",
+      "label": "Вставь слово"
+    },
+    {
+      "id": "kt4e29",
+      "type": "choice",
+      "prompt": "Я жду их, а не вас. — Čekam ___, a ne vas.",
+      "options": [
+        "njih",
+        "ih",
+        "im"
+      ],
+      "answer": "njih",
+      "label": "Вставь слово"
+    },
+    {
+      "id": "kt4e30",
+      "type": "word_bank",
+      "prompt": "Родители ждут нас дома.",
+      "answer": "Roditelji nas čekaju kod kuće.",
+      "bank": [
+        "kuće",
+        "kod",
+        "čekaju",
+        "nas",
+        "roditelji"
+      ]
+    }
+  ],
+  "words": []
+}
