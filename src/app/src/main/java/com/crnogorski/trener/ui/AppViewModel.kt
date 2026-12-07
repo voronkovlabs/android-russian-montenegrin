@@ -1045,6 +1045,12 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
      * этого не запрещает, а Compose сам перерисуется на своём.
      */
     fun refreshHome() {
+        // Сборка идёт секунды, и две могут перекрыться. Публикует только
+        // последняя начатая: иначе медленная холодная сборка со старым
+        // оглавлением затирала экран, только что собранный под пришедший
+        // пакет уроков, — «Новые уроки: …» всплывало, а уроков не было
+        // (Катя, 07.12.2026, пакет 9: экран 9 с, пакет 3 с).
+        val run = homeRun.incrementAndGet()
         viewModelScope.launch {
           Trace.span("главный экран целиком") {
            withContext(Dispatchers.Default) {
@@ -1087,8 +1093,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
                 val storyDone = Trace.span("база: прогресс историй") { dao.storyProgress() }
                     .associateBy { it.storyId to it.mode }
                 val storyRefs = repo.stories().stories
-                homeDay = LocalDate.now().toString()
-                _home.value = HomeState(
+                val state = HomeState(
                     tab = tab,
                     expandedGroups = expanded,
                     groups = groups,
@@ -1120,7 +1125,13 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
                     daily = Trace.span("сборка ежедневного задания") { buildDaily() },
                     loading = false
                 )
+                // Проверка у самой публикации, а не раньше: ежедневное задание
+                // собирается внутри HomeState, и это самая долгая часть.
+                if (run != homeRun.get()) return@withContext
+                homeDay = LocalDate.now().toString()
+                _home.value = state
             } catch (e: Exception) {
+                if (run != homeRun.get()) return@withContext
                 _home.value = HomeState(loading = false, error = e.message ?: "Не удалось прочитать уроки")
             }
            }
@@ -2002,6 +2013,9 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
             }
         }
     }
+
+    /** Номер последней начатой сборки главного экрана — см. [refreshHome]. */
+    private val homeRun = java.util.concurrent.atomic.AtomicInteger()
 
     /** Уроки до прихода пакета — чтобы сказать, какие появились. */
     private var lessonsBefore: List<String> = emptyList()
