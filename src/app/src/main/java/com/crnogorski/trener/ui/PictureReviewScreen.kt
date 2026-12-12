@@ -166,7 +166,7 @@ private fun androidx.compose.foundation.layout.ColumnScope.Review(list: List<Pic
         val mark = marks[pic.lemma]
         val bitmap = remember(pic.lemma) {
             runCatching {
-                context.assets.open("pictures/${pic.lemma}.webp").use { BitmapFactory.decodeStream(it) }
+                context.assets.open("${PictureReview.DIR}/${pic.lemma}.webp").use { BitmapFactory.decodeStream(it) }
                     ?.asImageBitmap()
             }.getOrNull()
         }

@@ -34,26 +34,34 @@ data class PictureMark(
 object PictureReview {
     /**
      * Круг оценки (4.37). Первый шёл по всем 176 картинкам, второй — только по
-     * переделанным после него, третий (4.38) — по всем нарисованным после них, четвёртый (4.40) — по переделкам третьего и глаголам. У круга свой файл: вердикты первого («отвергнуто»)
+     * переделанным после него, третий (4.38) — по всем нарисованным после них, четвёртый (4.40) — по переделкам третьего и глаголам, пятый (4.65) — по
+     * кандидатам ко всему остальному словарю, 3649 слов. У круга свой файл: вердикты первого («отвергнуто»)
      * относятся к старым картинкам и на новые переносить их нельзя.
      */
-    private const val ROUND = 4
+    private const val ROUND = 5
+
+    /**
+     * Папка кандидатов круга (4.65). Не `pictures/`: оттуда [WordPicture] берёт
+     * картинки в занятия, и непроверенный кандидат попал бы к ученику раньше,
+     * чем его посмотрели.
+     */
+    const val DIR = "review"
     private const val FILE = "picture-review-$ROUND.json"
     private val STAMP: DateTimeFormatter = DateTimeFormatter.ofPattern("yyyy-MM-dd_HHmm")
 
     private fun file(context: Context) = File(context.filesDir, FILE)
 
     /**
-     * Леммы круга: из `assets/pictures/round.txt` (по строке), а нет его — все
+     * Леммы круга: из `assets/review/round.txt` (по строке), а нет его — все
      * картинки папки. Файл кладётся вместе с переделанными картинками, так что
      * экран показывает ровно то, что надо пересмотреть.
      */
     fun lemmas(context: Context): List<String> {
         val listed = runCatching {
-            context.assets.open("pictures/round.txt").bufferedReader().readLines()
+            context.assets.open("$DIR/round.txt").bufferedReader().readLines()
                 .map { it.trim() }.filter { it.isNotEmpty() }
         }.getOrNull()
-        return listed ?: context.assets.list("pictures").orEmpty()
+        return listed ?: context.assets.list(DIR).orEmpty()
             .filter { it.endsWith(".webp") }
             .map { it.removeSuffix(".webp") }
     }
