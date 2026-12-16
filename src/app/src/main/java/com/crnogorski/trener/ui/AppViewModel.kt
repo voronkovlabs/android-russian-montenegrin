@@ -973,6 +973,13 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
      */
     private var updateCheckedAt = 0L
 
+    /**
+     * Номер последней начатой сборки главного экрана — см. [refreshHome].
+     * Объявлено до `init`: `init` зовёт `refreshHome`, и объявленное ниже было
+     * бы ещё `null` — так падал запуск 0.56.
+     */
+    private val homeRun = java.util.concurrent.atomic.AtomicInteger()
+
     init {
         // Список нарисованных картинок — до первой сборки заданий, иначе первые
         // карточки за запуск вышли бы с эмодзи. Это assets.list и маленький
@@ -2013,9 +2020,6 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
             }
         }
     }
-
-    /** Номер последней начатой сборки главного экрана — см. [refreshHome]. */
-    private val homeRun = java.util.concurrent.atomic.AtomicInteger()
 
     /** Уроки до прихода пакета — чтобы сказать, какие появились. */
     private var lessonsBefore: List<String> = emptyList()
