@@ -14,6 +14,7 @@
     python_embeded/python.exe research/tools/picture_pipeline.py stop     # остановить, отдать видеопамять
     python_embeded/python.exe research/tools/picture_pipeline.py status   # прогресс одной строкой
     python_embeded/python.exe research/tools/picture_pipeline.py free     # только выгрузить ComfyUI
+    python_embeded/python.exe research/tools/picture_pipeline.py redo     # переделка: 4 на слово и оценка
 
 **Остановка и продолжение.** Состояние (`cand/state.json`) пишется атомарно
 после каждой картинки и каждого батча оценки. `stop` кладёт `cand/PAUSE`:
@@ -38,14 +39,17 @@ sys.path.insert(0, os.path.dirname(__file__))
 import siglip_score as S  # noqa: E402
 
 COMFY_OUT = r"C:\Users\svoro\projects\ComfyUI_windows_portable\ComfyUI\output"
-WORK = os.path.join(COMFY_OUT, "crnogorski", "cand")
+# Переделка отвергнутого идёт тем же кодом, но в своей папке и со своими
+# промптами: `KARTINKI_WORK=cand-redo KARTINKI_PROMPTS=…redo.json … redo`.
+WORK = os.path.join(COMFY_OUT, "crnogorski", os.environ.get("KARTINKI_WORK", "cand"))
 STATE = os.path.join(WORK, "state.json")
-PROMPTS = os.path.join(S.ROOT, "research", "data", "kartinki-prompty-novye.json")
+PROMPTS = os.environ.get("KARTINKI_PROMPTS") or os.path.join(S.ROOT, "research", "data", "kartinki-prompty-novye.json")
 
 STYLE = ("Cute 3D clay style icon of {subject}, soft rounded shapes, smooth matte plasticine, "
          "gentle studio lighting, centered, isolated on a plain solid {bg} background, no text")
 EXTRA = 6   # сколько догенерировать не прошедшим
 KEEP = 4    # сколько показать владельцу
+REDO = 4    # сколько рисовать каждому слову при переделке (`redo`)
 
 # Прошла картинка, если своё слово в первых RANK по средней вероятности двух тем
 # или эта вероятность не ниже P. Числа — из калибровки (kalibrovka/pravila.tsv).
@@ -72,7 +76,7 @@ def prompts():
     последняя строка пропускается и подхватится следующим запуском фазы.
     """
     pr = S.read_json(PROMPTS, {})
-    if os.path.isdir(PARTS):
+    if os.path.isdir(PARTS) and "KARTINKI_PROMPTS" not in os.environ:
         for name in sorted(os.listdir(PARTS)):
             for line in open(os.path.join(PARTS, name), encoding="utf-8"):
                 try:
@@ -262,6 +266,10 @@ def want1(lemma, w):
     return 1
 
 
+def want4(lemma, w):
+    return REDO
+
+
 def want7(lemma, w):
     return 1 if (not w["seeds"] or str(w["seeds"][0]) not in w["scores"] or first_passed(w)) else 1 + EXTRA
 
@@ -300,9 +308,14 @@ def main():
     if os.path.exists(pause):
         os.remove(pause)
     steps = {"gen1": lambda: gen_phase("gen1", want1), "score": score_phase,
-             "gen6": lambda: gen_phase("gen6", want7), "pick": pick_phase}
+             "gen6": lambda: gen_phase("gen6", want7), "pick": pick_phase,
+             "gen4": lambda: gen_phase("gen4", want4)}
     if cmd in steps:
         steps[cmd]()
+    elif cmd == "redo":           # переделка: сразу четыре на слово, без порога
+        for name in ("gen4", "score"):
+            if not steps[name]():
+                return
     elif cmd in ("run", "resume"):
         for name in ("gen1", "score", "gen6", "score", "pick"):
             if not steps[name]():
