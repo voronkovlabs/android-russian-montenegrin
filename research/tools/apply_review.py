@@ -9,6 +9,11 @@
   с комментарием — это вход для переписки промптов.
 
     python research/tools/apply_review.py <picture-review-5.json> [круг]
+
+Круг 6 — переделка отвергнутого в пятом (папка `cand-redo`, промпты
+`kartinki-prompty-redo.json`). Часть его картинок уже стоит в `pictures/` по
+выбору Claude (`"checked": "claude"`); отвергнутая владельцем такая картинка
+из словаря убирается — непроверенной человеком она остаться не должна.
 """
 import json
 import os
@@ -18,7 +23,9 @@ import sys
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 ASSETS = os.path.join(ROOT, "src", "app", "src", "main", "assets")
 DATA = os.path.join(ROOT, "research", "data")
-STATE = r"C:\Users\svoro\projects\ComfyUI_windows_portable\ComfyUI\output\crnogorski\cand\state.json"
+OUT = r"C:\Users\svoro\projects\ComfyUI_windows_portable\ComfyUI\output\crnogorski"
+# круг → (папка кандидатов, файл промптов с subject); по умолчанию — круг 5
+SRC = {"6": ("cand-redo", "kartinki-prompty-redo.json")}
 
 
 def main():
@@ -28,8 +35,9 @@ def main():
     for line in open(os.path.join(DATA, f"kartinki-krug{rnd}.tsv"), encoding="utf-8").read().splitlines()[1:]:
         lemma, seed, *_ = line.split("\t")
         seeds[lemma] = seed
-    novye = json.load(open(os.path.join(DATA, "kartinki-prompty-novye.json"), encoding="utf-8"))
-    state = json.load(open(STATE, encoding="utf-8"))["words"]
+    work, subj = SRC.get(rnd, ("cand", "kartinki-prompty-novye.json"))
+    novye = json.load(open(os.path.join(DATA, subj), encoding="utf-8"))
+    state = json.load(open(os.path.join(OUT, work, "state.json"), encoding="utf-8"))["words"]
     pp = os.path.join(DATA, "kartinki-prompty.json")
     prompty = json.load(open(pp, encoding="utf-8"))
 
@@ -42,13 +50,16 @@ def main():
             prompty[lemma] = {
                 "prompt": state.get(lemma, {}).get("prompt", ""),
                 "subject": novye.get(lemma, {}).get("subject", ""),
-                "file": f"cand/{lemma}/{seeds.get(lemma, '')}.webp",
+                "file": f"{work}/{lemma}/{seeds.get(lemma, '')}.webp",
                 "round": int(rnd),
             }
             if it["comment"].strip():
                 prompty[lemma]["comment"] = it["comment"].strip()
             acc += 1
         elif verdict == "reject":
+            if prompty.get(lemma, {}).get("checked") == "claude":
+                os.remove(os.path.join(ASSETS, "pictures", lemma + ".webp"))
+                del prompty[lemma]
             rej.append((lemma, novye.get(lemma, {}).get("subject", ""), it["comment"].strip().replace("\n", " ")))
 
     with open(pp, "w", encoding="utf-8", newline="\n") as fh:
