@@ -1,0 +1,6272 @@
+[
+ {
+  "lemma": "admiral",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/admiral.webp",
+  "mark": "accept",
+  "class": 0
+ },
+ {
+  "lemma": "adut",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/adut.webp",
+  "mark": "accept",
+  "class": 1
+ },
+ {
+  "lemma": "aerobik",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/aerobik.webp",
+  "mark": "accept",
+  "class": 2
+ },
+ {
+  "lemma": "aerodrom",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/aerodrom.webp",
+  "mark": "accept",
+  "class": 3
+ },
+ {
+  "lemma": "ajkula",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/ajkula.webp",
+  "mark": "accept",
+  "class": 4
+ },
+ {
+  "lemma": "akumulator",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/akumulator.webp",
+  "mark": "accept",
+  "class": 5
+ },
+ {
+  "lemma": "alarm",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/alarm.webp",
+  "mark": "accept",
+  "class": 6
+ },
+ {
+  "lemma": "albatros",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/albatros.webp",
+  "mark": "accept",
+  "class": 7
+ },
+ {
+  "lemma": "album",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/album.webp",
+  "mark": "accept",
+  "class": 8
+ },
+ {
+  "lemma": "alga",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/alga.webp",
+  "mark": "accept",
+  "class": 9
+ },
+ {
+  "lemma": "alhemičar",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/alhemičar.webp",
+  "mark": "accept",
+  "class": 10
+ },
+ {
+  "lemma": "aligator",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/aligator.webp",
+  "mark": "accept",
+  "class": 11
+ },
+ {
+  "lemma": "alva",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/alva.webp",
+  "mark": "accept",
+  "class": 12
+ },
+ {
+  "lemma": "ananas",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/ananas.webp",
+  "mark": "accept",
+  "class": 13
+ },
+ {
+  "lemma": "antena",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/antena.webp",
+  "mark": "accept",
+  "class": 14
+ },
+ {
+  "lemma": "antilopa",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/antilopa.webp",
+  "mark": "accept",
+  "class": 15
+ },
+ {
+  "lemma": "anđeo",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/anđeo.webp",
+  "mark": "accept",
+  "class": 16
+ },
+ {
+  "lemma": "apoteka",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/apoteka.webp",
+  "mark": "accept",
+  "class": 17
+ },
+ {
+  "lemma": "apotekar",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/apotekar.webp",
+  "mark": "accept",
+  "class": 18
+ },
+ {
+  "lemma": "apsorbovati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/apsorbovati.webp",
+  "mark": "accept",
+  "class": 19
+ },
+ {
+  "lemma": "ara",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/ara.webp",
+  "mark": "accept",
+  "class": 20
+ },
+ {
+  "lemma": "arena",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/arena.webp",
+  "mark": "accept",
+  "class": 21
+ },
+ {
+  "lemma": "arhitekt",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/arhitekt.webp",
+  "mark": "accept",
+  "class": 22
+ },
+ {
+  "lemma": "arhitekta",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/arhitekta.webp",
+  "mark": "accept",
+  "class": 22
+ },
+ {
+  "lemma": "asteroid",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/asteroid.webp",
+  "mark": "accept",
+  "class": 23
+ },
+ {
+  "lemma": "atom",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/atom.webp",
+  "mark": "accept",
+  "class": 24
+ },
+ {
+  "lemma": "auto",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/auto.webp",
+  "mark": "accept",
+  "class": 25
+ },
+ {
+  "lemma": "autobus",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/autobus.webp",
+  "mark": "accept",
+  "class": 26
+ },
+ {
+  "lemma": "automobil",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/automobil.webp",
+  "mark": "accept",
+  "class": 25
+ },
+ {
+  "lemma": "avion",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/avion.webp",
+  "mark": "accept",
+  "class": 27
+ },
+ {
+  "lemma": "avokado",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/avokado.webp",
+  "mark": "accept",
+  "class": 28
+ },
+ {
+  "lemma": "baba",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/baba.webp",
+  "mark": "accept",
+  "class": 29
+ },
+ {
+  "lemma": "babica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/babica.webp",
+  "mark": "accept",
+  "class": 30
+ },
+ {
+  "lemma": "bacati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/bacati.webp",
+  "mark": "accept",
+  "class": 31
+ },
+ {
+  "lemma": "baka",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/baka.webp",
+  "mark": "accept",
+  "class": 29
+ },
+ {
+  "lemma": "bakalar",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/bakalar.webp",
+  "mark": "accept",
+  "class": 32
+ },
+ {
+  "lemma": "baklja",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/baklja.webp",
+  "mark": "accept",
+  "class": 33
+ },
+ {
+  "lemma": "balerina",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/balerina.webp",
+  "mark": "accept",
+  "class": 34
+ },
+ {
+  "lemma": "balet",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/balet.webp",
+  "mark": "accept",
+  "class": 35
+ },
+ {
+  "lemma": "balkon",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/balkon.webp",
+  "mark": "accept",
+  "class": 36
+ },
+ {
+  "lemma": "balon",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/balon.webp",
+  "mark": "accept",
+  "class": 37
+ },
+ {
+  "lemma": "bambus",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/bambus.webp",
+  "mark": "accept",
+  "class": 38
+ },
+ {
+  "lemma": "banana",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/banana.webp",
+  "mark": "accept",
+  "class": 39
+ },
+ {
+  "lemma": "bankar",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/bankar.webp",
+  "mark": "accept",
+  "class": 40
+ },
+ {
+  "lemma": "barka",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/barka.webp",
+  "mark": "accept",
+  "class": 41
+ },
+ {
+  "lemma": "barmen",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/barmen.webp",
+  "mark": "accept",
+  "class": 42
+ },
+ {
+  "lemma": "baterija",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/baterija.webp",
+  "mark": "accept",
+  "class": 43
+ },
+ {
+  "lemma": "bašta",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/bašta.webp",
+  "mark": "accept",
+  "class": 44
+ },
+ {
+  "lemma": "beba",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/beba.webp",
+  "mark": "accept",
+  "class": 45
+ },
+ {
+  "lemma": "bedro",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/bedro.webp",
+  "mark": "accept",
+  "class": 46
+ },
+ {
+  "lemma": "bejzbol",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/bejzbol.webp",
+  "mark": "accept",
+  "class": 47
+ },
+ {
+  "lemma": "biblija",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/biblija.webp",
+  "mark": "accept",
+  "class": 48
+ },
+ {
+  "lemma": "biblioteka",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/biblioteka.webp",
+  "mark": "accept",
+  "class": 49
+ },
+ {
+  "lemma": "bibliotekar",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/bibliotekar.webp",
+  "mark": "accept",
+  "class": 50
+ },
+ {
+  "lemma": "bicikl",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/bicikl.webp",
+  "mark": "accept",
+  "class": 51
+ },
+ {
+  "lemma": "biciklist",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/biciklist.webp",
+  "mark": "accept",
+  "class": 52
+ },
+ {
+  "lemma": "biftek",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/biftek.webp",
+  "mark": "accept",
+  "class": 53
+ },
+ {
+  "lemma": "bik",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/bik.webp",
+  "mark": "accept",
+  "class": 54
+ },
+ {
+  "lemma": "bikini",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/bikini.webp",
+  "mark": "accept",
+  "class": 55
+ },
+ {
+  "lemma": "bilijar",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/bilijar.webp",
+  "mark": "accept",
+  "class": 56
+ },
+ {
+  "lemma": "biljka",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/biljka.webp",
+  "mark": "accept",
+  "class": 57
+ },
+ {
+  "lemma": "biolog",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/biolog.webp",
+  "mark": "accept",
+  "class": 58
+ },
+ {
+  "lemma": "bioskop",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/bioskop.webp",
+  "mark": "accept",
+  "class": 59
+ },
+ {
+  "lemma": "biser",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/biser.webp",
+  "mark": "accept",
+  "class": 60
+ },
+ {
+  "lemma": "biskup",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/biskup.webp",
+  "mark": "accept",
+  "class": 61
+ },
+ {
+  "lemma": "blagajnik",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/blagajnik.webp",
+  "mark": "accept",
+  "class": 62
+ },
+ {
+  "lemma": "blizanac",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/blizanac.webp",
+  "mark": "accept",
+  "class": 63
+ },
+ {
+  "lemma": "bluza",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/bluza.webp",
+  "mark": "accept",
+  "class": 64
+ },
+ {
+  "lemma": "bobica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/bobica.webp",
+  "mark": "accept",
+  "class": 65
+ },
+ {
+  "lemma": "boca",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/boca.webp",
+  "mark": "accept",
+  "class": 66
+ },
+ {
+  "lemma": "bodež",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/bodež.webp",
+  "mark": "accept",
+  "class": 67
+ },
+ {
+  "lemma": "bodlja",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/bodlja.webp",
+  "mark": "accept",
+  "class": 68
+ },
+ {
+  "lemma": "bojler",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/bojler.webp",
+  "mark": "accept",
+  "class": 69
+ },
+ {
+  "lemma": "bokal",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/bokal.webp",
+  "mark": "accept",
+  "class": 70
+ },
+ {
+  "lemma": "bokser",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/bokser.webp",
+  "mark": "accept",
+  "class": 71
+ },
+ {
+  "lemma": "bolnica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/bolnica.webp",
+  "mark": "accept",
+  "class": 72
+ },
+ {
+  "lemma": "bolničarka",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/bolničarka.webp",
+  "mark": "accept",
+  "class": 73
+ },
+ {
+  "lemma": "bombona",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/bombona.webp",
+  "mark": "accept",
+  "class": 74
+ },
+ {
+  "lemma": "borovnica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/borovnica.webp",
+  "mark": "accept",
+  "class": 75
+ },
+ {
+  "lemma": "brada",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/brada.webp",
+  "mark": "accept",
+  "class": 76
+ },
+ {
+  "lemma": "brat",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/brat.webp",
+  "mark": "accept",
+  "class": 77
+ },
+ {
+  "lemma": "brašno",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/brašno.webp",
+  "mark": "accept",
+  "class": 78
+ },
+ {
+  "lemma": "brdo",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/brdo.webp",
+  "mark": "accept",
+  "class": 79
+ },
+ {
+  "lemma": "breskva",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/breskva.webp",
+  "mark": "accept",
+  "class": 80
+ },
+ {
+  "lemma": "brijati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/brijati.webp",
+  "mark": "accept",
+  "class": 81
+ },
+ {
+  "lemma": "brisati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/brisati.webp",
+  "mark": "accept",
+  "class": 82
+ },
+ {
+  "lemma": "brk",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/brk.webp",
+  "mark": "accept",
+  "class": 83
+ },
+ {
+  "lemma": "brod",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/brod.webp",
+  "mark": "accept",
+  "class": 84
+ },
+ {
+  "lemma": "brodić",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/brodić.webp",
+  "mark": "accept",
+  "class": 85
+ },
+ {
+  "lemma": "brojati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/brojati.webp",
+  "mark": "accept",
+  "class": 86
+ },
+ {
+  "lemma": "broš",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/broš.webp",
+  "mark": "accept",
+  "class": 87
+ },
+ {
+  "lemma": "bubanj",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/bubanj.webp",
+  "mark": "accept",
+  "class": 88
+ },
+ {
+  "lemma": "bubašvaba",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/bubašvaba.webp",
+  "mark": "accept",
+  "class": 89
+ },
+ {
+  "lemma": "bubnjar",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/bubnjar.webp",
+  "mark": "accept",
+  "class": 90
+ },
+ {
+  "lemma": "bubreg",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/bubreg.webp",
+  "mark": "accept",
+  "class": 91
+ },
+ {
+  "lemma": "budilnik",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/budilnik.webp",
+  "mark": "accept",
+  "class": 92
+ },
+ {
+  "lemma": "buldog",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/buldog.webp",
+  "mark": "accept",
+  "class": 93
+ },
+ {
+  "lemma": "bunar",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/bunar.webp",
+  "mark": "accept",
+  "class": 94
+ },
+ {
+  "lemma": "bunda",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/bunda.webp",
+  "mark": "accept",
+  "class": 95
+ },
+ {
+  "lemma": "bundeva",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/bundeva.webp",
+  "mark": "accept",
+  "class": 96
+ },
+ {
+  "lemma": "bura",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/bura.webp",
+  "mark": "accept",
+  "class": 97
+ },
+ {
+  "lemma": "burger",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/burger.webp",
+  "mark": "accept",
+  "class": 98
+ },
+ {
+  "lemma": "buva",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/buva.webp",
+  "mark": "accept",
+  "class": 99
+ },
+ {
+  "lemma": "bušilica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/bušilica.webp",
+  "mark": "accept",
+  "class": 100
+ },
+ {
+  "lemma": "carica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/carica.webp",
+  "mark": "accept",
+  "class": 101
+ },
+ {
+  "lemma": "celer",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/celer.webp",
+  "mark": "accept",
+  "class": 102
+ },
+ {
+  "lemma": "cesta",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/cesta.webp",
+  "mark": "accept",
+  "class": 103
+ },
+ {
+  "lemma": "cigla",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/cigla.webp",
+  "mark": "accept",
+  "class": 104
+ },
+ {
+  "lemma": "cimet",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/cimet.webp",
+  "mark": "accept",
+  "class": 105
+ },
+ {
+  "lemma": "cirkus",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/cirkus.webp",
+  "mark": "accept",
+  "class": 106
+ },
+ {
+  "lemma": "crevo",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/crevo.webp",
+  "mark": "accept",
+  "class": 107
+ },
+ {
+  "lemma": "crkva",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/crkva.webp",
+  "mark": "accept",
+  "class": 108
+ },
+ {
+  "lemma": "crv",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/crv.webp",
+  "mark": "accept",
+  "class": 109
+ },
+ {
+  "lemma": "cunami",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/cunami.webp",
+  "mark": "accept",
+  "class": 110
+ },
+ {
+  "lemma": "cvijet",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/cvijet.webp",
+  "mark": "accept",
+  "class": 111
+ },
+ {
+  "lemma": "cvrčak",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/cvrčak.webp",
+  "mark": "accept",
+  "class": 112
+ },
+ {
+  "lemma": "dabar",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/dabar.webp",
+  "mark": "accept",
+  "class": 113
+ },
+ {
+  "lemma": "dadilja",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/dadilja.webp",
+  "mark": "accept",
+  "class": 114
+ },
+ {
+  "lemma": "dati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/dati.webp",
+  "mark": "accept",
+  "class": 115
+ },
+ {
+  "lemma": "deda",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/deda.webp",
+  "mark": "accept",
+  "class": 116
+ },
+ {
+  "lemma": "dekan",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/dekan.webp",
+  "mark": "accept",
+  "class": 117
+ },
+ {
+  "lemma": "delfin",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/delfin.webp",
+  "mark": "accept",
+  "class": 118
+ },
+ {
+  "lemma": "deliti",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/deliti.webp",
+  "mark": "accept",
+  "class": 119
+ },
+ {
+  "lemma": "desnica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/desnica.webp",
+  "mark": "accept",
+  "class": 120
+ },
+ {
+  "lemma": "devojka",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/devojka.webp",
+  "mark": "accept",
+  "class": 121
+ },
+ {
+  "lemma": "dečak",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/dečak.webp",
+  "mark": "accept",
+  "class": 122
+ },
+ {
+  "lemma": "dijamant",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/dijamant.webp",
+  "mark": "accept",
+  "class": 123
+ },
+ {
+  "lemma": "dim",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/dim.webp",
+  "mark": "accept",
+  "class": 124
+ },
+ {
+  "lemma": "dinamit",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/dinamit.webp",
+  "mark": "accept",
+  "class": 125
+ },
+ {
+  "lemma": "dinja",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/dinja.webp",
+  "mark": "accept",
+  "class": 126
+ },
+ {
+  "lemma": "dinosaurus",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/dinosaurus.webp",
+  "mark": "accept",
+  "class": 127
+ },
+ {
+  "lemma": "diplomat",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/diplomat.webp",
+  "mark": "accept",
+  "class": 128
+ },
+ {
+  "lemma": "dirigent",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/dirigent.webp",
+  "mark": "accept",
+  "class": 129
+ },
+ {
+  "lemma": "disati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/disati.webp",
+  "mark": "accept",
+  "class": 130
+ },
+ {
+  "lemma": "dizalo",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/dizalo.webp",
+  "mark": "accept",
+  "class": 131
+ },
+ {
+  "lemma": "dizati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/dizati.webp",
+  "mark": "accept",
+  "class": 132
+ },
+ {
+  "lemma": "dlan",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/dlan.webp",
+  "mark": "accept",
+  "class": 133
+ },
+ {
+  "lemma": "dodati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/dodati.webp",
+  "mark": "accept",
+  "class": 134
+ },
+ {
+  "lemma": "dodirivati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/dodirivati.webp",
+  "mark": "accept",
+  "class": 135
+ },
+ {
+  "lemma": "dolina",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/dolina.webp",
+  "mark": "accept",
+  "class": 136
+ },
+ {
+  "lemma": "domaćica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/domaćica.webp",
+  "mark": "accept",
+  "class": 137
+ },
+ {
+  "lemma": "dopisnik",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/dopisnik.webp",
+  "mark": "accept",
+  "class": 138
+ },
+ {
+  "lemma": "doručak",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/doručak.webp",
+  "mark": "accept",
+  "class": 139
+ },
+ {
+  "lemma": "doručkovati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/doručkovati.webp",
+  "mark": "accept",
+  "class": 140
+ },
+ {
+  "lemma": "dostavljati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/dostavljati.webp",
+  "mark": "accept",
+  "class": 141
+ },
+ {
+  "lemma": "dostavljač",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/dostavljač.webp",
+  "mark": "accept",
+  "class": 142
+ },
+ {
+  "lemma": "dragulj",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/dragulj.webp",
+  "mark": "accept",
+  "class": 143
+ },
+ {
+  "lemma": "drvo",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/drvo.webp",
+  "mark": "accept",
+  "class": 144
+ },
+ {
+  "lemma": "drvoseča",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/drvoseča.webp",
+  "mark": "accept",
+  "class": 145
+ },
+ {
+  "lemma": "držati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/držati.webp",
+  "mark": "accept",
+  "class": 146
+ },
+ {
+  "lemma": "dugme",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/dugme.webp",
+  "mark": "accept",
+  "class": 147
+ },
+ {
+  "lemma": "dvogled",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/dvogled.webp",
+  "mark": "accept",
+  "class": 148
+ },
+ {
+  "lemma": "džamija",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/džamija.webp",
+  "mark": "accept",
+  "class": 149
+ },
+ {
+  "lemma": "džep",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/džep.webp",
+  "mark": "accept",
+  "class": 150
+ },
+ {
+  "lemma": "džungla",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/džungla.webp",
+  "mark": "accept",
+  "class": 151
+ },
+ {
+  "lemma": "ekran",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/ekran.webp",
+  "mark": "accept",
+  "class": 152
+ },
+ {
+  "lemma": "ekvator",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/ekvator.webp",
+  "mark": "accept",
+  "class": 153
+ },
+ {
+  "lemma": "elektrana",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/elektrana.webp",
+  "mark": "accept",
+  "class": 154
+ },
+ {
+  "lemma": "enciklopedija",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/enciklopedija.webp",
+  "mark": "accept",
+  "class": 155
+ },
+ {
+  "lemma": "fabrika",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/fabrika.webp",
+  "mark": "accept",
+  "class": 156
+ },
+ {
+  "lemma": "farba",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/farba.webp",
+  "mark": "accept",
+  "class": 157
+ },
+ {
+  "lemma": "fasada",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/fasada.webp",
+  "mark": "accept",
+  "class": 158
+ },
+ {
+  "lemma": "film",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/film.webp",
+  "mark": "accept",
+  "class": 159
+ },
+ {
+  "lemma": "fioka",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/fioka.webp",
+  "mark": "accept",
+  "class": 160
+ },
+ {
+  "lemma": "flamingo",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/flamingo.webp",
+  "mark": "accept",
+  "class": 161
+ },
+ {
+  "lemma": "flauta",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/flauta.webp",
+  "mark": "accept",
+  "class": 162
+ },
+ {
+  "lemma": "foka",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/foka.webp",
+  "mark": "accept",
+  "class": 163
+ },
+ {
+  "lemma": "fontana",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/fontana.webp",
+  "mark": "accept",
+  "class": 164
+ },
+ {
+  "lemma": "fotelja",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/fotelja.webp",
+  "mark": "accept",
+  "class": 165
+ },
+ {
+  "lemma": "fotograf",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/fotograf.webp",
+  "mark": "accept",
+  "class": 166
+ },
+ {
+  "lemma": "fotografija",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/fotografija.webp",
+  "mark": "accept",
+  "class": 167
+ },
+ {
+  "lemma": "fotografisati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/fotografisati.webp",
+  "mark": "accept",
+  "class": 168
+ },
+ {
+  "lemma": "frizura",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/frizura.webp",
+  "mark": "accept",
+  "class": 169
+ },
+ {
+  "lemma": "frižider",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/frižider.webp",
+  "mark": "accept",
+  "class": 170
+ },
+ {
+  "lemma": "fudbal",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/fudbal.webp",
+  "mark": "accept",
+  "class": 171
+ },
+ {
+  "lemma": "fudbaler",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/fudbaler.webp",
+  "mark": "accept",
+  "class": 172
+ },
+ {
+  "lemma": "galaksija",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/galaksija.webp",
+  "mark": "accept",
+  "class": 173
+ },
+ {
+  "lemma": "galeb",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/galeb.webp",
+  "mark": "accept",
+  "class": 174
+ },
+ {
+  "lemma": "gangster",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/gangster.webp",
+  "mark": "accept",
+  "class": 175
+ },
+ {
+  "lemma": "garaža",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/garaža.webp",
+  "mark": "accept",
+  "class": 176
+ },
+ {
+  "lemma": "gavran",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/gavran.webp",
+  "mark": "accept",
+  "class": 177
+ },
+ {
+  "lemma": "gitara",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/gitara.webp",
+  "mark": "accept",
+  "class": 178
+ },
+ {
+  "lemma": "glava",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/glava.webp",
+  "mark": "accept",
+  "class": 179
+ },
+ {
+  "lemma": "glavobolja",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/glavobolja.webp",
+  "mark": "accept",
+  "class": 180
+ },
+ {
+  "lemma": "gledati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/gledati.webp",
+  "mark": "accept",
+  "class": 181
+ },
+ {
+  "lemma": "gležanj",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/gležanj.webp",
+  "mark": "accept",
+  "class": 182
+ },
+ {
+  "lemma": "gljiva",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/gljiva.webp",
+  "mark": "accept",
+  "class": 183
+ },
+ {
+  "lemma": "globus",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/globus.webp",
+  "mark": "accept",
+  "class": 184
+ },
+ {
+  "lemma": "glumac",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/glumac.webp",
+  "mark": "accept",
+  "class": 185
+ },
+ {
+  "lemma": "glumica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/glumica.webp",
+  "mark": "accept",
+  "class": 186
+ },
+ {
+  "lemma": "golicati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/golicati.webp",
+  "mark": "accept",
+  "class": 187
+ },
+ {
+  "lemma": "golub",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/golub.webp",
+  "mark": "accept",
+  "class": 188
+ },
+ {
+  "lemma": "golubica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/golubica.webp",
+  "mark": "accept",
+  "class": 189
+ },
+ {
+  "lemma": "gong",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/gong.webp",
+  "mark": "accept",
+  "class": 190
+ },
+ {
+  "lemma": "gorila",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/gorila.webp",
+  "mark": "accept",
+  "class": 191
+ },
+ {
+  "lemma": "gotovina",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/gotovina.webp",
+  "mark": "accept",
+  "class": 192
+ },
+ {
+  "lemma": "govedina",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/govedina.webp",
+  "mark": "accept",
+  "class": 193
+ },
+ {
+  "lemma": "graditi",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/graditi.webp",
+  "mark": "accept",
+  "class": 194
+ },
+ {
+  "lemma": "gradonačelnik",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/gradonačelnik.webp",
+  "mark": "accept",
+  "class": 195
+ },
+ {
+  "lemma": "gramofon",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/gramofon.webp",
+  "mark": "accept",
+  "class": 196
+ },
+ {
+  "lemma": "grašak",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/grašak.webp",
+  "mark": "accept",
+  "class": 197
+ },
+ {
+  "lemma": "grb",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/grb.webp",
+  "mark": "accept",
+  "class": 198
+ },
+ {
+  "lemma": "grlo",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/grlo.webp",
+  "mark": "accept",
+  "class": 199
+ },
+ {
+  "lemma": "grm",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/grm.webp",
+  "mark": "accept",
+  "class": 200
+ },
+ {
+  "lemma": "grmljavina",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/grmljavina.webp",
+  "mark": "accept",
+  "class": 201
+ },
+ {
+  "lemma": "grob",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/grob.webp",
+  "mark": "accept",
+  "class": 202
+ },
+ {
+  "lemma": "groblje",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/groblje.webp",
+  "mark": "accept",
+  "class": 203
+ },
+ {
+  "lemma": "grof",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/grof.webp",
+  "mark": "accept",
+  "class": 204
+ },
+ {
+  "lemma": "grožđe",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/grožđe.webp",
+  "mark": "accept",
+  "class": 205
+ },
+ {
+  "lemma": "gubica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/gubica.webp",
+  "mark": "accept",
+  "class": 206
+ },
+ {
+  "lemma": "gusar",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/gusar.webp",
+  "mark": "accept",
+  "class": 207
+ },
+ {
+  "lemma": "gusenica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/gusenica.webp",
+  "mark": "accept",
+  "class": 208
+ },
+ {
+  "lemma": "guska",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/guska.webp",
+  "mark": "accept",
+  "class": 209
+ },
+ {
+  "lemma": "gutati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/gutati.webp",
+  "mark": "accept",
+  "class": 210
+ },
+ {
+  "lemma": "gušter",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/gušter.webp",
+  "mark": "accept",
+  "class": 211
+ },
+ {
+  "lemma": "haljina",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/haljina.webp",
+  "mark": "accept",
+  "class": 212
+ },
+ {
+  "lemma": "hamburger",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/hamburger.webp",
+  "mark": "accept",
+  "class": 213
+ },
+ {
+  "lemma": "harfa",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/harfa.webp",
+  "mark": "accept",
+  "class": 214
+ },
+ {
+  "lemma": "harmonika",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/harmonika.webp",
+  "mark": "accept",
+  "class": 215
+ },
+ {
+  "lemma": "helikopter",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/helikopter.webp",
+  "mark": "accept",
+  "class": 216
+ },
+ {
+  "lemma": "hemičar",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/hemičar.webp",
+  "mark": "accept",
+  "class": 217
+ },
+ {
+  "lemma": "hijena",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/hijena.webp",
+  "mark": "accept",
+  "class": 218
+ },
+ {
+  "lemma": "hirurg",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/hirurg.webp",
+  "mark": "accept",
+  "class": 219
+ },
+ {
+  "lemma": "hladnjak",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/hladnjak.webp",
+  "mark": "accept",
+  "class": 170
+ },
+ {
+  "lemma": "hlače",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/hlače.webp",
+  "mark": "accept",
+  "class": 220
+ },
+ {
+  "lemma": "hleb",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/hleb.webp",
+  "mark": "accept",
+  "class": 221
+ },
+ {
+  "lemma": "hobotnica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/hobotnica.webp",
+  "mark": "accept",
+  "class": 222
+ },
+ {
+  "lemma": "hodnik",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/hodnik.webp",
+  "mark": "accept",
+  "class": 223
+ },
+ {
+  "lemma": "hor",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/hor.webp",
+  "mark": "accept",
+  "class": 224
+ },
+ {
+  "lemma": "hotel",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/hotel.webp",
+  "mark": "accept",
+  "class": 225
+ },
+ {
+  "lemma": "hram",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/hram.webp",
+  "mark": "accept",
+  "class": 226
+ },
+ {
+  "lemma": "hrast",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/hrast.webp",
+  "mark": "accept",
+  "class": 227
+ },
+ {
+  "lemma": "hrkati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/hrkati.webp",
+  "mark": "accept",
+  "class": 228
+ },
+ {
+  "lemma": "hrčak",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/hrčak.webp",
+  "mark": "accept",
+  "class": 229
+ },
+ {
+  "lemma": "hvatati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/hvatati.webp",
+  "mark": "accept",
+  "class": 230
+ },
+ {
+  "lemma": "igla",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/igla.webp",
+  "mark": "accept",
+  "class": 231
+ },
+ {
+  "lemma": "igralište",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/igralište.webp",
+  "mark": "accept",
+  "class": 232
+ },
+ {
+  "lemma": "igrati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/igrati.webp",
+  "mark": "accept",
+  "class": 233
+ },
+ {
+  "lemma": "ikona",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/ikona.webp",
+  "mark": "accept",
+  "class": 234
+ },
+ {
+  "lemma": "imam",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/imam.webp",
+  "mark": "accept",
+  "class": 235
+ },
+ {
+  "lemma": "insekt",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/insekt.webp",
+  "mark": "accept",
+  "class": 236
+ },
+ {
+  "lemma": "inženjer",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/inženjer.webp",
+  "mark": "accept",
+  "class": 237
+ },
+ {
+  "lemma": "iskra",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/iskra.webp",
+  "mark": "accept",
+  "class": 238
+ },
+ {
+  "lemma": "ispravljati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/ispravljati.webp",
+  "mark": "accept",
+  "class": 239
+ },
+ {
+  "lemma": "izlaziti",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/izlaziti.webp",
+  "mark": "accept",
+  "class": 240
+ },
+ {
+  "lemma": "ići",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/ići.webp",
+  "mark": "accept",
+  "class": 241
+ },
+ {
+  "lemma": "jabuka",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/jabuka.webp",
+  "mark": "accept",
+  "class": 242
+ },
+ {
+  "lemma": "jagnje",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/jagnje.webp",
+  "mark": "accept",
+  "class": 243
+ },
+ {
+  "lemma": "jaguar",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/jaguar.webp",
+  "mark": "accept",
+  "class": 244
+ },
+ {
+  "lemma": "jahač",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/jahač.webp",
+  "mark": "accept",
+  "class": 245
+ },
+ {
+  "lemma": "jahta",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/jahta.webp",
+  "mark": "accept",
+  "class": 246
+ },
+ {
+  "lemma": "jaje",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/jaje.webp",
+  "mark": "accept",
+  "class": 247
+ },
+ {
+  "lemma": "jakna",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/jakna.webp",
+  "mark": "accept",
+  "class": 248
+ },
+ {
+  "lemma": "jarac",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/jarac.webp",
+  "mark": "accept",
+  "class": 249
+ },
+ {
+  "lemma": "jarbol",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/jarbol.webp",
+  "mark": "accept",
+  "class": 250
+ },
+ {
+  "lemma": "jasmin",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/jasmin.webp",
+  "mark": "accept",
+  "class": 251
+ },
+ {
+  "lemma": "jastog",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/jastog.webp",
+  "mark": "accept",
+  "class": 252
+ },
+ {
+  "lemma": "jastreb",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/jastreb.webp",
+  "mark": "accept",
+  "class": 253
+ },
+ {
+  "lemma": "jastuk",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/jastuk.webp",
+  "mark": "accept",
+  "class": 254
+ },
+ {
+  "lemma": "jazavac",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/jazavac.webp",
+  "mark": "accept",
+  "class": 255
+ },
+ {
+  "lemma": "jednorog",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/jednorog.webp",
+  "mark": "accept",
+  "class": 256
+ },
+ {
+  "lemma": "jedro",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/jedro.webp",
+  "mark": "accept",
+  "class": 257
+ },
+ {
+  "lemma": "jegulja",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/jegulja.webp",
+  "mark": "accept",
+  "class": 258
+ },
+ {
+  "lemma": "jelen",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/jelen.webp",
+  "mark": "accept",
+  "class": 259
+ },
+ {
+  "lemma": "jesen",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/jesen.webp",
+  "mark": "accept",
+  "class": 260
+ },
+ {
+  "lemma": "jesti",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/jesti.webp",
+  "mark": "accept",
+  "class": 261
+ },
+ {
+  "lemma": "jetra",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/jetra.webp",
+  "mark": "accept",
+  "class": 262
+ },
+ {
+  "lemma": "jezerce",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/jezerce.webp",
+  "mark": "accept",
+  "class": 263
+ },
+ {
+  "lemma": "jezero",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/jezero.webp",
+  "mark": "accept",
+  "class": 264
+ },
+ {
+  "lemma": "jogurt",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/jogurt.webp",
+  "mark": "accept",
+  "class": 265
+ },
+ {
+  "lemma": "juriti",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/juriti.webp",
+  "mark": "accept",
+  "class": 266
+ },
+ {
+  "lemma": "kafana",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kafana.webp",
+  "mark": "accept",
+  "class": 267
+ },
+ {
+  "lemma": "kaktus",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kaktus.webp",
+  "mark": "accept",
+  "class": 268
+ },
+ {
+  "lemma": "kalendar",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kalendar.webp",
+  "mark": "accept",
+  "class": 269
+ },
+ {
+  "lemma": "kameleon",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kameleon.webp",
+  "mark": "accept",
+  "class": 270
+ },
+ {
+  "lemma": "kamen",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kamen.webp",
+  "mark": "accept",
+  "class": 271
+ },
+ {
+  "lemma": "kamila",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kamila.webp",
+  "mark": "accept",
+  "class": 272
+ },
+ {
+  "lemma": "kamin",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kamin.webp",
+  "mark": "accept",
+  "class": 273
+ },
+ {
+  "lemma": "kamion",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kamion.webp",
+  "mark": "accept",
+  "class": 274
+ },
+ {
+  "lemma": "kanap",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kanap.webp",
+  "mark": "accept",
+  "class": 275
+ },
+ {
+  "lemma": "kandža",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kandža.webp",
+  "mark": "accept",
+  "class": 276
+ },
+ {
+  "lemma": "kanjon",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kanjon.webp",
+  "mark": "accept",
+  "class": 277
+ },
+ {
+  "lemma": "kanta",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kanta.webp",
+  "mark": "accept",
+  "class": 278
+ },
+ {
+  "lemma": "kap",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kap.webp",
+  "mark": "accept",
+  "class": 279
+ },
+ {
+  "lemma": "kapljica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kapljica.webp",
+  "mark": "accept",
+  "class": 280
+ },
+ {
+  "lemma": "kapuljača",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kapuljača.webp",
+  "mark": "accept",
+  "class": 281
+ },
+ {
+  "lemma": "kaput",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kaput.webp",
+  "mark": "accept",
+  "class": 282
+ },
+ {
+  "lemma": "karavan",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/karavan.webp",
+  "mark": "accept",
+  "class": 283
+ },
+ {
+  "lemma": "katanac",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/katanac.webp",
+  "mark": "accept",
+  "class": 284
+ },
+ {
+  "lemma": "kavana",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kavana.webp",
+  "mark": "accept",
+  "class": 267
+ },
+ {
+  "lemma": "kaša",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kaša.webp",
+  "mark": "accept",
+  "class": 285
+ },
+ {
+  "lemma": "kašika",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kašika.webp",
+  "mark": "accept",
+  "class": 286
+ },
+ {
+  "lemma": "kašljati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kašljati.webp",
+  "mark": "accept",
+  "class": 287
+ },
+ {
+  "lemma": "keks",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/keks.webp",
+  "mark": "accept",
+  "class": 288
+ },
+ {
+  "lemma": "kečap",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kečap.webp",
+  "mark": "accept",
+  "class": 289
+ },
+ {
+  "lemma": "kimono",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kimono.webp",
+  "mark": "accept",
+  "class": 290
+ },
+ {
+  "lemma": "kiosk",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kiosk.webp",
+  "mark": "accept",
+  "class": 291
+ },
+ {
+  "lemma": "kit",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kit.webp",
+  "mark": "accept",
+  "class": 292
+ },
+ {
+  "lemma": "kičma",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kičma.webp",
+  "mark": "accept",
+  "class": 293
+ },
+ {
+  "lemma": "kiša",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kiša.webp",
+  "mark": "accept",
+  "class": 294
+ },
+ {
+  "lemma": "klarinet",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/klarinet.webp",
+  "mark": "accept",
+  "class": 295
+ },
+ {
+  "lemma": "klavir",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/klavir.webp",
+  "mark": "accept",
+  "class": 296
+ },
+ {
+  "lemma": "klin",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/klin.webp",
+  "mark": "accept",
+  "class": 297
+ },
+ {
+  "lemma": "klinika",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/klinika.webp",
+  "mark": "accept",
+  "class": 298
+ },
+ {
+  "lemma": "kljun",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kljun.webp",
+  "mark": "accept",
+  "class": 299
+ },
+ {
+  "lemma": "ključ",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/ključ.webp",
+  "mark": "accept",
+  "class": 300
+ },
+ {
+  "lemma": "klovn",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/klovn.webp",
+  "mark": "accept",
+  "class": 301
+ },
+ {
+  "lemma": "knjiga",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/knjiga.webp",
+  "mark": "accept",
+  "class": 302
+ },
+ {
+  "lemma": "knjižara",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/knjižara.webp",
+  "mark": "accept",
+  "class": 303
+ },
+ {
+  "lemma": "kobasica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kobasica.webp",
+  "mark": "accept",
+  "class": 304
+ },
+ {
+  "lemma": "kobila",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kobila.webp",
+  "mark": "accept",
+  "class": 305
+ },
+ {
+  "lemma": "kobra",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kobra.webp",
+  "mark": "accept",
+  "class": 306
+ },
+ {
+  "lemma": "kocka",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kocka.webp",
+  "mark": "accept",
+  "class": 307
+ },
+ {
+  "lemma": "kojot",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kojot.webp",
+  "mark": "accept",
+  "class": 308
+ },
+ {
+  "lemma": "kokoš",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kokoš.webp",
+  "mark": "accept",
+  "class": 309
+ },
+ {
+  "lemma": "kolevka",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kolevka.webp",
+  "mark": "accept",
+  "class": 310
+ },
+ {
+  "lemma": "komarac",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/komarac.webp",
+  "mark": "accept",
+  "class": 311
+ },
+ {
+  "lemma": "kombi",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kombi.webp",
+  "mark": "accept",
+  "class": 312
+ },
+ {
+  "lemma": "kompas",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kompas.webp",
+  "mark": "accept",
+  "class": 313
+ },
+ {
+  "lemma": "kompjuter",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kompjuter.webp",
+  "mark": "accept",
+  "class": 314
+ },
+ {
+  "lemma": "koncert",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/koncert.webp",
+  "mark": "accept",
+  "class": 315
+ },
+ {
+  "lemma": "kondukter",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kondukter.webp",
+  "mark": "accept",
+  "class": 316
+ },
+ {
+  "lemma": "konj",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/konj.webp",
+  "mark": "accept",
+  "class": 317
+ },
+ {
+  "lemma": "konjanik",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/konjanik.webp",
+  "mark": "accept",
+  "class": 318
+ },
+ {
+  "lemma": "konjica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/konjica.webp",
+  "mark": "accept",
+  "class": 319
+ },
+ {
+  "lemma": "konopac",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/konopac.webp",
+  "mark": "accept",
+  "class": 320
+ },
+ {
+  "lemma": "kopati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kopati.webp",
+  "mark": "accept",
+  "class": 321
+ },
+ {
+  "lemma": "kopirati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kopirati.webp",
+  "mark": "accept",
+  "class": 322
+ },
+ {
+  "lemma": "kopito",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kopito.webp",
+  "mark": "accept",
+  "class": 323
+ },
+ {
+  "lemma": "koral",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/koral.webp",
+  "mark": "accept",
+  "class": 324
+ },
+ {
+  "lemma": "koren",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/koren.webp",
+  "mark": "accept",
+  "class": 325
+ },
+ {
+  "lemma": "kornjača",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kornjača.webp",
+  "mark": "accept",
+  "class": 326
+ },
+ {
+  "lemma": "kosa",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kosa.webp",
+  "mark": "accept",
+  "class": 327
+ },
+ {
+  "lemma": "kost",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kost.webp",
+  "mark": "accept",
+  "class": 328
+ },
+ {
+  "lemma": "kostur",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kostur.webp",
+  "mark": "accept",
+  "class": 329
+ },
+ {
+  "lemma": "kotao",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kotao.webp",
+  "mark": "accept",
+  "class": 330
+ },
+ {
+  "lemma": "kovanica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kovanica.webp",
+  "mark": "accept",
+  "class": 331
+ },
+ {
+  "lemma": "kovčeg",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kovčeg.webp",
+  "mark": "accept",
+  "class": 332
+ },
+ {
+  "lemma": "kočija",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kočija.webp",
+  "mark": "accept",
+  "class": 333
+ },
+ {
+  "lemma": "koš",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/koš.webp",
+  "mark": "accept",
+  "class": 334
+ },
+ {
+  "lemma": "košarka",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/košarka.webp",
+  "mark": "accept",
+  "class": 335
+ },
+ {
+  "lemma": "košnica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/košnica.webp",
+  "mark": "accept",
+  "class": 336
+ },
+ {
+  "lemma": "koštati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/koštati.webp",
+  "mark": "accept",
+  "class": 337
+ },
+ {
+  "lemma": "košulja",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/košulja.webp",
+  "mark": "accept",
+  "class": 338
+ },
+ {
+  "lemma": "krafna",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/krafna.webp",
+  "mark": "accept",
+  "class": 339
+ },
+ {
+  "lemma": "kralj",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kralj.webp",
+  "mark": "accept",
+  "class": 340
+ },
+ {
+  "lemma": "kraljica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kraljica.webp",
+  "mark": "accept",
+  "class": 341
+ },
+ {
+  "lemma": "krastavac",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/krastavac.webp",
+  "mark": "accept",
+  "class": 342
+ },
+ {
+  "lemma": "krava",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/krava.webp",
+  "mark": "accept",
+  "class": 343
+ },
+ {
+  "lemma": "kreda",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kreda.webp",
+  "mark": "accept",
+  "class": 344
+ },
+ {
+  "lemma": "krevet",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/krevet.webp",
+  "mark": "accept",
+  "class": 345
+ },
+ {
+  "lemma": "križ",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/križ.webp",
+  "mark": "accept",
+  "class": 346
+ },
+ {
+  "lemma": "krojač",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/krojač.webp",
+  "mark": "accept",
+  "class": 347
+ },
+ {
+  "lemma": "krokodil",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/krokodil.webp",
+  "mark": "accept",
+  "class": 348
+ },
+ {
+  "lemma": "krompir",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/krompir.webp",
+  "mark": "accept",
+  "class": 349
+ },
+ {
+  "lemma": "krov",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/krov.webp",
+  "mark": "accept",
+  "class": 350
+ },
+ {
+  "lemma": "krpa",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/krpa.webp",
+  "mark": "accept",
+  "class": 351
+ },
+ {
+  "lemma": "krst",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/krst.webp",
+  "mark": "accept",
+  "class": 346
+ },
+ {
+  "lemma": "krtica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/krtica.webp",
+  "mark": "accept",
+  "class": 352
+ },
+ {
+  "lemma": "kruna",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kruna.webp",
+  "mark": "accept",
+  "class": 353
+ },
+ {
+  "lemma": "kruška",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kruška.webp",
+  "mark": "accept",
+  "class": 354
+ },
+ {
+  "lemma": "krčma",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/krčma.webp",
+  "mark": "accept",
+  "class": 355
+ },
+ {
+  "lemma": "kuhinja",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kuhinja.webp",
+  "mark": "accept",
+  "class": 356
+ },
+ {
+  "lemma": "kula",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kula.webp",
+  "mark": "accept",
+  "class": 357
+ },
+ {
+  "lemma": "kupac",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kupac.webp",
+  "mark": "accept",
+  "class": 358
+ },
+ {
+  "lemma": "kupati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kupati.webp",
+  "mark": "accept",
+  "class": 359
+ },
+ {
+  "lemma": "kupiti",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kupiti.webp",
+  "mark": "accept",
+  "class": 360
+ },
+ {
+  "lemma": "kupola",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kupola.webp",
+  "mark": "accept",
+  "class": 361
+ },
+ {
+  "lemma": "kupus",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kupus.webp",
+  "mark": "accept",
+  "class": 362
+ },
+ {
+  "lemma": "kura",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kura.webp",
+  "mark": "accept",
+  "class": 309
+ },
+ {
+  "lemma": "kuvar",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kuvar.webp",
+  "mark": "accept",
+  "class": 363
+ },
+ {
+  "lemma": "kuvati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kuvati.webp",
+  "mark": "accept",
+  "class": 364
+ },
+ {
+  "lemma": "kuća",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kuća.webp",
+  "mark": "accept",
+  "class": 365
+ },
+ {
+  "lemma": "kvadrat",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kvadrat.webp",
+  "mark": "accept",
+  "class": 366
+ },
+ {
+  "lemma": "kvaka",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kvaka.webp",
+  "mark": "accept",
+  "class": 367
+ },
+ {
+  "lemma": "kćerka",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/kćerka.webp",
+  "mark": "accept",
+  "class": 368
+ },
+ {
+  "lemma": "labud",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/labud.webp",
+  "mark": "accept",
+  "class": 369
+ },
+ {
+  "lemma": "laguna",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/laguna.webp",
+  "mark": "accept",
+  "class": 370
+ },
+ {
+  "lemma": "lakat",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/lakat.webp",
+  "mark": "accept",
+  "class": 371
+ },
+ {
+  "lemma": "lala",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/lala.webp",
+  "mark": "accept",
+  "class": 372
+ },
+ {
+  "lemma": "lanac",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/lanac.webp",
+  "mark": "accept",
+  "class": 373
+ },
+ {
+  "lemma": "laser",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/laser.webp",
+  "mark": "accept",
+  "class": 374
+ },
+ {
+  "lemma": "lasica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/lasica.webp",
+  "mark": "accept",
+  "class": 375
+ },
+ {
+  "lemma": "lav",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/lav.webp",
+  "mark": "accept",
+  "class": 376
+ },
+ {
+  "lemma": "lava",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/lava.webp",
+  "mark": "accept",
+  "class": 377
+ },
+ {
+  "lemma": "lavanda",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/lavanda.webp",
+  "mark": "accept",
+  "class": 378
+ },
+ {
+  "lemma": "lavirint",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/lavirint.webp",
+  "mark": "accept",
+  "class": 379
+ },
+ {
+  "lemma": "led",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/led.webp",
+  "mark": "accept",
+  "class": 380
+ },
+ {
+  "lemma": "lek",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/lek.webp",
+  "mark": "accept",
+  "class": 381
+ },
+ {
+  "lemma": "lekar",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/lekar.webp",
+  "mark": "accept",
+  "class": 382
+ },
+ {
+  "lemma": "lepak",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/lepak.webp",
+  "mark": "accept",
+  "class": 383
+ },
+ {
+  "lemma": "leptir",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/leptir.webp",
+  "mark": "accept",
+  "class": 384
+ },
+ {
+  "lemma": "leća",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/leća.webp",
+  "mark": "accept",
+  "class": 385
+ },
+ {
+  "lemma": "leđa",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/leđa.webp",
+  "mark": "accept",
+  "class": 198
+ },
+ {
+  "lemma": "lešinar",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/lešinar.webp",
+  "mark": "accept",
+  "class": 386
+ },
+ {
+  "lemma": "ležati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/ležati.webp",
+  "mark": "accept",
+  "class": 387
+ },
+ {
+  "lemma": "lice",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/lice.webp",
+  "mark": "accept",
+  "class": 388
+ },
+ {
+  "lemma": "lift",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/lift.webp",
+  "mark": "accept",
+  "class": 131
+ },
+ {
+  "lemma": "lignja",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/lignja.webp",
+  "mark": "accept",
+  "class": 389
+ },
+ {
+  "lemma": "lisica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/lisica.webp",
+  "mark": "accept",
+  "class": 390
+ },
+ {
+  "lemma": "livada",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/livada.webp",
+  "mark": "accept",
+  "class": 391
+ },
+ {
+  "lemma": "lizati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/lizati.webp",
+  "mark": "accept",
+  "class": 392
+ },
+ {
+  "lemma": "lišće",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/lišće.webp",
+  "mark": "accept",
+  "class": 393
+ },
+ {
+  "lemma": "ljubičica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/ljubičica.webp",
+  "mark": "accept",
+  "class": 394
+ },
+ {
+  "lemma": "lobanja",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/lobanja.webp",
+  "mark": "accept",
+  "class": 395
+ },
+ {
+  "lemma": "lokomotiva",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/lokomotiva.webp",
+  "mark": "accept",
+  "class": 396
+ },
+ {
+  "lemma": "lopta",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/lopta.webp",
+  "mark": "accept",
+  "class": 397
+ },
+ {
+  "lemma": "los",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/los.webp",
+  "mark": "accept",
+  "class": 398
+ },
+ {
+  "lemma": "losos",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/losos.webp",
+  "mark": "accept",
+  "class": 399
+ },
+ {
+  "lemma": "loviti",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/loviti.webp",
+  "mark": "accept",
+  "class": 400
+ },
+ {
+  "lemma": "lubanja",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/lubanja.webp",
+  "mark": "accept",
+  "class": 395
+ },
+ {
+  "lemma": "lubenica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/lubenica.webp",
+  "mark": "accept",
+  "class": 401
+ },
+ {
+  "lemma": "luk",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/luk.webp",
+  "mark": "accept",
+  "class": 402
+ },
+ {
+  "lemma": "luster",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/luster.webp",
+  "mark": "accept",
+  "class": 403
+ },
+ {
+  "lemma": "lutka",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/lutka.webp",
+  "mark": "accept",
+  "class": 404
+ },
+ {
+  "lemma": "magarac",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/magarac.webp",
+  "mark": "accept",
+  "class": 405
+ },
+ {
+  "lemma": "magla",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/magla.webp",
+  "mark": "accept",
+  "class": 406
+ },
+ {
+  "lemma": "magnet",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/magnet.webp",
+  "mark": "reject",
+  "class": 407
+ },
+ {
+  "lemma": "mah",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/mah.webp",
+  "mark": "accept",
+  "class": 408
+ },
+ {
+  "lemma": "mahati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/mahati.webp",
+  "mark": "accept",
+  "class": 409
+ },
+ {
+  "lemma": "majica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/majica.webp",
+  "mark": "accept",
+  "class": 410
+ },
+ {
+  "lemma": "majka",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/majka.webp",
+  "mark": "accept",
+  "class": 411
+ },
+ {
+  "lemma": "majmun",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/majmun.webp",
+  "mark": "accept",
+  "class": 412
+ },
+ {
+  "lemma": "majčinstvo",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/majčinstvo.webp",
+  "mark": "accept",
+  "class": 413
+ },
+ {
+  "lemma": "mak",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/mak.webp",
+  "mark": "accept",
+  "class": 414
+ },
+ {
+  "lemma": "makaze",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/makaze.webp",
+  "mark": "accept",
+  "class": 415
+ },
+ {
+  "lemma": "malina",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/malina.webp",
+  "mark": "accept",
+  "class": 416
+ },
+ {
+  "lemma": "mališan",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/mališan.webp",
+  "mark": "accept",
+  "class": 417
+ },
+ {
+  "lemma": "mapa",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/mapa.webp",
+  "mark": "accept",
+  "class": 418
+ },
+ {
+  "lemma": "maramica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/maramica.webp",
+  "mark": "accept",
+  "class": 419
+ },
+ {
+  "lemma": "marširati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/marširati.webp",
+  "mark": "accept",
+  "class": 420
+ },
+ {
+  "lemma": "maslac",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/maslac.webp",
+  "mark": "accept",
+  "class": 421
+ },
+ {
+  "lemma": "matematičar",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/matematičar.webp",
+  "mark": "accept",
+  "class": 422
+ },
+ {
+  "lemma": "mazga",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/mazga.webp",
+  "mark": "accept",
+  "class": 423
+ },
+ {
+  "lemma": "maćeha",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/maćeha.webp",
+  "mark": "accept",
+  "class": 424
+ },
+ {
+  "lemma": "mač",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/mač.webp",
+  "mark": "accept",
+  "class": 425
+ },
+ {
+  "lemma": "mačak",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/mačak.webp",
+  "mark": "accept",
+  "class": 426
+ },
+ {
+  "lemma": "mačevalac",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/mačevalac.webp",
+  "mark": "accept",
+  "class": 427
+ },
+ {
+  "lemma": "mačka",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/mačka.webp",
+  "mark": "accept",
+  "class": 428
+ },
+ {
+  "lemma": "mađioničar",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/mađioničar.webp",
+  "mark": "accept",
+  "class": 429
+ },
+ {
+  "lemma": "mašna",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/mašna.webp",
+  "mark": "accept",
+  "class": 430
+ },
+ {
+  "lemma": "med",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/med.webp",
+  "mark": "accept",
+  "class": 431
+ },
+ {
+  "lemma": "medalja",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/medalja.webp",
+  "mark": "accept",
+  "class": 432
+ },
+ {
+  "lemma": "meduza",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/meduza.webp",
+  "mark": "accept",
+  "class": 433
+ },
+ {
+  "lemma": "medved",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/medved.webp",
+  "mark": "accept",
+  "class": 434
+ },
+ {
+  "lemma": "mekušac",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/mekušac.webp",
+  "mark": "accept",
+  "class": 435
+ },
+ {
+  "lemma": "mermer",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/mermer.webp",
+  "mark": "accept",
+  "class": 436
+ },
+ {
+  "lemma": "mesar",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/mesar.webp",
+  "mark": "accept",
+  "class": 437
+ },
+ {
+  "lemma": "meso",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/meso.webp",
+  "mark": "accept",
+  "class": 438
+ },
+ {
+  "lemma": "mesti",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/mesti.webp",
+  "mark": "reject",
+  "class": 439
+ },
+ {
+  "lemma": "meteorit",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/meteorit.webp",
+  "mark": "accept",
+  "class": 440
+ },
+ {
+  "lemma": "metla",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/metla.webp",
+  "mark": "accept",
+  "class": 441
+ },
+ {
+  "lemma": "mećava",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/mećava.webp",
+  "mark": "accept",
+  "class": 442
+ },
+ {
+  "lemma": "mikrofon",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/mikrofon.webp",
+  "mark": "accept",
+  "class": 443
+ },
+ {
+  "lemma": "mikroskop",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/mikroskop.webp",
+  "mark": "accept",
+  "class": 444
+ },
+ {
+  "lemma": "mikser",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/mikser.webp",
+  "mark": "accept",
+  "class": 445
+ },
+ {
+  "lemma": "milovati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/milovati.webp",
+  "mark": "accept",
+  "class": 446
+ },
+ {
+  "lemma": "mirisati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/mirisati.webp",
+  "mark": "accept",
+  "class": 447
+ },
+ {
+  "lemma": "misliti",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/misliti.webp",
+  "mark": "accept",
+  "class": 448
+ },
+ {
+  "lemma": "miš",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/miš.webp",
+  "mark": "accept",
+  "class": 449
+ },
+ {
+  "lemma": "mišić",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/mišić.webp",
+  "mark": "accept",
+  "class": 450
+ },
+ {
+  "lemma": "mladić",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/mladić.webp",
+  "mark": "accept",
+  "class": 451
+ },
+ {
+  "lemma": "mleko",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/mleko.webp",
+  "mark": "accept",
+  "class": 452
+ },
+ {
+  "lemma": "mlin",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/mlin.webp",
+  "mark": "accept",
+  "class": 453
+ },
+ {
+  "lemma": "moljac",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/moljac.webp",
+  "mark": "accept",
+  "class": 454
+ },
+ {
+  "lemma": "momak",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/momak.webp",
+  "mark": "accept",
+  "class": 451
+ },
+ {
+  "lemma": "monah",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/monah.webp",
+  "mark": "accept",
+  "class": 455
+ },
+ {
+  "lemma": "monitor",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/monitor.webp",
+  "mark": "accept",
+  "class": 456
+ },
+ {
+  "lemma": "most",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/most.webp",
+  "mark": "accept",
+  "class": 457
+ },
+ {
+  "lemma": "motor",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/motor.webp",
+  "mark": "accept",
+  "class": 458
+ },
+ {
+  "lemma": "mozak",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/mozak.webp",
+  "mark": "accept",
+  "class": 459
+ },
+ {
+  "lemma": "močvara",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/močvara.webp",
+  "mark": "accept",
+  "class": 460
+ },
+ {
+  "lemma": "mrav",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/mrav.webp",
+  "mark": "accept",
+  "class": 461
+ },
+ {
+  "lemma": "mraz",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/mraz.webp",
+  "mark": "accept",
+  "class": 462
+ },
+ {
+  "lemma": "mumija",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/mumija.webp",
+  "mark": "accept",
+  "class": 463
+ },
+ {
+  "lemma": "musketar",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/musketar.webp",
+  "mark": "accept",
+  "class": 464
+ },
+ {
+  "lemma": "muva",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/muva.webp",
+  "mark": "accept",
+  "class": 465
+ },
+ {
+  "lemma": "muzej",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/muzej.webp",
+  "mark": "accept",
+  "class": 466
+ },
+ {
+  "lemma": "nacrtati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/nacrtati.webp",
+  "mark": "accept",
+  "class": 467
+ },
+ {
+  "lemma": "nadbiskup",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/nadbiskup.webp",
+  "mark": "accept",
+  "class": 468
+ },
+ {
+  "lemma": "nafta",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/nafta.webp",
+  "mark": "accept",
+  "class": 469
+ },
+ {
+  "lemma": "naočale",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/naočale.webp",
+  "mark": "accept",
+  "class": 470
+ },
+ {
+  "lemma": "naočare",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/naočare.webp",
+  "mark": "accept",
+  "class": 470
+ },
+ {
+  "lemma": "narukvica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/narukvica.webp",
+  "mark": "accept",
+  "class": 471
+ },
+ {
+  "lemma": "nastavnik",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/nastavnik.webp",
+  "mark": "accept",
+  "class": 472
+ },
+ {
+  "lemma": "naučnik",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/naučnik.webp",
+  "mark": "accept",
+  "class": 473
+ },
+ {
+  "lemma": "naušnica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/naušnica.webp",
+  "mark": "accept",
+  "class": 474
+ },
+ {
+  "lemma": "naći",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/naći.webp",
+  "mark": "accept",
+  "class": 475
+ },
+ {
+  "lemma": "negovati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/negovati.webp",
+  "mark": "accept",
+  "class": 476
+ },
+ {
+  "lemma": "nit",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/nit.webp",
+  "mark": "accept",
+  "class": 477
+ },
+ {
+  "lemma": "njuška",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/njuška.webp",
+  "mark": "accept",
+  "class": 206
+ },
+ {
+  "lemma": "noga",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/noga.webp",
+  "mark": "accept",
+  "class": 478
+ },
+ {
+  "lemma": "nokat",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/nokat.webp",
+  "mark": "accept",
+  "class": 479
+ },
+ {
+  "lemma": "nos",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/nos.webp",
+  "mark": "accept",
+  "class": 480
+ },
+ {
+  "lemma": "nositi",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/nositi.webp",
+  "mark": "accept",
+  "class": 481
+ },
+ {
+  "lemma": "nosorog",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/nosorog.webp",
+  "mark": "accept",
+  "class": 482
+ },
+ {
+  "lemma": "nota",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/nota.webp",
+  "mark": "accept",
+  "class": 483
+ },
+ {
+  "lemma": "novac",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/novac.webp",
+  "mark": "accept",
+  "class": 484
+ },
+ {
+  "lemma": "novinar",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/novinar.webp",
+  "mark": "accept",
+  "class": 485
+ },
+ {
+  "lemma": "novorođenče",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/novorođenče.webp",
+  "mark": "accept",
+  "class": 486
+ },
+ {
+  "lemma": "novčanica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/novčanica.webp",
+  "mark": "accept",
+  "class": 487
+ },
+ {
+  "lemma": "novčić",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/novčić.webp",
+  "mark": "accept",
+  "class": 331
+ },
+ {
+  "lemma": "nozdrva",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/nozdrva.webp",
+  "mark": "accept",
+  "class": 488
+ },
+ {
+  "lemma": "noć",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/noć.webp",
+  "mark": "accept",
+  "class": 489
+ },
+ {
+  "lemma": "nož",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/nož.webp",
+  "mark": "accept",
+  "class": 490
+ },
+ {
+  "lemma": "oaza",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/oaza.webp",
+  "mark": "accept",
+  "class": 491
+ },
+ {
+  "lemma": "objasniti",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/objasniti.webp",
+  "mark": "accept",
+  "class": 492
+ },
+ {
+  "lemma": "objektiv",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/objektiv.webp",
+  "mark": "accept",
+  "class": 493
+ },
+ {
+  "lemma": "oblak",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/oblak.webp",
+  "mark": "accept",
+  "class": 494
+ },
+ {
+  "lemma": "obradovati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/obradovati.webp",
+  "mark": "accept",
+  "class": 495
+ },
+ {
+  "lemma": "obraz",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/obraz.webp",
+  "mark": "accept",
+  "class": 496
+ },
+ {
+  "lemma": "obruč",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/obruč.webp",
+  "mark": "accept",
+  "class": 497
+ },
+ {
+  "lemma": "obrva",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/obrva.webp",
+  "mark": "accept",
+  "class": 498
+ },
+ {
+  "lemma": "obuća",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/obuća.webp",
+  "mark": "accept",
+  "class": 499
+ },
+ {
+  "lemma": "odabrati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/odabrati.webp",
+  "mark": "accept",
+  "class": 500
+ },
+ {
+  "lemma": "odbojka",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/odbojka.webp",
+  "mark": "accept",
+  "class": 501
+ },
+ {
+  "lemma": "odnositi",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/odnositi.webp",
+  "mark": "accept",
+  "class": 502
+ },
+ {
+  "lemma": "odvijač",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/odvijač.webp",
+  "mark": "accept",
+  "class": 503
+ },
+ {
+  "lemma": "ogledalo",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/ogledalo.webp",
+  "mark": "accept",
+  "class": 504
+ },
+ {
+  "lemma": "ograda",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/ograda.webp",
+  "mark": "accept",
+  "class": 505
+ },
+ {
+  "lemma": "ogrlica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/ogrlica.webp",
+  "mark": "accept",
+  "class": 506
+ },
+ {
+  "lemma": "okean",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/okean.webp",
+  "mark": "accept",
+  "class": 507
+ },
+ {
+  "lemma": "oko",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/oko.webp",
+  "mark": "accept",
+  "class": 508
+ },
+ {
+  "lemma": "okretati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/okretati.webp",
+  "mark": "accept",
+  "class": 509
+ },
+ {
+  "lemma": "okvir",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/okvir.webp",
+  "mark": "accept",
+  "class": 510
+ },
+ {
+  "lemma": "olovka",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/olovka.webp",
+  "mark": "accept",
+  "class": 511
+ },
+ {
+  "lemma": "oltar",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/oltar.webp",
+  "mark": "accept",
+  "class": 512
+ },
+ {
+  "lemma": "oluja",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/oluja.webp",
+  "mark": "accept",
+  "class": 513
+ },
+ {
+  "lemma": "opatica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/opatica.webp",
+  "mark": "accept",
+  "class": 514
+ },
+ {
+  "lemma": "orah",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/orah.webp",
+  "mark": "accept",
+  "class": 515
+ },
+ {
+  "lemma": "orao",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/orao.webp",
+  "mark": "accept",
+  "class": 516
+ },
+ {
+  "lemma": "orhideja",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/orhideja.webp",
+  "mark": "accept",
+  "class": 517
+ },
+ {
+  "lemma": "orman",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/orman.webp",
+  "mark": "accept",
+  "class": 518
+ },
+ {
+  "lemma": "osa",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/osa.webp",
+  "mark": "accept",
+  "class": 519
+ },
+ {
+  "lemma": "ostrvo",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/ostrvo.webp",
+  "mark": "accept",
+  "class": 520
+ },
+ {
+  "lemma": "otac",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/otac.webp",
+  "mark": "accept",
+  "class": 521
+ },
+ {
+  "lemma": "otvarati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/otvarati.webp",
+  "mark": "accept",
+  "class": 522
+ },
+ {
+  "lemma": "ovan",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/ovan.webp",
+  "mark": "accept",
+  "class": 523
+ },
+ {
+  "lemma": "ovca",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/ovca.webp",
+  "mark": "accept",
+  "class": 524
+ },
+ {
+  "lemma": "očuh",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/očuh.webp",
+  "mark": "accept",
+  "class": 525
+ },
+ {
+  "lemma": "pacov",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pacov.webp",
+  "mark": "accept",
+  "class": 526
+ },
+ {
+  "lemma": "padati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/padati.webp",
+  "mark": "accept",
+  "class": 527
+ },
+ {
+  "lemma": "padobran",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/padobran.webp",
+  "mark": "accept",
+  "class": 528
+ },
+ {
+  "lemma": "pajser",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pajser.webp",
+  "mark": "accept",
+  "class": 529
+ },
+ {
+  "lemma": "palac",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/palac.webp",
+  "mark": "accept",
+  "class": 530
+ },
+ {
+  "lemma": "palma",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/palma.webp",
+  "mark": "accept",
+  "class": 531
+ },
+ {
+  "lemma": "pamuk",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pamuk.webp",
+  "mark": "accept",
+  "class": 532
+ },
+ {
+  "lemma": "pantalone",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pantalone.webp",
+  "mark": "accept",
+  "class": 220
+ },
+ {
+  "lemma": "papagaj",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/papagaj.webp",
+  "mark": "accept",
+  "class": 533
+ },
+ {
+  "lemma": "papak",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/papak.webp",
+  "mark": "accept",
+  "class": 323
+ },
+ {
+  "lemma": "papir",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/papir.webp",
+  "mark": "accept",
+  "class": 534
+ },
+ {
+  "lemma": "paradajz",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/paradajz.webp",
+  "mark": "accept",
+  "class": 535
+ },
+ {
+  "lemma": "parfem",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/parfem.webp",
+  "mark": "accept",
+  "class": 536
+ },
+ {
+  "lemma": "park",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/park.webp",
+  "mark": "accept",
+  "class": 537
+ },
+ {
+  "lemma": "parket",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/parket.webp",
+  "mark": "accept",
+  "class": 538
+ },
+ {
+  "lemma": "parobrod",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/parobrod.webp",
+  "mark": "accept",
+  "class": 539
+ },
+ {
+  "lemma": "pas",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pas.webp",
+  "mark": "accept",
+  "class": 540
+ },
+ {
+  "lemma": "pasoš",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pasoš.webp",
+  "mark": "accept",
+  "class": 541
+ },
+ {
+  "lemma": "pasta",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pasta.webp",
+  "mark": "accept",
+  "class": 542
+ },
+ {
+  "lemma": "pastir",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pastir.webp",
+  "mark": "accept",
+  "class": 543
+ },
+ {
+  "lemma": "patak",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/patak.webp",
+  "mark": "accept",
+  "class": 544
+ },
+ {
+  "lemma": "patka",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/patka.webp",
+  "mark": "accept",
+  "class": 545
+ },
+ {
+  "lemma": "pauk",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pauk.webp",
+  "mark": "accept",
+  "class": 546
+ },
+ {
+  "lemma": "paun",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/paun.webp",
+  "mark": "accept",
+  "class": 547
+ },
+ {
+  "lemma": "pedijatar",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pedijatar.webp",
+  "mark": "accept",
+  "class": 548
+ },
+ {
+  "lemma": "pega",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pega.webp",
+  "mark": "accept",
+  "class": 549
+ },
+ {
+  "lemma": "pegla",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pegla.webp",
+  "mark": "accept",
+  "class": 550
+ },
+ {
+  "lemma": "pekara",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pekara.webp",
+  "mark": "accept",
+  "class": 551
+ },
+ {
+  "lemma": "pekmez",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pekmez.webp",
+  "mark": "accept",
+  "class": 552
+ },
+ {
+  "lemma": "pelikan",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pelikan.webp",
+  "mark": "accept",
+  "class": 553
+ },
+ {
+  "lemma": "penjati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/penjati.webp",
+  "mark": "accept",
+  "class": 554
+ },
+ {
+  "lemma": "pentagram",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pentagram.webp",
+  "mark": "accept",
+  "class": 555
+ },
+ {
+  "lemma": "pepeljara",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pepeljara.webp",
+  "mark": "accept",
+  "class": 556
+ },
+ {
+  "lemma": "pepeo",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pepeo.webp",
+  "mark": "accept",
+  "class": 557
+ },
+ {
+  "lemma": "perec",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/perec.webp",
+  "mark": "accept",
+  "class": 558
+ },
+ {
+  "lemma": "perika",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/perika.webp",
+  "mark": "accept",
+  "class": 559
+ },
+ {
+  "lemma": "periskop",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/periskop.webp",
+  "mark": "accept",
+  "class": 560
+ },
+ {
+  "lemma": "pesak",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pesak.webp",
+  "mark": "accept",
+  "class": 561
+ },
+ {
+  "lemma": "pesnica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pesnica.webp",
+  "mark": "accept",
+  "class": 562
+ },
+ {
+  "lemma": "pesnik",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pesnik.webp",
+  "mark": "accept",
+  "class": 563
+ },
+ {
+  "lemma": "peta",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/peta.webp",
+  "mark": "accept",
+  "class": 564
+ },
+ {
+  "lemma": "pevac",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pevac.webp",
+  "mark": "accept",
+  "class": 565
+ },
+ {
+  "lemma": "pevati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pevati.webp",
+  "mark": "accept",
+  "class": 566
+ },
+ {
+  "lemma": "peć",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/peć.webp",
+  "mark": "accept",
+  "class": 567
+ },
+ {
+  "lemma": "peći",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/peći.webp",
+  "mark": "accept",
+  "class": 568
+ },
+ {
+  "lemma": "pećina",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pećina.webp",
+  "mark": "accept",
+  "class": 569
+ },
+ {
+  "lemma": "pečat",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pečat.webp",
+  "mark": "accept",
+  "class": 570
+ },
+ {
+  "lemma": "pečenje",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pečenje.webp",
+  "mark": "accept",
+  "class": 571
+ },
+ {
+  "lemma": "pečurka",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pečurka.webp",
+  "mark": "accept",
+  "class": 183
+ },
+ {
+  "lemma": "peškir",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/peškir.webp",
+  "mark": "accept",
+  "class": 572
+ },
+ {
+  "lemma": "pica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pica.webp",
+  "mark": "accept",
+  "class": 573
+ },
+ {
+  "lemma": "pidžama",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pidžama.webp",
+  "mark": "accept",
+  "class": 574
+ },
+ {
+  "lemma": "pijanist",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pijanist.webp",
+  "mark": "accept",
+  "class": 575
+ },
+ {
+  "lemma": "piknik",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/piknik.webp",
+  "mark": "accept",
+  "class": 576
+ },
+ {
+  "lemma": "pile",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pile.webp",
+  "mark": "accept",
+  "class": 577
+ },
+ {
+  "lemma": "pilence",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pilence.webp",
+  "mark": "accept",
+  "class": 577
+ },
+ {
+  "lemma": "pilić",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pilić.webp",
+  "mark": "accept",
+  "class": 577
+ },
+ {
+  "lemma": "pingvin",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pingvin.webp",
+  "mark": "accept",
+  "class": 578
+ },
+ {
+  "lemma": "piramida",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/piramida.webp",
+  "mark": "accept",
+  "class": 579
+ },
+ {
+  "lemma": "pirinač",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pirinač.webp",
+  "mark": "accept",
+  "class": 580
+ },
+ {
+  "lemma": "pisac",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pisac.webp",
+  "mark": "accept",
+  "class": 581
+ },
+ {
+  "lemma": "pisati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pisati.webp",
+  "mark": "accept",
+  "class": 582
+ },
+ {
+  "lemma": "pismo",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pismo.webp",
+  "mark": "accept",
+  "class": 583
+ },
+ {
+  "lemma": "pitati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pitati.webp",
+  "mark": "accept",
+  "class": 584
+ },
+ {
+  "lemma": "piti",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/piti.webp",
+  "mark": "accept",
+  "class": 585
+ },
+ {
+  "lemma": "pivo",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pivo.webp",
+  "mark": "accept",
+  "class": 586
+ },
+ {
+  "lemma": "plakati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/plakati.webp",
+  "mark": "accept",
+  "class": 587
+ },
+ {
+  "lemma": "planina",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/planina.webp",
+  "mark": "accept",
+  "class": 79
+ },
+ {
+  "lemma": "platiti",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/platiti.webp",
+  "mark": "accept",
+  "class": 588
+ },
+ {
+  "lemma": "plavuša",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/plavuša.webp",
+  "mark": "accept",
+  "class": 589
+ },
+ {
+  "lemma": "plaža",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/plaža.webp",
+  "mark": "accept",
+  "class": 590
+ },
+ {
+  "lemma": "plesati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/plesati.webp",
+  "mark": "accept",
+  "class": 591
+ },
+ {
+  "lemma": "plesač",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/plesač.webp",
+  "mark": "accept",
+  "class": 592
+ },
+ {
+  "lemma": "plivač",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/plivač.webp",
+  "mark": "accept",
+  "class": 593
+ },
+ {
+  "lemma": "pljeskavica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pljeskavica.webp",
+  "mark": "accept",
+  "class": 594
+ },
+ {
+  "lemma": "pljusak",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pljusak.webp",
+  "mark": "accept",
+  "class": 595
+ },
+ {
+  "lemma": "ploviti",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/ploviti.webp",
+  "mark": "accept",
+  "class": 596
+ },
+ {
+  "lemma": "podmornica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/podmornica.webp",
+  "mark": "accept",
+  "class": 597
+ },
+ {
+  "lemma": "pokazati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pokazati.webp",
+  "mark": "accept",
+  "class": 598
+ },
+ {
+  "lemma": "poklon",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/poklon.webp",
+  "mark": "accept",
+  "class": 599
+ },
+ {
+  "lemma": "pokrivač",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pokrivač.webp",
+  "mark": "accept",
+  "class": 600
+ },
+ {
+  "lemma": "policajac",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/policajac.webp",
+  "mark": "accept",
+  "class": 601
+ },
+ {
+  "lemma": "policajka",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/policajka.webp",
+  "mark": "accept",
+  "class": 602
+ },
+ {
+  "lemma": "polje",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/polje.webp",
+  "mark": "accept",
+  "class": 603
+ },
+ {
+  "lemma": "pomagati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pomagati.webp",
+  "mark": "accept",
+  "class": 604
+ },
+ {
+  "lemma": "pomorandža",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pomorandža.webp",
+  "mark": "accept",
+  "class": 605
+ },
+ {
+  "lemma": "pomračenje",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pomračenje.webp",
+  "mark": "accept",
+  "class": 606
+ },
+ {
+  "lemma": "poplava",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/poplava.webp",
+  "mark": "accept",
+  "class": 607
+ },
+ {
+  "lemma": "popravljati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/popravljati.webp",
+  "mark": "accept",
+  "class": 608
+ },
+ {
+  "lemma": "porcelan",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/porcelan.webp",
+  "mark": "accept",
+  "class": 609
+ },
+ {
+  "lemma": "portret",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/portret.webp",
+  "mark": "accept",
+  "class": 610
+ },
+ {
+  "lemma": "posetnica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/posetnica.webp",
+  "mark": "accept",
+  "class": 611
+ },
+ {
+  "lemma": "potiljak",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/potiljak.webp",
+  "mark": "accept",
+  "class": 612
+ },
+ {
+  "lemma": "potpukovnik",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/potpukovnik.webp",
+  "mark": "accept",
+  "class": 613
+ },
+ {
+  "lemma": "pozivati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pozivati.webp",
+  "mark": "accept",
+  "class": 614
+ },
+ {
+  "lemma": "pozorište",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pozorište.webp",
+  "mark": "accept",
+  "class": 615
+ },
+ {
+  "lemma": "pošta",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pošta.webp",
+  "mark": "accept",
+  "class": 616
+ },
+ {
+  "lemma": "poštar",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/poštar.webp",
+  "mark": "accept",
+  "class": 617
+ },
+ {
+  "lemma": "požar",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/požar.webp",
+  "mark": "accept",
+  "class": 618
+ },
+ {
+  "lemma": "prase",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/prase.webp",
+  "mark": "accept",
+  "class": 619
+ },
+ {
+  "lemma": "predati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/predati.webp",
+  "mark": "accept",
+  "class": 620
+ },
+ {
+  "lemma": "predavanje",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/predavanje.webp",
+  "mark": "accept",
+  "class": 621
+ },
+ {
+  "lemma": "prekidač",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/prekidač.webp",
+  "mark": "accept",
+  "class": 622
+ },
+ {
+  "lemma": "princeza",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/princeza.webp",
+  "mark": "accept",
+  "class": 623
+ },
+ {
+  "lemma": "prići",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/prići.webp",
+  "mark": "accept",
+  "class": 624
+ },
+ {
+  "lemma": "pričati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pričati.webp",
+  "mark": "accept",
+  "class": 625
+ },
+ {
+  "lemma": "prodavati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/prodavati.webp",
+  "mark": "accept",
+  "class": 626
+ },
+ {
+  "lemma": "prodavač",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/prodavač.webp",
+  "mark": "accept",
+  "class": 627
+ },
+ {
+  "lemma": "prodavačica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/prodavačica.webp",
+  "mark": "accept",
+  "class": 628
+ },
+ {
+  "lemma": "prodavnica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/prodavnica.webp",
+  "mark": "accept",
+  "class": 629
+ },
+ {
+  "lemma": "proliti",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/proliti.webp",
+  "mark": "accept",
+  "class": 630
+ },
+ {
+  "lemma": "proslavljati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/proslavljati.webp",
+  "mark": "accept",
+  "class": 631
+ },
+ {
+  "lemma": "prozor",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/prozor.webp",
+  "mark": "accept",
+  "class": 632
+ },
+ {
+  "lemma": "prst",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/prst.webp",
+  "mark": "accept",
+  "class": 633
+ },
+ {
+  "lemma": "ptica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/ptica.webp",
+  "mark": "accept",
+  "class": 634
+ },
+ {
+  "lemma": "puniti",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/puniti.webp",
+  "mark": "accept",
+  "class": 635
+ },
+ {
+  "lemma": "pupak",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pupak.webp",
+  "mark": "accept",
+  "class": 636
+ },
+ {
+  "lemma": "pustinja",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pustinja.webp",
+  "mark": "accept",
+  "class": 637
+ },
+ {
+  "lemma": "putnik",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/putnik.webp",
+  "mark": "accept",
+  "class": 638
+ },
+ {
+  "lemma": "puž",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/puž.webp",
+  "mark": "accept",
+  "class": 639
+ },
+ {
+  "lemma": "pčela",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pčela.webp",
+  "mark": "accept",
+  "class": 640
+ },
+ {
+  "lemma": "pšenica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/pšenica.webp",
+  "mark": "accept",
+  "class": 641
+ },
+ {
+  "lemma": "radnica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/radnica.webp",
+  "mark": "accept",
+  "class": 642
+ },
+ {
+  "lemma": "radnik",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/radnik.webp",
+  "mark": "accept",
+  "class": 643
+ },
+ {
+  "lemma": "raketa",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/raketa.webp",
+  "mark": "accept",
+  "class": 644
+ },
+ {
+  "lemma": "rakun",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/rakun.webp",
+  "mark": "accept",
+  "class": 645
+ },
+ {
+  "lemma": "rame",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/rame.webp",
+  "mark": "accept",
+  "class": 646
+ },
+ {
+  "lemma": "ranac",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/ranac.webp",
+  "mark": "accept",
+  "class": 647
+ },
+ {
+  "lemma": "raskršće",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/raskršće.webp",
+  "mark": "accept",
+  "class": 648
+ },
+ {
+  "lemma": "rasti",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/rasti.webp",
+  "mark": "accept",
+  "class": 649
+ },
+ {
+  "lemma": "računar",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/računar.webp",
+  "mark": "accept",
+  "class": 314
+ },
+ {
+  "lemma": "rebro",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/rebro.webp",
+  "mark": "accept",
+  "class": 650
+ },
+ {
+  "lemma": "reka",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/reka.webp",
+  "mark": "accept",
+  "class": 651
+ },
+ {
+  "lemma": "reket",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/reket.webp",
+  "mark": "accept",
+  "class": 652
+ },
+ {
+  "lemma": "repa",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/repa.webp",
+  "mark": "accept",
+  "class": 653
+ },
+ {
+  "lemma": "restoran",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/restoran.webp",
+  "mark": "accept",
+  "class": 654
+ },
+ {
+  "lemma": "revolver",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/revolver.webp",
+  "mark": "accept",
+  "class": 655
+ },
+ {
+  "lemma": "rečnik",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/rečnik.webp",
+  "mark": "accept",
+  "class": 656
+ },
+ {
+  "lemma": "režiser",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/režiser.webp",
+  "mark": "accept",
+  "class": 657
+ },
+ {
+  "lemma": "riba",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/riba.webp",
+  "mark": "accept",
+  "class": 658
+ },
+ {
+  "lemma": "ribar",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/ribar.webp",
+  "mark": "accept",
+  "class": 659
+ },
+ {
+  "lemma": "ris",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/ris.webp",
+  "mark": "accept",
+  "class": 660
+ },
+ {
+  "lemma": "riti",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/riti.webp",
+  "mark": "accept",
+  "class": 321
+ },
+ {
+  "lemma": "riža",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/riža.webp",
+  "mark": "accept",
+  "class": 580
+ },
+ {
+  "lemma": "robot",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/robot.webp",
+  "mark": "accept",
+  "class": 661
+ },
+ {
+  "lemma": "rog",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/rog.webp",
+  "mark": "accept",
+  "class": 662
+ },
+ {
+  "lemma": "ronilac",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/ronilac.webp",
+  "mark": "accept",
+  "class": 663
+ },
+ {
+  "lemma": "roniti",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/roniti.webp",
+  "mark": "accept",
+  "class": 664
+ },
+ {
+  "lemma": "rosa",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/rosa.webp",
+  "mark": "accept",
+  "class": 665
+ },
+ {
+  "lemma": "rubin",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/rubin.webp",
+  "mark": "accept",
+  "class": 666
+ },
+ {
+  "lemma": "rudnik",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/rudnik.webp",
+  "mark": "accept",
+  "class": 667
+ },
+ {
+  "lemma": "ruka",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/ruka.webp",
+  "mark": "accept",
+  "class": 668
+ },
+ {
+  "lemma": "rukavica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/rukavica.webp",
+  "mark": "accept",
+  "class": 669
+ },
+ {
+  "lemma": "rukovati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/rukovati.webp",
+  "mark": "accept",
+  "class": 670
+ },
+ {
+  "lemma": "ručak",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/ručak.webp",
+  "mark": "accept",
+  "class": 671
+ },
+ {
+  "lemma": "ruža",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/ruža.webp",
+  "mark": "accept",
+  "class": 672
+ },
+ {
+  "lemma": "sajam",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/sajam.webp",
+  "mark": "accept",
+  "class": 673
+ },
+ {
+  "lemma": "saksofon",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/saksofon.webp",
+  "mark": "accept",
+  "class": 674
+ },
+ {
+  "lemma": "salama",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/salama.webp",
+  "mark": "accept",
+  "class": 675
+ },
+ {
+  "lemma": "salo",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/salo.webp",
+  "mark": "accept",
+  "class": 676
+ },
+ {
+  "lemma": "samostan",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/samostan.webp",
+  "mark": "accept",
+  "class": 677
+ },
+ {
+  "lemma": "samuraj",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/samuraj.webp",
+  "mark": "accept",
+  "class": 678
+ },
+ {
+  "lemma": "sanduk",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/sanduk.webp",
+  "mark": "accept",
+  "class": 679
+ },
+ {
+  "lemma": "sapun",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/sapun.webp",
+  "mark": "accept",
+  "class": 680
+ },
+ {
+  "lemma": "sauna",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/sauna.webp",
+  "mark": "accept",
+  "class": 681
+ },
+ {
+  "lemma": "sedalo",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/sedalo.webp",
+  "mark": "accept",
+  "class": 682
+ },
+ {
+  "lemma": "sedeti",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/sedeti.webp",
+  "mark": "accept",
+  "class": 683
+ },
+ {
+  "lemma": "sedlo",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/sedlo.webp",
+  "mark": "accept",
+  "class": 682
+ },
+ {
+  "lemma": "seljak",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/seljak.webp",
+  "mark": "accept",
+  "class": 684
+ },
+ {
+  "lemma": "sendvič",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/sendvič.webp",
+  "mark": "accept",
+  "class": 685
+ },
+ {
+  "lemma": "senf",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/senf.webp",
+  "mark": "accept",
+  "class": 686
+ },
+ {
+  "lemma": "sestra",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/sestra.webp",
+  "mark": "accept",
+  "class": 687
+ },
+ {
+  "lemma": "sidro",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/sidro.webp",
+  "mark": "accept",
+  "class": 688
+ },
+ {
+  "lemma": "sin",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/sin.webp",
+  "mark": "accept",
+  "class": 689
+ },
+ {
+  "lemma": "sir",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/sir.webp",
+  "mark": "accept",
+  "class": 690
+ },
+ {
+  "lemma": "sirće",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/sirće.webp",
+  "mark": "accept",
+  "class": 691
+ },
+ {
+  "lemma": "sito",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/sito.webp",
+  "mark": "accept",
+  "class": 692
+ },
+ {
+  "lemma": "sići",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/sići.webp",
+  "mark": "accept",
+  "class": 693
+ },
+ {
+  "lemma": "skakati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/skakati.webp",
+  "mark": "accept",
+  "class": 694
+ },
+ {
+  "lemma": "skakavac",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/skakavac.webp",
+  "mark": "accept",
+  "class": 695
+ },
+ {
+  "lemma": "skelet",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/skelet.webp",
+  "mark": "accept",
+  "class": 329
+ },
+ {
+  "lemma": "skupljati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/skupljati.webp",
+  "mark": "accept",
+  "class": 696
+ },
+ {
+  "lemma": "sladoled",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/sladoled.webp",
+  "mark": "accept",
+  "class": 697
+ },
+ {
+  "lemma": "slama",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/slama.webp",
+  "mark": "accept",
+  "class": 698
+ },
+ {
+  "lemma": "slanina",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/slanina.webp",
+  "mark": "accept",
+  "class": 699
+ },
+ {
+  "lemma": "slati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/slati.webp",
+  "mark": "accept",
+  "class": 700
+ },
+ {
+  "lemma": "slavina",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/slavina.webp",
+  "mark": "accept",
+  "class": 701
+ },
+ {
+  "lemma": "slavuj",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/slavuj.webp",
+  "mark": "accept",
+  "class": 702
+ },
+ {
+  "lemma": "slikar",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/slikar.webp",
+  "mark": "accept",
+  "class": 703
+ },
+ {
+  "lemma": "slon",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/slon.webp",
+  "mark": "accept",
+  "class": 704
+ },
+ {
+  "lemma": "sluga",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/sluga.webp",
+  "mark": "accept",
+  "class": 705
+ },
+ {
+  "lemma": "slušati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/slušati.webp",
+  "mark": "accept",
+  "class": 706
+ },
+ {
+  "lemma": "smeh",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/smeh.webp",
+  "mark": "accept",
+  "class": 707
+ },
+ {
+  "lemma": "smokva",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/smokva.webp",
+  "mark": "accept",
+  "class": 708
+ },
+ {
+  "lemma": "smola",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/smola.webp",
+  "mark": "accept",
+  "class": 709
+ },
+ {
+  "lemma": "sneg",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/sneg.webp",
+  "mark": "accept",
+  "class": 710
+ },
+ {
+  "lemma": "sneško",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/sneško.webp",
+  "mark": "accept",
+  "class": 711
+ },
+ {
+  "lemma": "snimiti",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/snimiti.webp",
+  "mark": "accept",
+  "class": 712
+ },
+ {
+  "lemma": "soba",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/soba.webp",
+  "mark": "accept",
+  "class": 713
+ },
+ {
+  "lemma": "som",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/som.webp",
+  "mark": "accept",
+  "class": 714
+ },
+ {
+  "lemma": "sos",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/sos.webp",
+  "mark": "accept",
+  "class": 715
+ },
+ {
+  "lemma": "sova",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/sova.webp",
+  "mark": "accept",
+  "class": 716
+ },
+ {
+  "lemma": "sočivo",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/sočivo.webp",
+  "mark": "accept",
+  "class": 385
+ },
+ {
+  "lemma": "spavati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/spavati.webp",
+  "mark": "accept",
+  "class": 717
+ },
+ {
+  "lemma": "splav",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/splav.webp",
+  "mark": "accept",
+  "class": 718
+ },
+ {
+  "lemma": "spomenik",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/spomenik.webp",
+  "mark": "accept",
+  "class": 719
+ },
+ {
+  "lemma": "sportista",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/sportista.webp",
+  "mark": "accept",
+  "class": 720
+ },
+ {
+  "lemma": "spremati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/spremati.webp",
+  "mark": "accept",
+  "class": 721
+ },
+ {
+  "lemma": "srce",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/srce.webp",
+  "mark": "accept",
+  "class": 722
+ },
+ {
+  "lemma": "srebro",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/srebro.webp",
+  "mark": "accept",
+  "class": 723
+ },
+ {
+  "lemma": "stablo",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/stablo.webp",
+  "mark": "accept",
+  "class": 144
+ },
+ {
+  "lemma": "stajati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/stajati.webp",
+  "mark": "accept",
+  "class": 724
+ },
+ {
+  "lemma": "starac",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/starac.webp",
+  "mark": "accept",
+  "class": 725
+ },
+ {
+  "lemma": "starica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/starica.webp",
+  "mark": "accept",
+  "class": 726
+ },
+ {
+  "lemma": "stavljati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/stavljati.webp",
+  "mark": "accept",
+  "class": 727
+ },
+ {
+  "lemma": "stena",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/stena.webp",
+  "mark": "accept",
+  "class": 728
+ },
+ {
+  "lemma": "stepenište",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/stepenište.webp",
+  "mark": "accept",
+  "class": 729
+ },
+ {
+  "lemma": "sto",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/sto.webp",
+  "mark": "accept",
+  "class": 730
+ },
+ {
+  "lemma": "stolar",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/stolar.webp",
+  "mark": "accept",
+  "class": 731
+ },
+ {
+  "lemma": "stolica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/stolica.webp",
+  "mark": "accept",
+  "class": 732
+ },
+ {
+  "lemma": "stomak",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/stomak.webp",
+  "mark": "accept",
+  "class": 733
+ },
+ {
+  "lemma": "strašilo",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/strašilo.webp",
+  "mark": "accept",
+  "class": 734
+ },
+ {
+  "lemma": "strela",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/strela.webp",
+  "mark": "accept",
+  "class": 735
+ },
+ {
+  "lemma": "strelac",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/strelac.webp",
+  "mark": "accept",
+  "class": 736
+ },
+ {
+  "lemma": "student",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/student.webp",
+  "mark": "accept",
+  "class": 737
+ },
+ {
+  "lemma": "studentkinja",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/studentkinja.webp",
+  "mark": "accept",
+  "class": 738
+ },
+ {
+  "lemma": "suknja",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/suknja.webp",
+  "mark": "accept",
+  "class": 739
+ },
+ {
+  "lemma": "sunce",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/sunce.webp",
+  "mark": "accept",
+  "class": 740
+ },
+ {
+  "lemma": "supa",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/supa.webp",
+  "mark": "accept",
+  "class": 741
+ },
+ {
+  "lemma": "suprug",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/suprug.webp",
+  "mark": "accept",
+  "class": 742
+ },
+ {
+  "lemma": "sused",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/sused.webp",
+  "mark": "accept",
+  "class": 743
+ },
+ {
+  "lemma": "suza",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/suza.webp",
+  "mark": "reject",
+  "class": 744
+ },
+ {
+  "lemma": "sušiti",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/sušiti.webp",
+  "mark": "accept",
+  "class": 745
+ },
+ {
+  "lemma": "sveska",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/sveska.webp",
+  "mark": "accept",
+  "class": 746
+ },
+ {
+  "lemma": "svetiljka",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/svetiljka.webp",
+  "mark": "accept",
+  "class": 747
+ },
+ {
+  "lemma": "svetionik",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/svetionik.webp",
+  "mark": "accept",
+  "class": 748
+ },
+ {
+  "lemma": "sveća",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/sveća.webp",
+  "mark": "accept",
+  "class": 749
+ },
+ {
+  "lemma": "sveštenik",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/sveštenik.webp",
+  "mark": "accept",
+  "class": 750
+ },
+ {
+  "lemma": "svinja",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/svinja.webp",
+  "mark": "accept",
+  "class": 751
+ },
+ {
+  "lemma": "svinjac",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/svinjac.webp",
+  "mark": "accept",
+  "class": 752
+ },
+ {
+  "lemma": "tajfun",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/tajfun.webp",
+  "mark": "accept",
+  "class": 753
+ },
+ {
+  "lemma": "tamjan",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/tamjan.webp",
+  "mark": "accept",
+  "class": 754
+ },
+ {
+  "lemma": "tanjir",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/tanjir.webp",
+  "mark": "accept",
+  "class": 755
+ },
+ {
+  "lemma": "tavan",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/tavan.webp",
+  "mark": "accept",
+  "class": 756
+ },
+ {
+  "lemma": "tele",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/tele.webp",
+  "mark": "accept",
+  "class": 757
+ },
+ {
+  "lemma": "telefon",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/telefon.webp",
+  "mark": "accept",
+  "class": 758
+ },
+ {
+  "lemma": "teleskop",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/teleskop.webp",
+  "mark": "accept",
+  "class": 759
+ },
+ {
+  "lemma": "televizija",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/televizija.webp",
+  "mark": "accept",
+  "class": 760
+ },
+ {
+  "lemma": "televizor",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/televizor.webp",
+  "mark": "accept",
+  "class": 761
+ },
+ {
+  "lemma": "telohranitelj",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/telohranitelj.webp",
+  "mark": "accept",
+  "class": 762
+ },
+ {
+  "lemma": "tenk",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/tenk.webp",
+  "mark": "accept",
+  "class": 763
+ },
+ {
+  "lemma": "tepih",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/tepih.webp",
+  "mark": "accept",
+  "class": 764
+ },
+ {
+  "lemma": "termometar",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/termometar.webp",
+  "mark": "accept",
+  "class": 765
+ },
+ {
+  "lemma": "tetovaža",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/tetovaža.webp",
+  "mark": "accept",
+  "class": 766
+ },
+ {
+  "lemma": "tiganj",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/tiganj.webp",
+  "mark": "accept",
+  "class": 767
+ },
+ {
+  "lemma": "tigar",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/tigar.webp",
+  "mark": "accept",
+  "class": 768
+ },
+ {
+  "lemma": "tinejdžer",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/tinejdžer.webp",
+  "mark": "accept",
+  "class": 769
+ },
+ {
+  "lemma": "tofu",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/tofu.webp",
+  "mark": "accept",
+  "class": 770
+ },
+ {
+  "lemma": "top",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/top.webp",
+  "mark": "accept",
+  "class": 771
+ },
+ {
+  "lemma": "toranj",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/toranj.webp",
+  "mark": "accept",
+  "class": 357
+ },
+ {
+  "lemma": "torba",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/torba.webp",
+  "mark": "accept",
+  "class": 772
+ },
+ {
+  "lemma": "torbica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/torbica.webp",
+  "mark": "accept",
+  "class": 773
+ },
+ {
+  "lemma": "tornado",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/tornado.webp",
+  "mark": "accept",
+  "class": 774
+ },
+ {
+  "lemma": "torta",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/torta.webp",
+  "mark": "accept",
+  "class": 775
+ },
+ {
+  "lemma": "tovar",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/tovar.webp",
+  "mark": "accept",
+  "class": 776
+ },
+ {
+  "lemma": "trajekt",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/trajekt.webp",
+  "mark": "accept",
+  "class": 777
+ },
+ {
+  "lemma": "traktor",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/traktor.webp",
+  "mark": "accept",
+  "class": 778
+ },
+ {
+  "lemma": "trava",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/trava.webp",
+  "mark": "accept",
+  "class": 779
+ },
+ {
+  "lemma": "travnjak",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/travnjak.webp",
+  "mark": "accept",
+  "class": 780
+ },
+ {
+  "lemma": "tražiti",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/tražiti.webp",
+  "mark": "accept",
+  "class": 781
+ },
+ {
+  "lemma": "trepavica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/trepavica.webp",
+  "mark": "accept",
+  "class": 782
+ },
+ {
+  "lemma": "tresti",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/tresti.webp",
+  "mark": "accept",
+  "class": 783
+ },
+ {
+  "lemma": "trg",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/trg.webp",
+  "mark": "accept",
+  "class": 784
+ },
+ {
+  "lemma": "trgovac",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/trgovac.webp",
+  "mark": "accept",
+  "class": 785
+ },
+ {
+  "lemma": "trkač",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/trkač.webp",
+  "mark": "accept",
+  "class": 786
+ },
+ {
+  "lemma": "tron",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/tron.webp",
+  "mark": "accept",
+  "class": 787
+ },
+ {
+  "lemma": "trougao",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/trougao.webp",
+  "mark": "accept",
+  "class": 788
+ },
+ {
+  "lemma": "trošiti",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/trošiti.webp",
+  "mark": "reject",
+  "class": 789
+ },
+ {
+  "lemma": "trpezarija",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/trpezarija.webp",
+  "mark": "accept",
+  "class": 790
+ },
+ {
+  "lemma": "trska",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/trska.webp",
+  "mark": "accept",
+  "class": 791
+ },
+ {
+  "lemma": "tunel",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/tunel.webp",
+  "mark": "accept",
+  "class": 792
+ },
+ {
+  "lemma": "turist",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/turist.webp",
+  "mark": "accept",
+  "class": 793
+ },
+ {
+  "lemma": "tvrđava",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/tvrđava.webp",
+  "mark": "accept",
+  "class": 794
+ },
+ {
+  "lemma": "udica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/udica.webp",
+  "mark": "accept",
+  "class": 795
+ },
+ {
+  "lemma": "udovica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/udovica.webp",
+  "mark": "accept",
+  "class": 796
+ },
+ {
+  "lemma": "ugalj",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/ugalj.webp",
+  "mark": "accept",
+  "class": 797
+ },
+ {
+  "lemma": "ujesti",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/ujesti.webp",
+  "mark": "accept",
+  "class": 798
+ },
+ {
+  "lemma": "ulaziti",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/ulaziti.webp",
+  "mark": "reject",
+  "class": 799
+ },
+ {
+  "lemma": "uličica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/uličica.webp",
+  "mark": "accept",
+  "class": 800
+ },
+ {
+  "lemma": "ulje",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/ulje.webp",
+  "mark": "accept",
+  "class": 801
+ },
+ {
+  "lemma": "umak",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/umak.webp",
+  "mark": "accept",
+  "class": 715
+ },
+ {
+  "lemma": "univerzitet",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/univerzitet.webp",
+  "mark": "accept",
+  "class": 802
+ },
+ {
+  "lemma": "unuk",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/unuk.webp",
+  "mark": "accept",
+  "class": 803
+ },
+ {
+  "lemma": "unuka",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/unuka.webp",
+  "mark": "accept",
+  "class": 804
+ },
+ {
+  "lemma": "upisati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/upisati.webp",
+  "mark": "accept",
+  "class": 805
+ },
+ {
+  "lemma": "upravljač",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/upravljač.webp",
+  "mark": "accept",
+  "class": 806
+ },
+ {
+  "lemma": "usisivač",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/usisivač.webp",
+  "mark": "accept",
+  "class": 807
+ },
+ {
+  "lemma": "usna",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/usna.webp",
+  "mark": "accept",
+  "class": 808
+ },
+ {
+  "lemma": "usta",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/usta.webp",
+  "mark": "accept",
+  "class": 809
+ },
+ {
+  "lemma": "ustajati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/ustajati.webp",
+  "mark": "accept",
+  "class": 810
+ },
+ {
+  "lemma": "uzeti",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/uzeti.webp",
+  "mark": "accept",
+  "class": 811
+ },
+ {
+  "lemma": "učenik",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/učenik.webp",
+  "mark": "accept",
+  "class": 812
+ },
+ {
+  "lemma": "učitelj",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/učitelj.webp",
+  "mark": "accept",
+  "class": 472
+ },
+ {
+  "lemma": "učiteljica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/učiteljica.webp",
+  "mark": "accept",
+  "class": 813
+ },
+ {
+  "lemma": "uže",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/uže.webp",
+  "mark": "accept",
+  "class": 320
+ },
+ {
+  "lemma": "vaga",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/vaga.webp",
+  "mark": "accept",
+  "class": 814
+ },
+ {
+  "lemma": "val",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/val.webp",
+  "mark": "accept",
+  "class": 815
+ },
+ {
+  "lemma": "varnica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/varnica.webp",
+  "mark": "accept",
+  "class": 238
+ },
+ {
+  "lemma": "vatra",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/vatra.webp",
+  "mark": "accept",
+  "class": 816
+ },
+ {
+  "lemma": "vatrogasac",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/vatrogasac.webp",
+  "mark": "accept",
+  "class": 817
+ },
+ {
+  "lemma": "vaza",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/vaza.webp",
+  "mark": "accept",
+  "class": 818
+ },
+ {
+  "lemma": "venac",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/venac.webp",
+  "mark": "accept",
+  "class": 819
+ },
+ {
+  "lemma": "vepar",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/vepar.webp",
+  "mark": "accept",
+  "class": 820
+ },
+ {
+  "lemma": "veranda",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/veranda.webp",
+  "mark": "accept",
+  "class": 821
+ },
+ {
+  "lemma": "veslo",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/veslo.webp",
+  "mark": "accept",
+  "class": 822
+ },
+ {
+  "lemma": "vetar",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/vetar.webp",
+  "mark": "accept",
+  "class": 823
+ },
+ {
+  "lemma": "veverica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/veverica.webp",
+  "mark": "accept",
+  "class": 824
+ },
+ {
+  "lemma": "večera",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/večera.webp",
+  "mark": "accept",
+  "class": 825
+ },
+ {
+  "lemma": "vežbati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/vežbati.webp",
+  "mark": "accept",
+  "class": 826
+ },
+ {
+  "lemma": "vidra",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/vidra.webp",
+  "mark": "accept",
+  "class": 827
+ },
+ {
+  "lemma": "vikati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/vikati.webp",
+  "mark": "accept",
+  "class": 828
+ },
+ {
+  "lemma": "viljuška",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/viljuška.webp",
+  "mark": "accept",
+  "class": 829
+ },
+ {
+  "lemma": "vino",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/vino.webp",
+  "mark": "accept",
+  "class": 830
+ },
+ {
+  "lemma": "vinograd",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/vinograd.webp",
+  "mark": "accept",
+  "class": 831
+ },
+ {
+  "lemma": "violina",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/violina.webp",
+  "mark": "accept",
+  "class": 832
+ },
+ {
+  "lemma": "vir",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/vir.webp",
+  "mark": "accept",
+  "class": 833
+ },
+ {
+  "lemma": "vitez",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/vitez.webp",
+  "mark": "accept",
+  "class": 834
+ },
+ {
+  "lemma": "višnja",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/višnja.webp",
+  "mark": "accept",
+  "class": 835
+ },
+ {
+  "lemma": "vlak",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/vlak.webp",
+  "mark": "accept",
+  "class": 836
+ },
+ {
+  "lemma": "voda",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/voda.webp",
+  "mark": "accept",
+  "class": 837
+ },
+ {
+  "lemma": "vodopad",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/vodopad.webp",
+  "mark": "accept",
+  "class": 838
+ },
+ {
+  "lemma": "vojnik",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/vojnik.webp",
+  "mark": "accept",
+  "class": 839
+ },
+ {
+  "lemma": "volan",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/volan.webp",
+  "mark": "accept",
+  "class": 806
+ },
+ {
+  "lemma": "voleti",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/voleti.webp",
+  "mark": "accept",
+  "class": 840
+ },
+ {
+  "lemma": "votka",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/votka.webp",
+  "mark": "accept",
+  "class": 841
+ },
+ {
+  "lemma": "voz",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/voz.webp",
+  "mark": "accept",
+  "class": 836
+ },
+ {
+  "lemma": "vozač",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/vozač.webp",
+  "mark": "accept",
+  "class": 842
+ },
+ {
+  "lemma": "voće",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/voće.webp",
+  "mark": "accept",
+  "class": 843
+ },
+ {
+  "lemma": "vrabac",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/vrabac.webp",
+  "mark": "accept",
+  "class": 844
+ },
+ {
+  "lemma": "vrana",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/vrana.webp",
+  "mark": "accept",
+  "class": 845
+ },
+ {
+  "lemma": "vrat",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/vrat.webp",
+  "mark": "accept",
+  "class": 846
+ },
+ {
+  "lemma": "vrt",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/vrt.webp",
+  "mark": "accept",
+  "class": 847
+ },
+ {
+  "lemma": "vrtić",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/vrtić.webp",
+  "mark": "accept",
+  "class": 848
+ },
+ {
+  "lemma": "vrtlar",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/vrtlar.webp",
+  "mark": "accept",
+  "class": 849
+ },
+ {
+  "lemma": "vuk",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/vuk.webp",
+  "mark": "accept",
+  "class": 850
+ },
+ {
+  "lemma": "vukodlak",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/vukodlak.webp",
+  "mark": "accept",
+  "class": 851
+ },
+ {
+  "lemma": "vulkan",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/vulkan.webp",
+  "mark": "accept",
+  "class": 852
+ },
+ {
+  "lemma": "zagrljaj",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/zagrljaj.webp",
+  "mark": "accept",
+  "class": 853
+ },
+ {
+  "lemma": "zahvalnica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/zahvalnica.webp",
+  "mark": "accept",
+  "class": 854
+ },
+ {
+  "lemma": "zaliv",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/zaliv.webp",
+  "mark": "accept",
+  "class": 855
+ },
+ {
+  "lemma": "zamka",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/zamka.webp",
+  "mark": "accept",
+  "class": 856
+ },
+ {
+  "lemma": "zaručnik",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/zaručnik.webp",
+  "mark": "accept",
+  "class": 857
+ },
+ {
+  "lemma": "zastava",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/zastava.webp",
+  "mark": "accept",
+  "class": 858
+ },
+ {
+  "lemma": "zatvarati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/zatvarati.webp",
+  "mark": "accept",
+  "class": 859
+ },
+ {
+  "lemma": "zebra",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/zebra.webp",
+  "mark": "accept",
+  "class": 860
+ },
+ {
+  "lemma": "zec",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/zec.webp",
+  "mark": "accept",
+  "class": 861
+ },
+ {
+  "lemma": "zet",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/zet.webp",
+  "mark": "accept",
+  "class": 862
+ },
+ {
+  "lemma": "zgrada",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/zgrada.webp",
+  "mark": "accept",
+  "class": 863
+ },
+ {
+  "lemma": "zid",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/zid.webp",
+  "mark": "accept",
+  "class": 864
+ },
+ {
+  "lemma": "zlato",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/zlato.webp",
+  "mark": "accept",
+  "class": 865
+ },
+ {
+  "lemma": "zmija",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/zmija.webp",
+  "mark": "accept",
+  "class": 866
+ },
+ {
+  "lemma": "zombi",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/zombi.webp",
+  "mark": "accept",
+  "class": 867
+ },
+ {
+  "lemma": "zraka",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/zraka.webp",
+  "mark": "accept",
+  "class": 868
+ },
+ {
+  "lemma": "zub",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/zub.webp",
+  "mark": "accept",
+  "class": 869
+ },
+ {
+  "lemma": "zubar",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/zubar.webp",
+  "mark": "accept",
+  "class": 870
+ },
+ {
+  "lemma": "zujati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/zujati.webp",
+  "mark": "accept",
+  "class": 871
+ },
+ {
+  "lemma": "zvati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/zvati.webp",
+  "mark": "accept",
+  "class": 872
+ },
+ {
+  "lemma": "zvezda",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/zvezda.webp",
+  "mark": "accept",
+  "class": 873
+ },
+ {
+  "lemma": "zviždati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/zviždati.webp",
+  "mark": "accept",
+  "class": 874
+ },
+ {
+  "lemma": "zvonce",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/zvonce.webp",
+  "mark": "accept",
+  "class": 875
+ },
+ {
+  "lemma": "zvono",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/zvono.webp",
+  "mark": "accept",
+  "class": 876
+ },
+ {
+  "lemma": "ćerka",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/ćerka.webp",
+  "mark": "accept",
+  "class": 368
+ },
+ {
+  "lemma": "ćup",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/ćup.webp",
+  "mark": "accept",
+  "class": 877
+ },
+ {
+  "lemma": "ćutati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/ćutati.webp",
+  "mark": "accept",
+  "class": 878
+ },
+ {
+  "lemma": "čaj",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/čaj.webp",
+  "mark": "accept",
+  "class": 879
+ },
+ {
+  "lemma": "čarapa",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/čarapa.webp",
+  "mark": "accept",
+  "class": 880
+ },
+ {
+  "lemma": "čarobnjak",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/čarobnjak.webp",
+  "mark": "accept",
+  "class": 881
+ },
+ {
+  "lemma": "časopis",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/časopis.webp",
+  "mark": "accept",
+  "class": 882
+ },
+ {
+  "lemma": "čaša",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/čaša.webp",
+  "mark": "accept",
+  "class": 883
+ },
+ {
+  "lemma": "čekati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/čekati.webp",
+  "mark": "accept",
+  "class": 884
+ },
+ {
+  "lemma": "čekić",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/čekić.webp",
+  "mark": "accept",
+  "class": 885
+ },
+ {
+  "lemma": "čelo",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/čelo.webp",
+  "mark": "accept",
+  "class": 886
+ },
+ {
+  "lemma": "četkica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/četkica.webp",
+  "mark": "accept",
+  "class": 887
+ },
+ {
+  "lemma": "češalj",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/češalj.webp",
+  "mark": "accept",
+  "class": 888
+ },
+ {
+  "lemma": "čitati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/čitati.webp",
+  "mark": "accept",
+  "class": 889
+ },
+ {
+  "lemma": "čokolada",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/čokolada.webp",
+  "mark": "accept",
+  "class": 890
+ },
+ {
+  "lemma": "čovek",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/čovek.webp",
+  "mark": "accept",
+  "class": 891
+ },
+ {
+  "lemma": "čuti",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/čuti.webp",
+  "mark": "accept",
+  "class": 892
+ },
+ {
+  "lemma": "đumbir",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/đumbir.webp",
+  "mark": "accept",
+  "class": 893
+ },
+ {
+  "lemma": "šaka",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/šaka.webp",
+  "mark": "accept",
+  "class": 668
+ },
+ {
+  "lemma": "šakal",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/šakal.webp",
+  "mark": "accept",
+  "class": 894
+ },
+ {
+  "lemma": "šal",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/šal.webp",
+  "mark": "accept",
+  "class": 895
+ },
+ {
+  "lemma": "šalter",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/šalter.webp",
+  "mark": "accept",
+  "class": 896
+ },
+ {
+  "lemma": "šampanjac",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/šampanjac.webp",
+  "mark": "accept",
+  "class": 897
+ },
+ {
+  "lemma": "šampion",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/šampion.webp",
+  "mark": "accept",
+  "class": 898
+ },
+ {
+  "lemma": "šampon",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/šampon.webp",
+  "mark": "accept",
+  "class": 899
+ },
+ {
+  "lemma": "šank",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/šank.webp",
+  "mark": "accept",
+  "class": 900
+ },
+ {
+  "lemma": "šapa",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/šapa.webp",
+  "mark": "accept",
+  "class": 901
+ },
+ {
+  "lemma": "šaputati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/šaputati.webp",
+  "mark": "accept",
+  "class": 902
+ },
+ {
+  "lemma": "šargarepa",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/šargarepa.webp",
+  "mark": "accept",
+  "class": 903
+ },
+ {
+  "lemma": "šator",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/šator.webp",
+  "mark": "accept",
+  "class": 904
+ },
+ {
+  "lemma": "šetati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/šetati.webp",
+  "mark": "accept",
+  "class": 905
+ },
+ {
+  "lemma": "šetnja",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/šetnja.webp",
+  "mark": "accept",
+  "class": 906
+ },
+ {
+  "lemma": "šećer",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/šećer.webp",
+  "mark": "accept",
+  "class": 907
+ },
+ {
+  "lemma": "šešir",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/šešir.webp",
+  "mark": "accept",
+  "class": 908
+ },
+ {
+  "lemma": "šibica",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/šibica.webp",
+  "mark": "accept",
+  "class": 909
+ },
+ {
+  "lemma": "šija",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/šija.webp",
+  "mark": "accept",
+  "class": 846
+ },
+ {
+  "lemma": "šimpanza",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/šimpanza.webp",
+  "mark": "accept",
+  "class": 910
+ },
+ {
+  "lemma": "šina",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/šina.webp",
+  "mark": "accept",
+  "class": 911
+ },
+ {
+  "lemma": "šiti",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/šiti.webp",
+  "mark": "accept",
+  "class": 912
+ },
+ {
+  "lemma": "šišmiš",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/šišmiš.webp",
+  "mark": "accept",
+  "class": 913
+ },
+ {
+  "lemma": "škare",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/škare.webp",
+  "mark": "accept",
+  "class": 415
+ },
+ {
+  "lemma": "škola",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/škola.webp",
+  "mark": "accept",
+  "class": 914
+ },
+ {
+  "lemma": "škorpion",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/škorpion.webp",
+  "mark": "accept",
+  "class": 915
+ },
+ {
+  "lemma": "šljiva",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/šljiva.webp",
+  "mark": "accept",
+  "class": 916
+ },
+ {
+  "lemma": "šnicla",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/šnicla.webp",
+  "mark": "accept",
+  "class": 917
+ },
+ {
+  "lemma": "šolja",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/šolja.webp",
+  "mark": "accept",
+  "class": 918
+ },
+ {
+  "lemma": "špageti",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/špageti.webp",
+  "mark": "accept",
+  "class": 919
+ },
+ {
+  "lemma": "štakor",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/štakor.webp",
+  "mark": "accept",
+  "class": 526
+ },
+ {
+  "lemma": "štampač",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/štampač.webp",
+  "mark": "accept",
+  "class": 920
+ },
+ {
+  "lemma": "štedeti",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/štedeti.webp",
+  "mark": "accept",
+  "class": 921
+ },
+ {
+  "lemma": "štene",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/štene.webp",
+  "mark": "accept",
+  "class": 922
+ },
+ {
+  "lemma": "šuma",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/šuma.webp",
+  "mark": "accept",
+  "class": 923
+ },
+ {
+  "lemma": "šunka",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/šunka.webp",
+  "mark": "accept",
+  "class": 924
+ },
+ {
+  "lemma": "šutirati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/šutirati.webp",
+  "mark": "accept",
+  "class": 925
+ },
+ {
+  "lemma": "šuškati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/šuškati.webp",
+  "mark": "accept",
+  "class": 926
+ },
+ {
+  "lemma": "žaba",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/žaba.webp",
+  "mark": "accept",
+  "class": 927
+ },
+ {
+  "lemma": "žabac",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/žabac.webp",
+  "mark": "accept",
+  "class": 928
+ },
+ {
+  "lemma": "žbun",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/žbun.webp",
+  "mark": "accept",
+  "class": 200
+ },
+ {
+  "lemma": "žena",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/žena.webp",
+  "mark": "accept",
+  "class": 929
+ },
+ {
+  "lemma": "žirafa",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/žirafa.webp",
+  "mark": "accept",
+  "class": 930
+ },
+ {
+  "lemma": "žuriti",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/žuriti.webp",
+  "mark": "accept",
+  "class": 931
+ },
+ {
+  "lemma": "žvakati",
+  "path": "D:/projects/android-russian-montenegrin/src/app/src/main/assets/pictures/žvakati.webp",
+  "mark": "accept",
+  "class": 932
+ },
+ {
+  "lemma": "sto",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/sto_00002_.webp",
+  "mark": "reject",
+  "class": 730
+ },
+ {
+  "lemma": "telefon",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/telefon_00001_.webp",
+  "mark": "reject",
+  "class": 758
+ },
+ {
+  "lemma": "pošta",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/pošta_00001_.webp",
+  "mark": "reject",
+  "class": 616
+ },
+ {
+  "lemma": "pismo",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/pismo_00001_.webp",
+  "mark": "reject",
+  "class": 583
+ },
+ {
+  "lemma": "hotel",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/hotel_00001_.webp",
+  "mark": "reject",
+  "class": 225
+ },
+ {
+  "lemma": "vatra",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/vatra_00001_.webp",
+  "mark": "reject",
+  "class": 816
+ },
+ {
+  "lemma": "nit",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/nit_00001_.webp",
+  "mark": "reject",
+  "class": 477
+ },
+ {
+  "lemma": "ručak",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/ručak_00002_.webp",
+  "mark": "reject",
+  "class": 671
+ },
+ {
+  "lemma": "crkva",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/crkva_00001_.webp",
+  "mark": "reject",
+  "class": 108
+ },
+ {
+  "lemma": "motor",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/motor_00001_.webp",
+  "mark": "reject",
+  "class": 458
+ },
+ {
+  "lemma": "zlato",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/zlato_00001_.webp",
+  "mark": "reject",
+  "class": 865
+ },
+ {
+  "lemma": "reka",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/reka_00002_.webp",
+  "mark": "reject",
+  "class": 651
+ },
+ {
+  "lemma": "meso",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/meso_00001_.webp",
+  "mark": "reject",
+  "class": 438
+ },
+ {
+  "lemma": "zamka",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/zamka_00001_.webp",
+  "mark": "reject",
+  "class": 856
+ },
+ {
+  "lemma": "stena",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/stena_00001_.webp",
+  "mark": "reject",
+  "class": 728
+ },
+ {
+  "lemma": "košulja",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/košulja_00001_.webp",
+  "mark": "reject",
+  "class": 338
+ },
+ {
+  "lemma": "mapa",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/mapa_00001_.webp",
+  "mark": "reject",
+  "class": 418
+ },
+ {
+  "lemma": "dragulj",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/dragulj_00001_.webp",
+  "mark": "reject",
+  "class": 143
+ },
+ {
+  "lemma": "kanta",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/kanta_00001_.webp",
+  "mark": "reject",
+  "class": 278
+ },
+ {
+  "lemma": "okvir",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/okvir_00001_.webp",
+  "mark": "reject",
+  "class": 510
+ },
+ {
+  "lemma": "šunka",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/šunka_00002_.webp",
+  "mark": "reject",
+  "class": 924
+ },
+ {
+  "lemma": "spomenik",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/spomenik_00001_.webp",
+  "mark": "reject",
+  "class": 719
+ },
+ {
+  "lemma": "makaze",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/makaze_00001_.webp",
+  "mark": "reject",
+  "class": 415
+ },
+ {
+  "lemma": "padobran",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/padobran_00001_.webp",
+  "mark": "reject",
+  "class": 528
+ },
+ {
+  "lemma": "kvaka",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/kvaka_00001_.webp",
+  "mark": "reject",
+  "class": 367
+ },
+ {
+  "lemma": "kostur",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/kostur_00001_.webp",
+  "mark": "reject",
+  "class": 329
+ },
+ {
+  "lemma": "rakun",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/rakun_00001_.webp",
+  "mark": "reject",
+  "class": 645
+ },
+ {
+  "lemma": "vrabac",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/vrabac_00001_.webp",
+  "mark": "reject",
+  "class": 844
+ },
+ {
+  "lemma": "klin",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/klin_00001_.webp",
+  "mark": "reject",
+  "class": 297
+ },
+ {
+  "lemma": "tiganj",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/tiganj_00001_.webp",
+  "mark": "reject",
+  "class": 767
+ },
+ {
+  "lemma": "grm",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/grm_00001_.webp",
+  "mark": "reject",
+  "class": 200
+ },
+ {
+  "lemma": "makaze",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/makaze_00002_.webp",
+  "mark": "reject",
+  "class": 415
+ },
+ {
+  "lemma": "kvaka",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/kvaka_00002_.webp",
+  "mark": "reject",
+  "class": 367
+ },
+ {
+  "lemma": "grm",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/grm_00002_.webp",
+  "mark": "reject",
+  "class": 200
+ },
+ {
+  "lemma": "soba",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/soba_00001_.webp",
+  "mark": "reject",
+  "class": 713
+ },
+ {
+  "lemma": "lice",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/lice_00001_.webp",
+  "mark": "reject",
+  "class": 388
+ },
+ {
+  "lemma": "večera",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/večera_00001_.webp",
+  "mark": "reject",
+  "class": 825
+ },
+ {
+  "lemma": "pomagati",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/pomagati_00001_.webp",
+  "mark": "reject",
+  "class": 604
+ },
+ {
+  "lemma": "prst",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/prst_00002_.webp",
+  "mark": "reject",
+  "class": 633
+ },
+ {
+  "lemma": "leđa",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/leđa_00002_.webp",
+  "mark": "reject",
+  "class": 198
+ },
+ {
+  "lemma": "koštati",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/koštati_00001_.webp",
+  "mark": "reject",
+  "class": 337
+ },
+ {
+  "lemma": "stavljati",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/stavljati_00001_.webp",
+  "mark": "reject",
+  "class": 727
+ },
+ {
+  "lemma": "krov",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/krov_00001_.webp",
+  "mark": "reject",
+  "class": 350
+ },
+ {
+  "lemma": "vrat",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/vrat_00002_.webp",
+  "mark": "reject",
+  "class": 846
+ },
+ {
+  "lemma": "pozivati",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/pozivati_00001_.webp",
+  "mark": "reject",
+  "class": 614
+ },
+ {
+  "lemma": "boca",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/boca_00002_.webp",
+  "mark": "reject",
+  "class": 66
+ },
+ {
+  "lemma": "brdo",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/brdo_00001_.webp",
+  "mark": "reject",
+  "class": 79
+ },
+ {
+  "lemma": "rukavica",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/rukavica_00001_.webp",
+  "mark": "reject",
+  "class": 669
+ },
+ {
+  "lemma": "mraz",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/mraz_00002_.webp",
+  "mark": "reject",
+  "class": 462
+ },
+ {
+  "lemma": "skakati",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/skakati_00001_.webp",
+  "mark": "reject",
+  "class": 694
+ },
+ {
+  "lemma": "blizanac",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/blizanac_00001_.webp",
+  "mark": "reject",
+  "class": 63
+ },
+ {
+  "lemma": "salo",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/salo_00001_.webp",
+  "mark": "reject",
+  "class": 676
+ },
+ {
+  "lemma": "čelo",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/čelo_00002_.webp",
+  "mark": "reject",
+  "class": 886
+ },
+ {
+  "lemma": "udovica",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/udovica_00001_.webp",
+  "mark": "reject",
+  "class": 796
+ },
+ {
+  "lemma": "tresti",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/tresti_00001_.webp",
+  "mark": "reject",
+  "class": 783
+ },
+ {
+  "lemma": "som",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/som_00001_.webp",
+  "mark": "reject",
+  "class": 714
+ },
+ {
+  "lemma": "kandža",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/kandža_00002_.webp",
+  "mark": "reject",
+  "class": 276
+ },
+ {
+  "lemma": "gangster",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/gangster_00001_.webp",
+  "mark": "reject",
+  "class": 175
+ },
+ {
+  "lemma": "tavan",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/tavan_00002_.webp",
+  "mark": "reject",
+  "class": 756
+ },
+ {
+  "lemma": "laser",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/laser_00002_.webp",
+  "mark": "reject",
+  "class": 374
+ },
+ {
+  "lemma": "ugalj",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/ugalj_00002_.webp",
+  "mark": "reject",
+  "class": 797
+ },
+ {
+  "lemma": "karavan",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/karavan_00001_.webp",
+  "mark": "reject",
+  "class": 283
+ },
+ {
+  "lemma": "potiljak",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/potiljak_00002_.webp",
+  "mark": "reject",
+  "class": 612
+ },
+ {
+  "lemma": "zraka",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/zraka_00002_.webp",
+  "mark": "reject",
+  "class": 868
+ },
+ {
+  "lemma": "vrana",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/vrana_00001_.webp",
+  "mark": "reject",
+  "class": 845
+ },
+ {
+  "lemma": "jegulja",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/jegulja_00002_.webp",
+  "mark": "reject",
+  "class": 258
+ },
+ {
+  "lemma": "bedro",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/bedro_00002_.webp",
+  "mark": "reject",
+  "class": 46
+ },
+ {
+  "lemma": "jarbol",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/jarbol_00001_.webp",
+  "mark": "reject",
+  "class": 250
+ },
+ {
+  "lemma": "škare",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/škare_00001_.webp",
+  "mark": "reject",
+  "class": 415
+ },
+ {
+  "lemma": "pljeskavica",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/pljeskavica_00002_.webp",
+  "mark": "reject",
+  "class": 594
+ },
+ {
+  "lemma": "šija",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/šija_00002_.webp",
+  "mark": "reject",
+  "class": 846
+ },
+ {
+  "lemma": "skupljati",
+  "path": "C:/Users/svoro/projects/ComfyUI_windows_portable/ComfyUI/output/crnogorski/kalibrovka/skupljati_00001_.webp",
+  "mark": "reject",
+  "class": 696
+ }
+]
