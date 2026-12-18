@@ -25,7 +25,8 @@ ASSETS = os.path.join(ROOT, "src", "app", "src", "main", "assets")
 DATA = os.path.join(ROOT, "research", "data")
 OUT = r"C:\Users\svoro\projects\ComfyUI_windows_portable\ComfyUI\output\crnogorski"
 # круг → (папка кандидатов, файл промптов с subject); по умолчанию — круг 5
-SRC = {"6": ("cand-redo", "kartinki-prompty-redo.json")}
+SRC = {"6": ("cand-redo", "kartinki-prompty-redo.json"),
+       "7": ("cand-redo2", "kartinki-prompty-redo2.json")}
 
 
 def main():
