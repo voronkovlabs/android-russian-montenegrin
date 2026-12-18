@@ -12822,6 +12822,12 @@
   "file": "cand/odrediti/862497356.webp",
   "round": 5
  },
+ "odreći": {
+  "prompt": "Cute 3D clay style icon of a bald old man with a white beard in a long red robe, nothing on his bald head, walking away from a small table where a golden crown lies on a red velvet cushion, waving it off with one hand, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a bald old man with a white beard in a long red robe, nothing on his bald head, walking away from a small table where a golden crown lies on a red velvet cushion, waving it off with one hand",
+  "file": "cand-redo3/odreći/3305334706.webp",
+  "checked": "claude"
+ },
  "održavanje": {
   "prompt": "Cute 3D clay style icon of a friendly worker with a wrench and a bucket tidying a small house, with sparkles showing it kept in shape, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a friendly worker with a wrench and a bucket tidying a small house, with sparkles showing it kept in shape",
