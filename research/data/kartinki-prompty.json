@@ -305,6 +305,13 @@
   "file": "cand/alkoholni/2519982041.webp",
   "round": 5
  },
+ "alternativa": {
+  "prompt": "Cute 3D clay style icon of a road splitting into two different paths with two signposts, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a road splitting into two different paths with two signposts",
+  "file": "cand-redo/alternativa/3177879239.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "alternativan": {
   "prompt": "Cute 3D clay style icon of a fork in a path with two signs pointing to different directions, one road path winding left in green, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid warm orange background, no text",
   "subject": "a fork in a path with two signs pointing to different directions, one road path winding left in green",
@@ -382,6 +389,13 @@
   "file": "cand/ambulanta/4217449316.webp",
   "round": 5
  },
+ "američki": {
+  "prompt": "Cute 3D clay style icon of an American flag with stars and stripes on a pole, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "an American flag with stars and stripes on a pole",
+  "file": "cand-redo/američki/2208384040.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "amnezija": {
   "prompt": "Cute 3D clay style icon of a friendly man scratching his head with a big question mark above and a torn blank photo album with empty pages, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a friendly man scratching his head with a big question mark above and a torn blank photo album with empty pages",
@@ -447,6 +461,13 @@
   "file": "cand/angažman/1710528640.webp",
   "round": 5
  },
+ "angažovati": {
+  "prompt": "Cute 3D clay style icon of a friendly boss full figure shaking hands with a new worker over a signed contract, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a friendly boss full figure shaking hands with a new worker over a signed contract",
+  "file": "cand-redo/angažovati/2421575829.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "anketa": {
   "prompt": "Cute 3D clay style icon of a friendly woman holding a clipboard with a checklist and a pencil, asking a smiling man a question, with small floating check boxes, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a friendly woman holding a clipboard with a checklist and a pencil, asking a smiling man a question, with small floating check boxes",
@@ -510,6 +531,13 @@
   "subject": "a white marble Greek column and a clay amphora next to a laurel wreath",
   "file": "cand/antički/1864853473.webp",
   "round": 5
+ },
+ "antraks": {
+  "prompt": "Cute 3D clay style icon of a petri dish with bacteria colonies and a yellow biohazard warning sign, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a petri dish with bacteria colonies and a yellow biohazard warning sign",
+  "file": "cand-redo/antraks/2567438293.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "antropolog": {
   "prompt": "Cute 3D clay style icon of a friendly scientist with a hat brushing an ancient skull on a field table with tools, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -689,6 +717,13 @@
   "file": "cand/aroma/4120538134.webp",
   "round": 5
  },
+ "arsenal": {
+  "prompt": "Cute 3D clay style icon of a wall rack full of medieval weapons: swords, spears, shields and axes, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a wall rack full of medieval weapons: swords, spears, shields and axes",
+  "file": "cand-redo/arsenal/3351754037.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "arterija": {
   "prompt": "Cute 3D clay style icon of a friendly body outline with a red tube line running through it and a bright arrow pointing to the vessel, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a friendly body outline with a red tube line running through it and a bright arrow pointing to the vessel",
@@ -759,6 +794,13 @@
   "subject": "a friendly person shrugging and looking up at an empty cloudy sky with a question mark",
   "file": "cand/ateist/389855219.webp",
   "round": 5
+ },
+ "atelje": {
+  "prompt": "Cute 3D clay style icon of a sunny artist's studio room with easels, canvases and paint pots, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a sunny artist's studio room with easels, canvases and paint pots",
+  "file": "cand-redo/atelje/2325460876.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "atentat": {
   "prompt": "Cute 3D clay style icon of a friendly bodyguard shielding a leader at a podium while a crowd with exclamation marks looks on, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -1310,6 +1352,13 @@
   "file": "cand/bezbednost/2705591858.webp",
   "round": 5
  },
+ "beznačajan": {
+  "prompt": "Cute 3D clay style icon of a tiny ant next to a huge elephant, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a tiny ant next to a huge elephant",
+  "file": "cand-redo/beznačajan/1875351831.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "bezobrazan": {
   "prompt": "Cute 3D clay style icon of a friendly rude kid pushing in line at a food table with elbows and a messy face, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a friendly rude kid pushing in line at a food table with elbows and a messy face",
@@ -1541,6 +1590,13 @@
   "subject": "a friendly cashier in a vest at a cash register counter",
   "file": "blagajnik_00001_.png"
  },
+ "blago": {
+  "prompt": "Cute 3D clay style icon of a hand gently stroking a sleeping kitten, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a hand gently stroking a sleeping kitten",
+  "file": "cand-redo/blago/2424483364.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "blagoslov": {
   "prompt": "Cute 3D clay style icon of a friendly priest-like figure with a soft glowing halo raising a hand over a kneeling child with sparkles of light, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a friendly priest-like figure with a soft glowing halo raising a hand over a kneeling child with sparkles of light",
@@ -1637,6 +1693,13 @@
   "subject": "a thorny branch with several large sharp pointed thorns",
   "file": "bodlja_00002_.png"
  },
+ "bog": {
+  "prompt": "Cute 3D clay style icon of a kind old man with a long white beard and a golden halo sitting on a fluffy white cloud, white robe, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a kind old man with a long white beard and a golden halo sitting on a fluffy white cloud, white robe",
+  "file": "cand-redo/bog/126419155.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "bogat": {
   "prompt": "Cute 3D clay style icon of a friendly rich man in a top hat sitting on a pile of gold coins and holding a money bag, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a friendly rich man in a top hat sitting on a pile of gold coins and holding a money bag",
@@ -1654,6 +1717,13 @@
   "subject": "a friendly goddess in a white robe with a golden laurel wreath and a glowing halo on a cloud",
   "file": "cand/boginja/913753186.webp",
   "round": 5
+ },
+ "boja": {
+  "prompt": "Cute 3D clay style icon of five paint cans in different bright colors red, yellow, blue, green and purple, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "five paint cans in different bright colors red, yellow, blue, green and purple",
+  "file": "cand-redo/boja/3389799744.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "bojati": {
   "prompt": "Cute 3D clay style icon of a small scared kid hiding behind a pillow with wide eyes and a shaky line, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -1859,6 +1929,13 @@
   "subject": "a whole round peach fruit, yellow-orange with a red blush, with a short brown stem and one green leaf, no cleft shown, viewed from the side",
   "file": "breskva_00002_.png"
  },
+ "briga": {
+  "prompt": "Cute 3D clay style icon of a friendly boy full figure holding the arm of an old grandmother with a cane and walking her carefully, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a friendly boy full figure holding the arm of an old grandmother with a cane and walking her carefully",
+  "file": "cand-redo/briga/1167030497.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "brijanje": {
   "prompt": "Cute 3D clay style icon of a razor and a can of white shaving foam on a bathroom sink with a mirror, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a razor and a can of white shaving foam on a bathroom sink with a mirror",
@@ -1941,6 +2018,13 @@
   "subject": "a friendly river rapids with white foam water splashing over rocks and a small canoe",
   "file": "cand/brzak/3215393155.webp",
   "round": 5
+ },
+ "brzina": {
+  "prompt": "Cute 3D clay style icon of a speedometer dial with the needle pointing to high speed in the red zone, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a speedometer dial with the needle pointing to high speed in the red zone",
+  "file": "cand-redo/brzina/1507267976.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "brzo": {
   "prompt": "Cute 3D clay style icon of a friendly kid running very fast with motion trails behind, full figure, wind lines, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -2125,6 +2209,13 @@
   "file": "cand/centar/1506607146.webp",
   "round": 5
  },
+ "centimetar": {
+  "prompt": "Cute 3D clay style icon of a ruler close up with centimeter marks and a small ladybug standing between two marks, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a ruler close up with centimeter marks and a small ladybug standing between two marks",
+  "file": "cand-redo/centimetar/2538438254.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "ceo": {
   "prompt": "Cute 3D clay style icon of a whole round pizza with all slices together and a circle outline around it, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a whole round pizza with all slices together and a circle outline around it",
@@ -2153,6 +2244,13 @@
   "subject": "a big colorful numeric sign shaped like a cube toy block with a ruler and a calculator",
   "file": "cand/cifra/1486556621.webp",
   "round": 5
+ },
+ "cigareta": {
+  "prompt": "Cute 3D clay style icon of a single white cigarette with an orange filter and a glowing tip with a curl of smoke, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a single white cigarette with an orange filter and a glowing tip with a curl of smoke",
+  "file": "cand-redo/cigareta/4031925358.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "cigla": {
   "prompt": "Cute 3D clay style icon of a single red clay brick, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -3366,6 +3464,13 @@
   "subject": "a friendly lumberjack in a red plaid shirt holding an axe, full figure",
   "file": "drvoseča_00001_.png"
  },
+ "drška": {
+  "prompt": "Cute 3D clay style icon of a frying pan with a long bright red handle, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a frying pan with a long bright red handle",
+  "file": "cand-redo/drška/3125466252.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "držati": {
   "prompt": "Cute 3D clay style icon of a friendly kid holding a big balloon tightly with both hands, wearing a t-shirt and shorts, full figure, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a friendly kid holding a big balloon tightly with both hands, wearing a t-shirt and shorts, full figure",
@@ -3828,6 +3933,13 @@
   "prompt": "Cute 3D clay style icon of a factory building with tall smoking chimneys, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a factory building with tall smoking chimneys",
   "file": "fabrika_00001_.png"
+ },
+ "faliti": {
+  "prompt": "Cute 3D clay style icon of a jigsaw puzzle almost complete with one empty gap where a piece is missing, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a jigsaw puzzle almost complete with one empty gap where a piece is missing",
+  "file": "cand-redo/faliti/1164113332.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "falsifikovanje": {
   "prompt": "Cute 3D clay style icon of a hand holding a banknote under a magnifying glass next to an identical copy, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -4390,6 +4502,13 @@
   "file": "cand/ginekolog/3028964633.webp",
   "round": 5
  },
+ "girlanda": {
+  "prompt": "Cute 3D clay style icon of a string of glowing colorful Christmas fairy light bulbs on a wire, red, yellow, green and blue bulbs, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a string of glowing colorful Christmas fairy light bulbs on a wire, red, yellow, green and blue bulbs",
+  "file": "cand-redo/girlanda/870657427.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "gitara": {
   "prompt": "Cute 3D clay style icon of a brown acoustic guitar, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a brown acoustic guitar",
@@ -4577,6 +4696,13 @@
   "prompt": "Cute 3D clay style icon of a friendly kid tickling another laughing kid with a feather, wearing a t-shirt and shorts, full figure, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a friendly kid tickling another laughing kid with a feather, wearing a t-shirt and shorts, full figure",
   "file": "golicati_00001_.png"
+ },
+ "golo": {
+  "prompt": "Cute 3D clay style icon of a bare tree with no leaves on its branches in winter, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid warm orange background, no text",
+  "subject": "a bare tree with no leaves on its branches in winter",
+  "file": "cand-redo/golo/4204945973.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "golub": {
   "prompt": "Cute 3D clay style icon of a grey pigeon with green neck, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -4871,6 +4997,13 @@
   "subject": "a small pile of wrinkled dark raisins next to a tiny bunch of grapes",
   "file": "cand/grožđica/2203153690.webp",
   "round": 5
+ },
+ "grub": {
+  "prompt": "Cute 3D clay style icon of a rude friendly boy full figure shouting angrily with arms crossed, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a rude friendly boy full figure shouting angrily with arms crossed",
+  "file": "cand-redo/grub/580875345.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "grudi": {
   "prompt": "Cute 3D clay style icon of a friendly kid in full figure with a big yellow arrow pointing at the chest, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -6078,6 +6211,13 @@
   "file": "cand/izvinjavati/2060108188.webp",
   "round": 5
  },
+ "izvlačenje": {
+  "prompt": "Cute 3D clay style icon of a hand pulling a folded paper ticket out of a big glass bowl full of tickets, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a hand pulling a folded paper ticket out of a big glass bowl full of tickets",
+  "file": "cand-redo/izvlačenje/1362338094.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "izvod": {
   "prompt": "Cute 3D clay style icon of a smooth curve graph with a straight tangent line touching it at one point and an arrow, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a smooth curve graph with a straight tangent line touching it at one point and an arrow",
@@ -6284,6 +6424,13 @@
   "subject": "a single golden star standing alone on a pedestal among plain grey stones",
   "file": "cand/jedini/377846837.webp",
   "round": 5
+ },
+ "jedinica": {
+  "prompt": "Cute 3D clay style icon of a big clay number 1 standing upright, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a big clay number 1 standing upright",
+  "file": "cand-redo/jedinica/139181225.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "jedino": {
   "prompt": "Cute 3D clay style icon of a single lonely red apple on a plate with a bright arrow pointing at it, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -6898,6 +7045,13 @@
   "subject": "a golden padlock with a curved shackle",
   "file": "katanac_00001_.png"
  },
+ "katastrofa": {
+  "prompt": "Cute 3D clay style icon of a big tornado tearing roofs off small houses with debris flying, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a big tornado tearing roofs off small houses with debris flying",
+  "file": "cand-redo/katastrofa/2431123985.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "kategorija": {
   "prompt": "Cute 3D clay style icon of a set of colorful boxes sorted by shape and color with labels, a friendly kid sorting toys into them, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a set of colorful boxes sorted by shape and color with labels, a friendly kid sorting toys into them",
@@ -7180,6 +7334,13 @@
   "file": "cand/klasičan/3606576142.webp",
   "round": 5
  },
+ "klavijatura": {
+  "prompt": "Cute 3D clay style icon of a computer keyboard with rows of grey keys, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a computer keyboard with rows of grey keys",
+  "file": "cand-redo/klavijatura/2151239716.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "klavir": {
   "prompt": "Cute 3D clay style icon of a small upright piano with white and black keys, brown wood, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a small upright piano with white and black keys, brown wood",
@@ -7260,6 +7421,13 @@
   "subject": "a friendly kid slipping on a banana peel with feet in the air, motion lines and a wet floor sign",
   "file": "cand/klizav/2538552494.webp",
   "round": 5
+ },
+ "kliše": {
+  "prompt": "Cute 3D clay style icon of a rubber stamp and a row of identical stamped smiley faces on paper, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a rubber stamp and a row of identical stamped smiley faces on paper",
+  "file": "cand-redo/kliše/183000390.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "kljun": {
   "prompt": "Cute 3D clay style icon of a large orange-yellow toucan beak shown alone, big curved hollow beak, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -7429,6 +7597,13 @@
   "subject": "a friendly kid with a magnifying glass looking at a shelf of neatly arranged stamps, coins and figurines",
   "file": "cand/kolekcionar/3500073823.webp",
   "round": 5
+ },
+ "koleno": {
+  "prompt": "Cute 3D clay style icon of a friendly kid full figure in shorts kneeling on one knee, the knee covered with a round red bandage, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a friendly kid full figure in shorts kneeling on one knee, the knee covered with a round red bandage",
+  "file": "cand-redo/koleno/3311475494.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "kolevka": {
   "prompt": "Cute 3D clay style icon of a small wooden rocking baby cradle on curved rockers with a pink blanket, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -7645,6 +7820,13 @@
   "file": "cand/konfederacija/3058648243.webp",
   "round": 5
  },
+ "konferencija": {
+  "prompt": "Cute 3D clay style icon of a speaker at a podium with a microphone in front of rows of seated listeners and a big screen, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a speaker at a podium with a microphone in front of rows of seated listeners and a big screen",
+  "file": "cand-redo/konferencija/594155822.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "konflikt": {
   "prompt": "Cute 3D clay style icon of two friendly kids pulling opposite ends of the same toy, with lightning sparks and angry faces between them, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "two friendly kids pulling opposite ends of the same toy, with lightning sparks and angry faces between them",
@@ -7731,6 +7913,13 @@
   "file": "cand/kontrast/2137585373.webp",
   "round": 5
  },
+ "kontrola": {
+  "prompt": "Cute 3D clay style icon of a friendly inspector full figure with a clipboard checking boxes on a conveyor with a green checkmark, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a friendly inspector full figure with a clipboard checking boxes on a conveyor with a green checkmark",
+  "file": "cand-redo/kontrola/2633870280.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "kontrolisati": {
   "prompt": "Cute 3D clay style icon of a friendly kid with a magnifier and a checklist checking an item, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a friendly kid with a magnifier and a checklist checking an item",
@@ -7742,6 +7931,13 @@
   "subject": "several canned food tins stacked on a shelf with colorful plain labels",
   "file": "cand/konzerva/1340707460.webp",
   "round": 5
+ },
+ "konzerviran": {
+  "prompt": "Cute 3D clay style icon of a glass jar of preserved pickled cucumbers with a metal lid and a tin can of food next to it, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a glass jar of preserved pickled cucumbers with a metal lid and a tin can of food next to it",
+  "file": "cand-redo/konzerviran/2997314829.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "konzul": {
   "prompt": "Cute 3D clay style icon of a friendly man in a suit with a diplomatic sash standing next to a flag and an official stamp, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -7787,6 +7983,13 @@
   "subject": "a green island of dry land with a palm tree and mountains, surrounded by blue sea water",
   "file": "cand/kopno/384734816.webp",
   "round": 5
+ },
+ "korak": {
+  "prompt": "Cute 3D clay style icon of a friendly kid full figure taking one big step forward, one leg in front, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a friendly kid full figure taking one big step forward, one leg in front",
+  "file": "cand-redo/korak/2031007511.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "koral": {
   "prompt": "Cute 3D clay style icon of a branching orange coral, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -7947,6 +8150,13 @@
   "subject": "a thin flat light blue button-up dress shirt with a collar and long sleeves, laid flat",
   "file": "košulja_00002_.png"
  },
+ "koža": {
+  "prompt": "Cute 3D clay style icon of a friendly hand and forearm close up showing smooth skin with a dab of white cream, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a friendly hand and forearm close up showing smooth skin with a dab of white cream",
+  "file": "cand-redo/koža/2024307566.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "krafna": {
   "prompt": "Cute 3D clay style icon of a pink-glazed donut with colorful sprinkles, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a pink-glazed donut with colorful sprinkles",
@@ -8002,6 +8212,13 @@
   "subject": "a short pencil next to a long pencil with an arrow pointing at the short one",
   "file": "cand/kratak/1753908535.webp",
   "round": 5
+ },
+ "kratko": {
+  "prompt": "Cute 3D clay style icon of a short pencil stub next to a long pencil, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a short pencil stub next to a long pencil",
+  "file": "cand-redo/kratko/362392835.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "krava": {
   "prompt": "Cute 3D clay style icon of a black and white spotted cow, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -8625,6 +8842,13 @@
   "file": "cand/lampa/3779746132.webp",
   "round": 5
  },
+ "lampica": {
+  "prompt": "Cute 3D clay style icon of a small glowing round light bulb on a little string of a lamp, soft warm yellow light, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a small glowing round light bulb on a little string of a lamp, soft warm yellow light",
+  "file": "cand-redo/lampica/2088044647.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "lan": {
   "prompt": "Cute 3D clay style icon of a blooming flax plant with small blue flowers and a skein of linen thread beside a woven cloth, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid warm orange background, no text",
   "subject": "a blooming flax plant with small blue flowers and a skein of linen thread beside a woven cloth",
@@ -8805,6 +9029,13 @@
   "file": "cand/leto/3314840060.webp",
   "round": 5
  },
+ "leukemija": {
+  "prompt": "Cute 3D clay style icon of a bald friendly kid patient in a hospital bed with an IV drip, holding a teddy bear, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a bald friendly kid patient in a hospital bed with an IV drip, holding a teddy bear",
+  "file": "cand-redo/leukemija/1076235389.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "levi": {
   "prompt": "Cute 3D clay style icon of a friendly kid raising the left hand with a big arrow pointing left, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a friendly kid raising the left hand with a big arrow pointing left",
@@ -8968,6 +9199,13 @@
   "prompt": "Cute 3D clay style icon of a friendly kid licking a big ice cream cone, wearing a t-shirt and shorts, full figure, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a friendly kid licking a big ice cream cone, wearing a t-shirt and shorts, full figure",
   "file": "lizati_00001_.png"
+ },
+ "ličan": {
+  "prompt": "Cute 3D clay style icon of a friendly boy full figure looking at his smartphone and shielding the screen from view with his other hand, secretive, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a friendly boy full figure looking at his smartphone and shielding the screen from view with his other hand, secretive",
+  "file": "cand-redo/ličan/2285718757.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "ličiti": {
   "prompt": "Cute 3D clay style icon of two identical twin kids wearing the same clothes standing side by side, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -9188,6 +9426,13 @@
   "subject": "a friendly kid holding a big golden key beside a computer screen with a padlock and dots in a row",
   "file": "cand/lozinka/1965636916.webp",
   "round": 5
+ },
+ "loš": {
+  "prompt": "Cute 3D clay style icon of a friendly kid full figure giving a big thumbs down with a disappointed face, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a friendly kid full figure giving a big thumbs down with a disappointed face",
+  "file": "cand-redo/loš/4224483838.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "loše": {
   "prompt": "Cute 3D clay style icon of a friendly kid with a sad face giving a thumbs down, a red cross floating beside, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -9448,6 +9693,13 @@
   "file": "cand/manija/440141945.webp",
   "round": 5
  },
+ "manijak": {
+  "prompt": "Cute 3D clay style icon of a crazy-eyed cartoon man full figure with wild messy hair and a wide manic grin, holding a big knife behind his back, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a crazy-eyed cartoon man full figure with wild messy hair and a wide manic grin, holding a big knife behind his back",
+  "file": "cand-redo/manijak/1691616983.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "manikir": {
   "prompt": "Cute 3D clay style icon of a friendly woman with her hand on a table having shiny colorful nails painted with a small nail polish bottle, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a friendly woman with her hand on a table having shiny colorful nails painted with a small nail polish bottle",
@@ -9465,6 +9717,13 @@
   "subject": "a friendly puppeteer kid pulling strings of a wooden puppet that moves its arms",
   "file": "cand/manipulisati/4194000068.webp",
   "round": 5
+ },
+ "manjak": {
+  "prompt": "Cute 3D clay style icon of an almost empty store shelf with just one can left, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "an almost empty store shelf with just one can left",
+  "file": "cand-redo/manjak/719635854.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "manjina": {
   "prompt": "Cute 3D clay style icon of a crowd of many blue kids with one small group of three orange kids standing apart on the side, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -9725,6 +9984,13 @@
   "file": "cand/mehanizam/3716584653.webp",
   "round": 5
  },
+ "mehur": {
+  "prompt": "Cute 3D clay style icon of a big shiny soap bubble floating with rainbow reflections, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a big shiny soap bubble floating with rainbow reflections",
+  "file": "cand-redo/mehur/1713374997.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "mek": {
   "prompt": "Cute 3D clay style icon of a soft fluffy pillow being gently squeezed by a hand, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a soft fluffy pillow being gently squeezed by a hand",
@@ -9864,6 +10130,13 @@
   "subject": "a friendly kid with a lightbulb inside a speech bubble linked by an arrow to a bird, a symbolic picture",
   "file": "cand/metafora/943065033.webp",
   "round": 5
+ },
+ "metak": {
+  "prompt": "Cute 3D clay style icon of a single brass bullet cartridge standing upright, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a single brass bullet cartridge standing upright",
+  "file": "cand-redo/metak/4044452399.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "metal": {
   "prompt": "Cute 3D clay style icon of a stack of shiny silver metal bars and a gear, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -10483,6 +10756,13 @@
   "file": "cand/mrljav/3639335526.webp",
   "round": 5
  },
+ "mrtvac": {
+  "prompt": "Cute 3D clay style icon of a cartoon skeleton lying in an open wooden coffin, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a cartoon skeleton lying in an open wooden coffin",
+  "file": "cand-redo/mrtvac/3286533658.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "mrziti": {
   "prompt": "Cute 3D clay style icon of a grumpy kid with crossed arms, a dark cloud and a broken heart with a frown, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a grumpy kid with crossed arms, a dark cloud and a broken heart with a frown",
@@ -10770,6 +11050,13 @@
   "file": "cand/najaviti/807092193.webp",
   "round": 5
  },
+ "najlon": {
+  "prompt": "Cute 3D clay style icon of a transparent plastic shopping bag, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a transparent plastic shopping bag",
+  "file": "cand-redo/najlon/2711896121.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "najzad": {
   "prompt": "Cute 3D clay style icon of a friendly kid at the finish ribbon with relief and a stopwatch, a big sigh cloud, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a friendly kid at the finish ribbon with relief and a stopwatch, a big sigh cloud",
@@ -10906,6 +11193,13 @@
   "file": "cand/napraviti/3971655859.webp",
   "round": 5
  },
+ "napred": {
+  "prompt": "Cute 3D clay style icon of a friendly kid full figure walking forward toward the viewer with a big green arrow on the ground pointing forward, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a friendly kid full figure walking forward toward the viewer with a big green arrow on the ground pointing forward",
+  "file": "cand-redo/napred/875461817.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "naprstak": {
   "prompt": "Cute 3D clay style icon of a metal sewing thimble on a fingertip with a needle, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a metal sewing thimble on a fingertip with a needle",
@@ -11007,6 +11301,13 @@
   "file": "cand/naselje/4169504837.webp",
   "round": 5
  },
+ "nasilje": {
+  "prompt": "Cute 3D clay style icon of a big angry bully kid full figure pushing a smaller kid who is falling down, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a big angry bully kid full figure pushing a smaller kid who is falling down",
+  "file": "cand-redo/nasilje/1418236236.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "naslediti": {
   "prompt": "Cute 3D clay style icon of a friendly kid receiving a big treasure chest and a key from an old grandpa figure, a family tree, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a friendly kid receiving a big treasure chest and a key from an old grandpa figure, a family tree",
@@ -11088,6 +11389,13 @@
   "file": "cand/navesti/185934265.webp",
   "round": 5
  },
+ "navika": {
+  "prompt": "Cute 3D clay style icon of a friendly kid full figure brushing teeth in front of a mirror, a calendar with checkmarks on every day behind, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a friendly kid full figure brushing teeth in front of a mirror, a calendar with checkmarks on every day behind",
+  "file": "cand-redo/navika/1891980842.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "navlaka": {
   "prompt": "Cute 3D clay style icon of a patterned duvet cover being pulled over a folded quilt, with a zipper on the edge, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a patterned duvet cover being pulled over a folded quilt, with a zipper on the edge",
@@ -11135,11 +11443,25 @@
   "file": "cand/naš/1553129947.webp",
   "round": 5
  },
+ "naškoditi": {
+  "prompt": "Cute 3D clay style icon of a mischievous kid full figure pulling a chair away from behind another kid who is about to sit down, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a mischievous kid full figure pulling a chair away from behind another kid who is about to sit down",
+  "file": "cand-redo/naškoditi/2538597234.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "nažalost": {
   "prompt": "Cute 3D clay style icon of a sad friendly kid in full figure holding a melted ice cream cone whose scoop has fallen onto the ground, with a small rain cloud overhead, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a sad friendly kid in full figure holding a melted ice cream cone whose scoop has fallen onto the ground, with a small rain cloud overhead",
   "file": "cand/nažalost/3161784707.webp",
   "round": 5
+ },
+ "ne": {
+  "prompt": "Cute 3D clay style icon of a big bold red diagonal X cross mark, two thick crossed red bars, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a big bold red diagonal X cross mark, two thick crossed red bars",
+  "file": "cand-redo/ne/3615523815.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "nebo": {
   "prompt": "Cute 3D clay style icon of a blue sky with fluffy white clouds and a bright sun, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -11266,11 +11588,25 @@
   "file": "cand/nekretnina/75967976.webp",
   "round": 5
  },
+ "nemati": {
+  "prompt": "Cute 3D clay style icon of a friendly kid full figure holding open an empty brown wallet upside down, a moth flying out of it, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a friendly kid full figure holding open an empty brown wallet upside down, a moth flying out of it",
+  "file": "cand-redo/nemati/2511206163.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "nemilosrdan": {
   "prompt": "Cute 3D clay style icon of a friendly stern queen on a throne with a cold face, a sword and a cold stone wall, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a friendly stern queen on a throne with a cold face, a sword and a cold stone wall",
   "file": "cand/nemilosrdan/1553978729.webp",
   "round": 5
+ },
+ "nemoguć": {
+  "prompt": "Cute 3D clay style icon of a friendly kid full figure trying to push a huge mountain with both hands, sweating, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a friendly kid full figure trying to push a huge mountain with both hands, sweating",
+  "file": "cand-redo/nemoguć/4103638244.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "nemogućnost": {
   "prompt": "Cute 3D clay style icon of a friendly kid facing a huge tall wall too high to climb, with a big red cross sign and a closed padlock, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -11440,6 +11776,13 @@
   "file": "cand/nesretan/1223911584.webp",
   "round": 5
  },
+ "nesreća": {
+  "prompt": "Cute 3D clay style icon of a small car crashed into a lamp post with a crumpled bumper and steam, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a small car crashed into a lamp post with a crumpled bumper and steam",
+  "file": "cand-redo/nesreća/3136342644.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "nestati": {
   "prompt": "Cute 3D clay style icon of a magician hat with a rabbit fading into sparkles and dotted outlines, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a magician hat with a rabbit fading into sparkles and dotted outlines",
@@ -11560,6 +11903,13 @@
   "file": "cand/nigde/4149986231.webp",
   "round": 5
  },
+ "nijansa": {
+  "prompt": "Cute 3D clay style icon of a fan of paint color swatch cards showing many shades of blue from light to dark, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a fan of paint color swatch cards showing many shades of blue from light to dark",
+  "file": "cand-redo/nijansa/1575694885.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "nijedan": {
   "prompt": "Cute 3D clay style icon of an empty round basket with a single big red zero-like ring symbol hovering above it, and a friendly kid shrugging with open empty hands, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "an empty round basket with a single big red zero-like ring symbol hovering above it, and a friendly kid shrugging with open empty hands",
@@ -11594,6 +11944,13 @@
   "subject": "a friendly cartoon troll with an ugly sly grin sticking out a tongue and hiding a stolen purse behind its back",
   "file": "cand/nitkov/2617603505.webp",
   "round": 5
+ },
+ "nivo": {
+  "prompt": "Cute 3D clay style icon of a glass of water with marks on the side showing the water level, a yellow line at the water surface, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a glass of water with marks on the side showing the water level, a yellow line at the water surface",
+  "file": "cand-redo/nivo/3648654527.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "niz": {
   "prompt": "Cute 3D clay style icon of a long row of colorful beads strung on a thread, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -11669,6 +12026,13 @@
   "subject": "a friendly ruler beside a perfect row of identical blocks and a balance scale in equal position",
   "file": "cand/norma/56062810.webp",
   "round": 5
+ },
+ "normala": {
+  "prompt": "Cute 3D clay style icon of a vertical line standing straight on a horizontal line forming a right angle with a small square corner mark, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a vertical line standing straight on a horizontal line forming a right angle with a small square corner mark",
+  "file": "cand-redo/normala/165959067.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "normalan": {
   "prompt": "Cute 3D clay style icon of a friendly kid with a calm neutral smile giving an okay hand sign, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -11884,6 +12248,13 @@
   "subject": "a hand with crossed fingers held up",
   "file": "cand/obećavati/4279283170.webp",
   "round": 5
+ },
+ "obilazak": {
+  "prompt": "Cute 3D clay style icon of a road with a detour sign and a car driving around a road block on a curved road, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a road with a detour sign and a car driving around a road block on a curved road",
+  "file": "cand-redo/obilazak/1045612853.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "obilje": {
   "prompt": "Cute 3D clay style icon of a table overflowing with food baskets, fruit, bread, cheese and a big wine jug, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -12490,10 +12861,24 @@
   "subject": "an empty ornate golden picture frame with nothing inside, transparent center",
   "file": "okvir_00002_.png"
  },
+ "olimpijski": {
+  "prompt": "Cute 3D clay style icon of the five interlocking Olympic rings in blue, yellow, black, green and red, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid warm orange background, no text",
+  "subject": "the five interlocking Olympic rings in blue, yellow, black, green and red",
+  "file": "cand-redo/olimpijski/550888213.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "olovka": {
   "prompt": "Cute 3D clay style icon of a yellow wooden pencil with a sharpened tip and a pink eraser on the end, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a yellow wooden pencil with a sharpened tip and a pink eraser on the end",
   "file": "olovka_00001_.png"
+ },
+ "olovo": {
+  "prompt": "Cute 3D clay style icon of a stack of heavy dull grey lead metal bars, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a stack of heavy dull grey lead metal bars",
+  "file": "cand-redo/olovo/2252681765.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "oltar": {
   "prompt": "Cute 3D clay style icon of a church altar with a white cloth, two candles and a cross, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -12511,11 +12896,32 @@
   "file": "cand/omekšivač/3845751545.webp",
   "round": 5
  },
+ "omesti": {
+  "prompt": "Cute 3D clay style icon of a friendly kid trying to read a book while a barking dog jumps at the book, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a friendly kid trying to read a book while a barking dog jumps at the book",
+  "file": "cand-redo/omesti/1812358679.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "ometanje": {
   "prompt": "Cute 3D clay style icon of a friendly kid blocking another kid with a wall of cardboard boxes, a hand raised and a stop sign, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a friendly kid blocking another kid with a wall of cardboard boxes, a hand raised and a stop sign",
   "file": "cand/ometanje/1836167164.webp",
   "round": 5
+ },
+ "on": {
+  "prompt": "Cute 3D clay style icon of two friendly kids full figure, a girl on the left pointing her finger at a boy standing on the right, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "two friendly kids full figure, a girl on the left pointing her finger at a boy standing on the right",
+  "file": "cand-redo/on/591778682.webp",
+  "round": 5,
+  "checked": "claude"
+ },
+ "ona": {
+  "prompt": "Cute 3D clay style icon of two friendly girls full figure, one girl on the left pointing her finger at the other girl standing on the right, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "two friendly girls full figure, one girl on the left pointing her finger at the other girl standing on the right",
+  "file": "cand-redo/ona/2698908231.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "onako": {
   "prompt": "Cute 3D clay style icon of a friendly kid pointing to the side with a hand showing that way with a small sparkle, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -12759,11 +13165,18 @@
   "round": 5
  },
  "oružje": {
-  "prompt": "Cute 3D clay style icon of a wooden toy shield with a red cross in front of a small castle tower, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
-  "subject": "a wooden toy shield with a red cross in front of a small castle tower",
-  "file": "cand/oružje/984514402.webp",
+  "prompt": "Cute 3D clay style icon of a crossed sword and battle axe, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a crossed sword and battle axe",
+  "file": "cand-redo/oružje/1176401465.webp",
   "round": 5,
-  "comment": "тут должен быть меч и топор"
+  "checked": "claude"
+ },
+ "os": {
+  "prompt": "Cute 3D clay style icon of a globe spinning around a tilted metal axis rod running through its poles, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a globe spinning around a tilted metal axis rod running through its poles",
+  "file": "cand-redo/os/3128693332.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "osa": {
   "prompt": "Cute 3D clay style icon of a yellow and black striped wasp, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -12835,6 +13248,13 @@
   "subject": "a single adult person standing, full figure",
   "file": "cand/osoba/4091878025.webp",
   "round": 5
+ },
+ "osovina": {
+  "prompt": "Cute 3D clay style icon of two wooden wheels connected by a long metal axle rod, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "two wooden wheels connected by a long metal axle rod",
+  "file": "cand-redo/osovina/2362804030.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "osramotiti": {
   "prompt": "Cute 3D clay style icon of a friendly kid with a dirty ink stain on a white shirt and a sad shy face covering the cheeks, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -12954,6 +13374,13 @@
   "file": "cand/otkad/3709252432.webp",
   "round": 5
  },
+ "otkaz": {
+  "prompt": "Cute 3D clay style icon of a sad office worker full figure carrying a cardboard box with a plant and a mug out of an office door, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a sad office worker full figure carrying a cardboard box with a plant and a mug out of an office door",
+  "file": "cand-redo/otkaz/2342128839.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "otkriti": {
   "prompt": "Cute 3D clay style icon of a friendly kid in full figure lifting a cloth off an old treasure chest to reveal glowing gold coins, with sparkles around, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a friendly kid in full figure lifting a cloth off an old treasure chest to reveal glowing gold coins, with sparkles around",
@@ -12983,6 +13410,13 @@
   "subject": "a pile of trash bags and food scraps such as a fish bone and an apple core next to a bin",
   "file": "cand/otpadak/927063287.webp",
   "round": 5
+ },
+ "otpasti": {
+  "prompt": "Cute 3D clay style icon of a yellow autumn leaf falling off a tree branch, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a yellow autumn leaf falling off a tree branch",
+  "file": "cand-redo/otpasti/1040971153.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "otpor": {
   "prompt": "Cute 3D clay style icon of a friendly kid pushing a big boulder with an opposing arrow, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -13030,6 +13464,13 @@
   "prompt": "Cute 3D clay style icon of a friendly kid opening a wooden door wide, wearing a t-shirt and shorts, full figure, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a friendly kid opening a wooden door wide, wearing a t-shirt and shorts, full figure",
   "file": "otvarati_00001_.png"
+ },
+ "otvarač": {
+  "prompt": "Cute 3D clay style icon of a metal bottle opener tool lying next to a bottle cap, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a metal bottle opener tool lying next to a bottle cap",
+  "file": "cand-redo/otvarač/509927197.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "otvor": {
   "prompt": "Cute 3D clay style icon of a friendly round hole in a wooden board with a small mouse peeking out and light shining through, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -13082,6 +13523,13 @@
   "subject": "a white humidifier on a table emitting a fine cloud of mist into the air",
   "file": "cand/ovlaživač/3711413200.webp",
   "round": 5
+ },
+ "ovo": {
+  "prompt": "Cute 3D clay style icon of a friendly hand with the index finger touching a red apple lying on a table, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a friendly hand with the index finger touching a red apple lying on a table",
+  "file": "cand-redo/ovo/674983090.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "ovsen": {
   "prompt": "Cute 3D clay style icon of a bowl of oat flakes with a spoon and a few oat stalks beside it, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -13190,11 +13638,25 @@
   "file": "cand/oženiti/2203180857.webp",
   "round": 5
  },
+ "ožiljak": {
+  "prompt": "Cute 3D clay style icon of a friendly man's face with a long scar across the cheek, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a friendly man's face with a long scar across the cheek",
+  "file": "cand-redo/ožiljak/2038706638.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "pacijent": {
   "prompt": "Cute 3D clay style icon of a friendly kid patient sitting on a clinic bed with a bandage on the arm and a thermometer, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a friendly kid patient sitting on a clinic bed with a bandage on the arm and a thermometer",
   "file": "cand/pacijent/1748159119.webp",
   "round": 5
+ },
+ "pacijentkinja": {
+  "prompt": "Cute 3D clay style icon of a woman patient in a hospital gown sitting on a hospital bed with a bandaged arm, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a woman patient in a hospital gown sitting on a hospital bed with a bandaged arm",
+  "file": "cand-redo/pacijentkinja/2000531530.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "pacov": {
   "prompt": "Cute 3D clay style icon of grey rat with long pink tail, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -13291,6 +13753,13 @@
   "file": "cand/pamćenje/3425741733.webp",
   "round": 5
  },
+ "panika": {
+  "prompt": "Cute 3D clay style icon of a panicking friendly kid full figure running with hands up in the air, sweat drops flying, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a panicking friendly kid full figure running with hands up in the air, sweat drops flying",
+  "file": "cand-redo/panika/3801902329.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "pantalone": {
   "prompt": "Cute 3D clay style icon of a pair of blue trousers, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a pair of blue trousers",
@@ -13376,11 +13845,25 @@
   "file": "cand/paralelan/83112357.webp",
   "round": 5
  },
+ "paralizovati": {
+  "prompt": "Cute 3D clay style icon of a man full figure sitting in a wheelchair, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a man full figure sitting in a wheelchair",
+  "file": "cand-redo/paralizovati/1803833979.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "paranoja": {
   "prompt": "Cute 3D clay style icon of a friendly kid peeking nervously through curtains with wide eyes, with many watching eyes in the walls, and sweat drops, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a friendly kid peeking nervously through curtains with wide eyes, with many watching eyes in the walls, and sweat drops",
   "file": "cand/paranoja/4198346683.webp",
   "round": 5
+ },
+ "paravan": {
+  "prompt": "Cute 3D clay style icon of a tall folding room divider screen made of exactly three hinged wooden panels with floral fabric, standing zigzag, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a tall folding room divider screen made of exactly three hinged wooden panels with floral fabric, standing zigzag",
+  "file": "cand-redo/paravan/1383633508.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "parazit": {
   "prompt": "Cute 3D clay style icon of a tiny friendly tick bug sitting on a big sleeping animal and sucking, with a magnifying glass, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -13464,6 +13947,13 @@
   "prompt": "Cute 3D clay style icon of a white plate of spaghetti pasta with tomato sauce and a fork, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a white plate of spaghetti pasta with tomato sauce and a fork",
   "file": "pasta_00001_.png"
+ },
+ "pasti": {
+  "prompt": "Cute 3D clay style icon of a friendly kid full figure tripping over a stone and falling forward, arms out, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a friendly kid full figure tripping over a stone and falling forward, arms out",
+  "file": "cand-redo/pasti/266441491.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "pastir": {
   "prompt": "Cute 3D clay style icon of a friendly shepherd with a staff and a sheep, full figure, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -13561,6 +14051,13 @@
   "subject": "a friendly bearded man in a turban and long embroidered robe sitting on a plush cushion, holding a golden coffee pot, full figure",
   "file": "cand/paša/2004338077.webp",
   "round": 5
+ },
+ "pašteta": {
+  "prompt": "Cute 3D clay style icon of an open small round tin of smooth pink meat pate with a knife spreading it on bread, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "an open small round tin of smooth pink meat pate with a knife spreading it on bread",
+  "file": "cand-redo/pašteta/3620061369.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "paštrnak": {
   "prompt": "Cute 3D clay style icon of a pale cream parsnip root with green leafy tops on a wooden board, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -13899,6 +14396,13 @@
   "subject": "an open-air market stall with crates of colorful fruit and vegetables under a striped awning",
   "file": "cand/pijaca/2304101030.webp",
   "round": 5
+ },
+ "pijan": {
+  "prompt": "Cute 3D clay style icon of a drunk man full figure with red nose and cheeks, staggering, holding a wine bottle, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a drunk man full figure with red nose and cheeks, staggering, holding a wine bottle",
+  "file": "cand-redo/pijan/3096846302.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "pijanac": {
   "prompt": "Cute 3D clay style icon of a friendly man with red cheeks swaying with wobbly dizzy spirals around the head, holding a bottle, full figure, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -14372,6 +14876,13 @@
   "file": "cand/podvig/2201056670.webp",
   "round": 5
  },
+ "poenta": {
+  "prompt": "Cute 3D clay style icon of a target with an arrow hitting exactly the bullseye in the centre, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a target with an arrow hitting exactly the bullseye in the centre",
+  "file": "cand-redo/poenta/1265885703.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "poezija": {
   "prompt": "Cute 3D clay style icon of a friendly poet kid with a feather pen and an open book, floating rhymes of hearts and flowers, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a friendly poet kid with a feather pen and an open book, floating rhymes of hearts and flowers",
@@ -14395,6 +14906,13 @@
   "subject": "an arrow hitting the exact centre of a target, with a small starburst and a friendly kid cheering beside it",
   "file": "cand/pogoditi/2534445522.webp",
   "round": 5
+ },
+ "pogon": {
+  "prompt": "Cute 3D clay style icon of a car engine with pistons, belts and gears, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a car engine with pistons, belts and gears",
+  "file": "cand-redo/pogon/108252297.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "pogreb": {
   "prompt": "Cute 3D clay style icon of a friendly quiet graveyard with a small stone and flowers, a candle and a gentle white dove, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -14617,6 +15135,13 @@
   "subject": "a pink and a blue symbol of gender shapes drawn as two simple circles with plus arrows",
   "file": "cand/polni/206377569.webp",
   "round": 5
+ },
+ "polovina": {
+  "prompt": "Cute 3D clay style icon of an orange cut exactly in half, the two halves side by side, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "an orange cut exactly in half, the two halves side by side",
+  "file": "cand-redo/polovina/708843262.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "položaj": {
   "prompt": "Cute 3D clay style icon of a map with a red pin and a compass, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -14970,6 +15495,13 @@
   "file": "cand/poslovica/3914667149.webp",
   "round": 5
  },
+ "poslužavnik": {
+  "prompt": "Cute 3D clay style icon of a large empty round silver serving tray seen from above at an angle, with raised rim and two handles, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a large empty round silver serving tray seen from above at an angle, with raised rim and two handles",
+  "file": "cand-redo/poslužavnik/1897525986.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "posmatranje": {
   "prompt": "Cute 3D clay style icon of a friendly kid looking through binoculars at a bird on a branch, writing on a notepad, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a friendly kid looking through binoculars at a bird on a branch, writing on a notepad",
@@ -15089,6 +15621,13 @@
   "file": "cand/potok/3393630580.webp",
   "round": 5
  },
+ "potomak": {
+  "prompt": "Cute 3D clay style icon of a grandfather, a father and a little boy standing in a row, the little boy in front, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a grandfather, a father and a little boy standing in a row, the little boy in front",
+  "file": "cand-redo/potomak/273269974.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "potpis": {
   "prompt": "Cute 3D clay style icon of a pen signing a curly line on a paper with a stamp, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a pen signing a curly line on a paper with a stamp",
@@ -15105,6 +15644,13 @@
   "prompt": "Cute 3D clay style icon of a friendly army officer in a green uniform with a peaked cap and shoulder stripes, full figure, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a friendly army officer in a green uniform with a peaked cap and shoulder stripes, full figure",
   "file": "potpukovnik_00001_.png"
+ },
+ "potpun": {
+  "prompt": "Cute 3D clay style icon of a completely full jar packed with colorful candies to the very top, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a completely full jar packed with colorful candies to the very top",
+  "file": "cand-redo/potpun/3690707560.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "potpuno": {
   "prompt": "Cute 3D clay style icon of a perfectly full round circle glowing completely filled with color, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -15166,6 +15712,13 @@
   "file": "cand/povest/2641689160.webp",
   "round": 5
  },
+ "povećavati": {
+  "prompt": "Cute 3D clay style icon of three balloons in a row, small, medium and big, growing in size, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "three balloons in a row, small, medium and big, growing in size",
+  "file": "cand-redo/povećavati/1479211638.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "povoljan": {
   "prompt": "Cute 3D clay style icon of a friendly sunny day scene: a green traffic light and a thumbs up above a small happy sailboat on calm water, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a friendly sunny day scene: a green traffic light and a thumbs up above a small happy sailboat on calm water",
@@ -15207,6 +15760,13 @@
   "subject": "a flat table surface with a bright arrow sliding across it",
   "file": "cand/površina/2232446925.webp",
   "round": 5
+ },
+ "površinski": {
+  "prompt": "Cute 3D clay style icon of a leaf floating on the surface of calm water, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid warm orange background, no text",
+  "subject": "a leaf floating on the surface of calm water",
+  "file": "cand-redo/površinski/2711328422.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "pozadi": {
   "prompt": "Cute 3D clay style icon of a cat hiding behind a large cardboard box with only its ears and tail peeking out, with an arrow pointing to the back of the box, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -15283,6 +15843,13 @@
   "subject": "a friendly beginner kid at the first step of a staircase with a big backpack and a smile",
   "file": "cand/početnik/1750973673.webp",
   "round": 5
+ },
+ "počinjati": {
+  "prompt": "Cute 3D clay style icon of a friendly runner kid full figure at the start line pushing off from the starting blocks, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a friendly runner kid full figure at the start line pushing off from the starting blocks",
+  "file": "cand-redo/počinjati/3530338257.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "pošta": {
   "prompt": "Cute 3D clay style icon of a small post office building with a yellow postal horn sign, and a big white envelope standing in front of it, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -15375,6 +15942,13 @@
   "subject": "a friendly kid walking side by side with a smiling dog on a path, sharing an ice cream",
   "file": "cand/pratilac/3394490748.webp",
   "round": 5
+ },
+ "pratiti": {
+  "prompt": "Cute 3D clay style icon of a friendly detective kid full figure following a trail of footprints with a magnifying glass, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a friendly detective kid full figure following a trail of footprints with a magnifying glass",
+  "file": "cand-redo/pratiti/4236185866.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "pravi": {
   "prompt": "Cute 3D clay style icon of a shiny genuine gold coin with a check mark seal next to a dull fake coin, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -15601,6 +16175,13 @@
   "file": "cand/prekosutra/3474183908.webp",
   "round": 5
  },
+ "prekrivač": {
+  "prompt": "Cute 3D clay style icon of a thick colorful patchwork bedspread draped over a bed, covering it completely, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a thick colorful patchwork bedspread draped over a bed, covering it completely",
+  "file": "cand-redo/prekrivač/1634612713.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "prelep": {
   "prompt": "Cute 3D clay style icon of a stunning sunset over a calm sea with mountains, a golden sun and a pink sky with soft glowing clouds, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a stunning sunset over a calm sea with mountains, a golden sun and a pink sky with soft glowing clouds",
@@ -15744,6 +16325,13 @@
   "subject": "an open dictionary with a page of translated words",
   "file": "cand/prevod/1324976412.webp",
   "round": 5
+ },
+ "prezime": {
+  "prompt": "Cute 3D clay style icon of a mailbox with a family nameplate and a family of four standing beside it, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a mailbox with a family nameplate and a family of four standing beside it",
+  "file": "cand-redo/prezime/1823577503.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "prezir": {
   "prompt": "Cute 3D clay style icon of a friendly kid raising the chin and looking down the nose with narrowed eyes at a small crumpled paper, with a sneer, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -15912,6 +16500,20 @@
   "file": "cand/pristojan/3877666143.webp",
   "round": 5
  },
+ "pristojnost": {
+  "prompt": "Cute 3D clay style icon of a gentleman full figure in a suit politely raising his hat and bowing, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a gentleman full figure in a suit politely raising his hat and bowing",
+  "file": "cand-redo/pristojnost/356315484.webp",
+  "round": 5,
+  "checked": "claude"
+ },
+ "pristup": {
+  "prompt": "Cute 3D clay style icon of a friendly kid full figure walking up a wheelchair ramp to an open door, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a friendly kid full figure walking up a wheelchair ramp to an open door",
+  "file": "cand-redo/pristup/1976883460.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "prisustvo": {
   "prompt": "Cute 3D clay style icon of a friendly kid raising a hand with a check mark next to a name tag, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a friendly kid raising a hand with a check mark next to a name tag",
@@ -15923,6 +16525,13 @@
   "subject": "a friendly kid in a classroom raising a hand to say here, with a bright check mark floating over the head and an attendance list",
   "file": "cand/prisutnost/4172504700.webp",
   "round": 5
+ },
+ "pritvor": {
+  "prompt": "Cute 3D clay style icon of a man full figure behind jail cell bars holding the bars, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a man full figure behind jail cell bars holding the bars",
+  "file": "cand-redo/pritvor/4032158749.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "privrženost": {
   "prompt": "Cute 3D clay style icon of a friendly dog sitting next to its owner with a tied heart-shaped leash, pressing close with a heart, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -16049,6 +16658,13 @@
   "prompt": "Cute 3D clay style icon of a small shop building with a striped awning and a display window, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a small shop building with a striped awning and a display window",
   "file": "prodavnica_00001_.png"
+ },
+ "produkcija": {
+  "prompt": "Cute 3D clay style icon of a factory assembly line with a conveyor belt of identical toy cars and robot arms, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a factory assembly line with a conveyor belt of identical toy cars and robot arms",
+  "file": "cand-redo/produkcija/2319937989.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "produkt": {
   "prompt": "Cute 3D clay style icon of a neat cardboard box with a ribbon on a conveyor belt, a friendly kid inspecting it, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -16216,6 +16832,13 @@
   "file": "cand/prostor/1126959134.webp",
   "round": 5
  },
+ "prostorija": {
+  "prompt": "Cute 3D clay style icon of an empty room with four walls, a door and a window, seen from inside, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "an empty room with four walls, a door and a window, seen from inside",
+  "file": "cand-redo/prostorija/2858390890.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "protest": {
   "prompt": "Cute 3D clay style icon of a friendly group of kids holding colorful protest signs and raised fists marching in a street, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a friendly group of kids holding colorful protest signs and raised fists marching in a street",
@@ -16263,6 +16886,13 @@
   "subject": "a small quiet village on green hills far from a tall city skyline, with a long winding road and a tiny church",
   "file": "cand/provincija/1901130682.webp",
   "round": 5
+ },
+ "provokacija": {
+  "prompt": "Cute 3D clay style icon of a friendly kid poking a sleeping bear with a stick, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a friendly kid poking a sleeping bear with a stick",
+  "file": "cand-redo/provokacija/3823753929.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "prozor": {
   "prompt": "Cute 3D clay style icon of a window with a white frame, four glass panes and open wooden shutters, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -16527,6 +17157,20 @@
   "file": "cand/pušenje/3864779099.webp",
   "round": 5
  },
+ "pušiti": {
+  "prompt": "Cute 3D clay style icon of a man full figure smoking a cigarette with a curl of grey smoke, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a man full figure smoking a cigarette with a curl of grey smoke",
+  "file": "cand-redo/pušiti/2603838889.webp",
+  "round": 5,
+  "checked": "claude"
+ },
+ "puška": {
+  "prompt": "Cute 3D clay style icon of a hunting rifle with a wooden stock lying on its side, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a hunting rifle with a wooden stock lying on its side",
+  "file": "cand-redo/puška/3655037201.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "puž": {
   "prompt": "Cute 3D clay style icon of a garden snail with a spiral brown shell and two eye stalks, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a garden snail with a spiral brown shell and two eye stalks",
@@ -16553,6 +17197,13 @@
   "subject": "a friendly kid in a yellow hard hat working with a wrench, full figure",
   "file": "cand/rad/1058364012.webp",
   "round": 5
+ },
+ "radar": {
+  "prompt": "Cute 3D clay style icon of a big radar dish antenna on a tower, rotating, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a big radar dish antenna on a tower, rotating",
+  "file": "cand-redo/radar/1331529723.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "radijator": {
   "prompt": "Cute 3D clay style icon of a white metal radiator under a window with warm wavy heat lines rising from it, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -16743,6 +17394,13 @@
   "subject": "a pendant lamp with a warm glow hanging from a ceiling, with rays of soft light spreading into a room",
   "file": "cand/rasveta/786499631.webp",
   "round": 5
+ },
+ "rat": {
+  "prompt": "Cute 3D clay style icon of two toy soldiers facing each other with toy cannons, cannon smoke between them, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "two toy soldiers facing each other with toy cannons, cannon smoke between them",
+  "file": "cand-redo/rat/2001347485.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "ratnik": {
   "prompt": "Cute 3D clay style icon of a friendly warrior in a helmet with a round shield and a small flag, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -17051,6 +17709,13 @@
   "subject": "a box grater with a block of yellow cheese and a pile of grated cheese beside it",
   "file": "cand/rende/4017228389.webp",
   "round": 5
+ },
+ "rep": {
+  "prompt": "Cute 3D clay style icon of a big fluffy orange fox tail, the fox seen from behind, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a big fluffy orange fox tail, the fox seen from behind",
+  "file": "cand-redo/rep/3647940251.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "repa": {
   "prompt": "Cute 3D clay style icon of a white and purple turnip with green leaves, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -17388,6 +18053,13 @@
   "subject": "a single open human hand with five fingers, palm facing forward, skin tone",
   "file": "ruka_00001_.png"
  },
+ "rukav": {
+  "prompt": "Cute 3D clay style icon of a sweater with one long sleeve stretched out, the sleeve striped in bright colors, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a sweater with one long sleeve stretched out, the sleeve striped in bright colors",
+  "file": "cand-redo/rukav/2055708758.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "rukavica": {
   "prompt": "Cute 3D clay style icon of a red knitted winter mitten with a single thumb on one side, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a red knitted winter mitten with a single thumb on one side",
@@ -17439,6 +18111,20 @@
   "subject": "a round dark hole in the ground with a small mouse peeking out",
   "file": "cand/rupa/2452173459.webp",
   "round": 5
+ },
+ "rupica": {
+  "prompt": "Cute 3D clay style icon of a close up of a shirt with a button being pushed through a buttonhole, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a close up of a shirt with a button being pushed through a buttonhole",
+  "file": "cand-redo/rupica/3902357549.webp",
+  "round": 5,
+  "checked": "claude"
+ },
+ "rupija": {
+  "prompt": "Cute 3D clay style icon of an Indian rupee banknote and a few coins with the rupee currency sign, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "an Indian rupee banknote and a few coins with the rupee currency sign",
+  "file": "cand-redo/rupija/2600973634.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "ruski": {
   "prompt": "Cute 3D clay style icon of a colorful onion-domed cathedral and a matryoshka doll, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -18277,6 +18963,13 @@
   "file": "cand/sklad/1876999358.webp",
   "round": 5
  },
+ "skloniti": {
+  "prompt": "Cute 3D clay style icon of a friendly kid full figure hiding under a big umbrella from heavy rain, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a friendly kid full figure hiding under a big umbrella from heavy rain",
+  "file": "cand-redo/skloniti/918159268.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "sklop": {
   "prompt": "Cute 3D clay style icon of several wooden and metal parts being assembled into a small robot, a friendly kid holding a screwdriver, arrows pointing inward, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "several wooden and metal parts being assembled into a small robot, a friendly kid holding a screwdriver, arrows pointing inward",
@@ -18313,6 +19006,13 @@
   "file": "cand/skulptura/2665157483.webp",
   "round": 5
  },
+ "skup": {
+  "prompt": "Cute 3D clay style icon of a shiny diamond ring in a velvet box with a big price tag with many zeros, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a shiny diamond ring in a velvet box with a big price tag with many zeros",
+  "file": "cand-redo/skup/3989467654.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "skupljati": {
   "prompt": "Cute 3D clay style icon of a friendly kid taking coins out of a piggy bank to spend, coins in hand, wearing a t-shirt and shorts, full figure, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a friendly kid taking coins out of a piggy bank to spend, coins in hand, wearing a t-shirt and shorts, full figure",
@@ -18323,6 +19023,13 @@
   "subject": "a friendly big hall with a crowd of kids sitting in rows and one speaking at a podium",
   "file": "cand/skupština/2208152977.webp",
   "round": 5
+ },
+ "slabost": {
+  "prompt": "Cute 3D clay style icon of a thin tired kid full figure unable to lift a light dumbbell, arms trembling, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a thin tired kid full figure unable to lift a light dumbbell, arms trembling",
+  "file": "cand-redo/slabost/3935206236.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "sladak": {
   "prompt": "Cute 3D clay style icon of a pink lollipop and a cupcake with sugar sparkles, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -18490,6 +19197,13 @@
   "subject": "a friendly person on a podium holding a megaphone with a bold star-shaped speech bubble and a waving banner",
   "file": "cand/slogan/1596723603.webp",
   "round": 5
+ },
+ "slom": {
+  "prompt": "Cute 3D clay style icon of a wooden chair with a broken leg collapsed on the floor, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a wooden chair with a broken leg collapsed on the floor",
+  "file": "cand-redo/slom/529742782.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "slon": {
   "prompt": "Cute 3D clay style icon of a grey elephant with a trunk, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -18857,6 +19571,13 @@
   "file": "cand/sponzor/3713426389.webp",
   "round": 5
  },
+ "spor": {
+  "prompt": "Cute 3D clay style icon of two friendly kids full figure arguing face to face, pointing at each other, angry speech bubbles, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "two friendly kids full figure arguing face to face, pointing at each other, angry speech bubbles",
+  "file": "cand-redo/spor/1057649648.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "spora": {
   "prompt": "Cute 3D clay style icon of a mushroom with a cloud of tiny dots floating from its cap and a magnified round spore, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a mushroom with a cloud of tiny dots floating from its cap and a magnified round spore",
@@ -18898,6 +19619,13 @@
   "file": "cand/spot/2003790090.webp",
   "round": 5
  },
+ "sprat": {
+  "prompt": "Cute 3D clay style icon of a cross-section of a three-storey house showing each floor with rooms, the middle floor lit up yellow, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a cross-section of a three-storey house showing each floor with rooms, the middle floor lit up yellow",
+  "file": "cand-redo/sprat/2741490286.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "spreman": {
   "prompt": "Cute 3D clay style icon of a runner in a starting crouch, ready to sprint, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a runner in a starting crouch, ready to sprint",
@@ -18927,6 +19655,13 @@
   "file": "cand/sprovođenje/30195066.webp",
   "round": 5
  },
+ "spustiti": {
+  "prompt": "Cute 3D clay style icon of a friendly kid full figure lowering a heavy box down to the floor with bent knees, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a friendly kid full figure lowering a heavy box down to the floor with bent knees",
+  "file": "cand-redo/spustiti/2440348146.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "sramota": {
   "prompt": "Cute 3D clay style icon of a friendly kid in full figure with red blushing cheeks, hiding the face behind both hands, with small sweat drops, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a friendly kid in full figure with red blushing cheeks, hiding the face behind both hands, with small sweat drops",
@@ -18938,6 +19673,20 @@
   "subject": "a friendly kid in full figure with a grumpy face stepping on a pile of brown mud, with a censored speech bubble filled with symbols",
   "file": "cand/sranje/3162089168.webp",
   "round": 5
+ },
+ "srbija": {
+  "prompt": "Cute 3D clay style icon of a map silhouette of Serbia in red with a small red, blue and white flag pinned on it, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a map silhouette of Serbia in red with a small red, blue and white flag pinned on it",
+  "file": "cand-redo/srbija/1107754822.webp",
+  "round": 5,
+  "checked": "claude"
+ },
+ "srbin": {
+  "prompt": "Cute 3D clay style icon of a friendly man full figure in traditional Serbian folk costume with a sajkaca cap, embroidered vest and opanci shoes, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a friendly man full figure in traditional Serbian folk costume with a sajkaca cap, embroidered vest and opanci shoes",
+  "file": "cand-redo/srbin/715477688.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "srce": {
   "prompt": "Cute 3D clay style icon of a red heart shape, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -19213,6 +19962,13 @@
   "file": "cand/stepenice/2616482435.webp",
   "round": 5
  },
+ "stepenik": {
+  "prompt": "Cute 3D clay style icon of a single wooden stair step, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a single wooden stair step",
+  "file": "cand-redo/stepenik/1881645351.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "stepenište": {
   "prompt": "Cute 3D clay style icon of a wooden stepladder with red rungs, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a wooden stepladder with red rungs",
@@ -19285,6 +20041,20 @@
   "subject": "a bare human foot seen from the side with five toes, and a big yellow arrow pointing at the sole",
   "file": "cand/stopalo/3568384279.webp",
   "round": 5
+ },
+ "stotina": {
+  "prompt": "Cute 3D clay style icon of a big clay number 100, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a big clay number 100",
+  "file": "cand-redo/stotina/3380028884.webp",
+  "round": 5,
+  "checked": "claude"
+ },
+ "strah": {
+  "prompt": "Cute 3D clay style icon of a terrified friendly kid full figure with hair standing on end, wide eyes, shaking, hands to the face, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a terrified friendly kid full figure with hair standing on end, wide eyes, shaking, hands to the face",
+  "file": "cand-redo/strah/3719340307.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "strana": {
   "prompt": "Cute 3D clay style icon of an open book with a bright arrow pointing at the corner of the right-hand page, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -20258,6 +21028,13 @@
   "file": "cand/terasa/820528100.webp",
   "round": 5
  },
+ "teren": {
+  "prompt": "Cute 3D clay style icon of a plot of land with brown soil, a small hill and grass, a wooden fence around it, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid warm orange background, no text",
+  "subject": "a plot of land with brown soil, a small hill and grass, a wooden fence around it",
+  "file": "cand-redo/teren/3136382815.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "teritorija": {
   "prompt": "Cute 3D clay style icon of a map region outlined with a red dashed border and a flag, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a map region outlined with a red dashed border and a flag",
@@ -20693,6 +21470,13 @@
   "file": "cand/trans/3402741254.webp",
   "round": 5
  },
+ "transformacija": {
+  "prompt": "Cute 3D clay style icon of a caterpillar, a cocoon and a butterfly in a row, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a caterpillar, a cocoon and a butterfly in a row",
+  "file": "cand-redo/transformacija/2731411787.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "transformisati": {
   "prompt": "Cute 3D clay style icon of a friendly caterpillar turning into a butterfly through a swirl of colorful sparkles, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a friendly caterpillar turning into a butterfly through a swirl of colorful sparkles",
@@ -20840,6 +21624,13 @@
   "file": "cand/trosed/3566317403.webp",
   "round": 5
  },
+ "trostruk": {
+  "prompt": "Cute 3D clay style icon of a triple scoop ice cream cone with three scoops stacked, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a triple scoop ice cream cone with three scoops stacked",
+  "file": "cand-redo/trostruk/3339926477.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "trotoar": {
   "prompt": "Cute 3D clay style icon of a city sidewalk with a few friendly pedestrians walking, next to a road with a curb, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a city sidewalk with a few friendly pedestrians walking, next to a road with a curb",
@@ -20962,6 +21753,13 @@
   "subject": "a sad friendly kid with a single tear under a small grey rain cloud",
   "file": "cand/tuga/1114579611.webp",
   "round": 5
+ },
+ "tuna": {
+  "prompt": "Cute 3D clay style icon of a thick raw tuna steak with deep dark red meat on a wooden cutting board, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a thick raw tuna steak with deep dark red meat on a wooden cutting board",
+  "file": "cand-redo/tuna/2437090326.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "tunel": {
   "prompt": "Cute 3D clay style icon of a road tunnel entrance in a mountain, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -21092,6 +21890,41 @@
   "file": "cand/ubedljiv/1858202137.webp",
   "round": 5
  },
+ "ubica": {
+  "prompt": "Cute 3D clay style icon of a sinister cartoon villain in a black hat and black coat holding a knife, full figure, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a sinister cartoon villain in a black hat and black coat holding a knife, full figure",
+  "file": "cand-redo/ubica/1396628066.webp",
+  "round": 5,
+  "checked": "claude"
+ },
+ "ubijati": {
+  "prompt": "Cute 3D clay style icon of a fly swatter smashing a fly on a table, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a fly swatter smashing a fly on a table",
+  "file": "cand-redo/ubijati/120391476.webp",
+  "round": 5,
+  "checked": "claude"
+ },
+ "ubistvo": {
+  "prompt": "Cute 3D clay style icon of a crime scene chalk outline of a person on the floor with yellow police tape, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a crime scene chalk outline of a person on the floor with yellow police tape",
+  "file": "cand-redo/ubistvo/3902120691.webp",
+  "round": 5,
+  "checked": "claude"
+ },
+ "ubiti": {
+  "prompt": "Cute 3D clay style icon of a cartoon wooden axe with red blood drops on its steel blade, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a cartoon wooden axe with red blood drops on its steel blade",
+  "file": "cand-redo/ubiti/250671662.webp",
+  "round": 5,
+  "checked": "claude"
+ },
+ "ubojstvo": {
+  "prompt": "Cute 3D clay style icon of a crime scene chalk outline of a person on the floor with yellow police tape, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a crime scene chalk outline of a person on the floor with yellow police tape",
+  "file": "cand-redo/ubojstvo/2884984791.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "ubrus": {
   "prompt": "Cute 3D clay style icon of a roll of white paper kitchen towel on a holder with one sheet torn off, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a roll of white paper kitchen towel on a holder with one sheet torn off",
@@ -21191,6 +22024,13 @@
   "file": "cand/ugao/1468812281.webp",
   "round": 5
  },
+ "uglavnom": {
+  "prompt": "Cute 3D clay style icon of a bowl of many red cherries with just one green grape among them, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a bowl of many red cherries with just one green grape among them",
+  "file": "cand-redo/uglavnom/1205444507.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "ugled": {
   "prompt": "Cute 3D clay style icon of a friendly knight with a shining golden crown and a ribbon with a star, a crowd of small admirers, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a friendly knight with a shining golden crown and a ribbon with a star, a crowd of small admirers",
@@ -21285,6 +22125,13 @@
   "subject": "a friendly kid in full figure pressing a big red power button on a lamp, the lamp glowing brightly with rays of light",
   "file": "cand/uključivati/552201141.webp",
   "round": 5
+ },
+ "ukloniti": {
+  "prompt": "Cute 3D clay style icon of a friendly kid full figure picking up litter from a lawn into a trash bag, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a friendly kid full figure picking up litter from a lawn into a trash bag",
+  "file": "cand-redo/ukloniti/4149278993.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "ukočiti": {
   "prompt": "Cute 3D clay style icon of a friendly kid frozen stiff like a statue, with ice crystals and icicles, arms stuck out, shivering in the snow, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -21409,6 +22256,27 @@
   "file": "cand/umetnost/3828378263.webp",
   "round": 5
  },
+ "umešanost": {
+  "prompt": "Cute 3D clay style icon of a hand caught in a cookie jar, crumbs around it, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a hand caught in a cookie jar, crumbs around it",
+  "file": "cand-redo/umešanost/3763709419.webp",
+  "round": 5,
+  "checked": "claude"
+ },
+ "umirati": {
+  "prompt": "Cute 3D clay style icon of a very old sick man lying in bed under a blanket with eyes closed, a candle by the bed, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a very old sick man lying in bed under a blanket with eyes closed, a candle by the bed",
+  "file": "cand-redo/umirati/1641883024.webp",
+  "round": 5,
+  "checked": "claude"
+ },
+ "umirući": {
+  "prompt": "Cute 3D clay style icon of a frail old man lying weakly in a bed, eyes half closed, family members holding his hand, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a frail old man lying weakly in a bed, eyes half closed, family members holding his hand",
+  "file": "cand-redo/umirući/100879287.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "umivaonik": {
   "prompt": "Cute 3D clay style icon of a white ceramic bathroom washbasin with a chrome faucet, a mirror and a toothbrush cup, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a white ceramic bathroom washbasin with a chrome faucet, a mirror and a toothbrush cup",
@@ -21432,6 +22300,20 @@
   "subject": "a tired friendly kid in full figure with droopy eyes yawning, resting the head on a desk, with small floating z letters",
   "file": "cand/umoran/263039317.webp",
   "round": 5
+ },
+ "umorstvo": {
+  "prompt": "Cute 3D clay style icon of a crime scene chalk outline of a person on the floor with yellow police tape, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a crime scene chalk outline of a person on the floor with yellow police tape",
+  "file": "cand-redo/umorstvo/991560405.webp",
+  "round": 5,
+  "checked": "claude"
+ },
+ "umreti": {
+  "prompt": "Cute 3D clay style icon of a cartoon face lying on its side with two black X crosses for eyes and the tongue out, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a cartoon face lying on its side with two black X crosses for eyes and the tongue out",
+  "file": "cand-redo/umreti/3270802596.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "umuknuti": {
   "prompt": "Cute 3D clay style icon of a finger pressed to lips in a quiet gesture, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -21461,6 +22343,13 @@
   "subject": "a friendly kid knocking down a tower of blocks with a ball and a cloud of dust and bits",
   "file": "cand/uništavanje/558352245.webp",
   "round": 5
+ },
+ "uništenje": {
+  "prompt": "Cute 3D clay style icon of a sandcastle being flattened by a big wave, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a sandcastle being flattened by a big wave",
+  "file": "cand-redo/uništenje/1716125999.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "uništiti": {
   "prompt": "Cute 3D clay style icon of a clay vase smashed into many pieces on the floor, with a hammer beside the fragments and dust puffs, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -21495,6 +22384,13 @@
   "subject": "a friendly kid in full figure shrugging with palms up while a speech bubble contains a small arrow turning aside and a small asterisk",
   "file": "cand/uostalom/3291189050.webp",
   "round": 5
+ },
+ "upaliti": {
+  "prompt": "Cute 3D clay style icon of a hand pressing a light switch on a wall and a ceiling lamp turning on bright, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a hand pressing a light switch on a wall and a ceiling lamp turning on bright",
+  "file": "cand-redo/upaliti/3236671743.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "upisati": {
   "prompt": "Cute 3D clay style icon of a friendly kid writing their name on a form on a clipboard, wearing a t-shirt and shorts, full figure, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -21778,6 +22674,13 @@
   "file": "cand/uviđati/784576626.webp",
   "round": 5
  },
+ "uvo": {
+  "prompt": "Cute 3D clay style icon of a big cartoon human ear close up, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a big cartoon human ear close up",
+  "file": "cand-redo/uvo/3915962877.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "uvoz": {
   "prompt": "Cute 3D clay style icon of a cargo ship full of containers arriving at a port crane with an arrow pointing inward to the coast, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a cargo ship full of containers arriving at a port crane with an arrow pointing inward to the coast",
@@ -21940,6 +22843,20 @@
   "file": "cand/vagati/1337698653.webp",
   "round": 5
  },
+ "vagon": {
+  "prompt": "Cute 3D clay style icon of a red railway passenger wagon on rails, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a red railway passenger wagon on rails",
+  "file": "cand-redo/vagon/2375281876.webp",
+  "round": 5,
+  "checked": "claude"
+ },
+ "vajar": {
+  "prompt": "Cute 3D clay style icon of a friendly sculptor full figure with a hammer and chisel carving a white marble statue, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a friendly sculptor full figure with a hammer and chisel carving a white marble statue",
+  "file": "cand-redo/vajar/1093747211.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "vakuum": {
   "prompt": "Cute 3D clay style icon of a glass jar with a vacuum pump sucking out the air, a feather and an apple floating inside, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a glass jar with a vacuum pump sucking out the air, a feather and an apple floating inside",
@@ -21962,6 +22879,13 @@
   "subject": "a wooden rolling pin on a floured board with a flat circle of dough",
   "file": "cand/valjak/1882508631.webp",
   "round": 5
+ },
+ "valjati": {
+  "prompt": "Cute 3D clay style icon of a friendly kid full figure giving a thumbs up next to a big green checkmark, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a friendly kid full figure giving a thumbs up next to a big green checkmark",
+  "file": "cand-redo/valjati/3076834538.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "valjda": {
   "prompt": "Cute 3D clay style icon of a kid with a thoughtful face and a half-smile under a question mark with a small raised eyebrow, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -22108,6 +23032,13 @@
   "subject": "an old hourglass with a long timeline of ten calendar pages",
   "file": "cand/vek/3922084310.webp",
   "round": 5
+ },
+ "vektor": {
+  "prompt": "Cute 3D clay style icon of a bold red arrow drawn on graph paper from one dot to another dot, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a bold red arrow drawn on graph paper from one dot to another dot",
+  "file": "cand-redo/vektor/3732355050.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "veleposlanik": {
   "prompt": "Cute 3D clay style icon of a friendly man in a formal suit with a sash standing with a folded flag at an embassy gate, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -22318,6 +23249,13 @@
   "file": "cand/večno/2014872957.webp",
   "round": 5
  },
+ "večnost": {
+  "prompt": "Cute 3D clay style icon of a golden infinity symbol glowing in a starry night sky, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a golden infinity symbol glowing in a starry night sky",
+  "file": "cand-redo/večnost/1892160232.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "veš": {
   "prompt": "Cute 3D clay style icon of a pile of clean laundry with socks, shirts and a towel in a basket, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a pile of clean laundry with socks, shirts and a towel in a basket",
@@ -22364,6 +23302,13 @@
   "subject": "a big friendly eye with glasses and a bright arrow pointing at the eye",
   "file": "cand/vid/3813002255.webp",
   "round": 5
+ },
+ "video": {
+  "prompt": "Cute 3D clay style icon of a handheld video camcorder with a lens, a flip-out screen and a red record light, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a handheld video camcorder with a lens, a flip-out screen and a red record light",
+  "file": "cand-redo/video/2680566448.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "vidljiv": {
   "prompt": "Cute 3D clay style icon of a clear glass magnifying lens showing a bright visible apple and a friendly kid pointing at it, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -22601,6 +23546,13 @@
   "file": "cand/vlažan/3307291621.webp",
   "round": 5
  },
+ "vlažnost": {
+  "prompt": "Cute 3D clay style icon of a window pane covered in condensation water droplets with a small round hygrometer, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a window pane covered in condensation water droplets with a small round hygrometer",
+  "file": "cand-redo/vlažnost/868647032.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "vod": {
   "prompt": "Cute 3D clay style icon of a row of five friendly toy soldiers in matching helmets marching in formation, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a row of five friendly toy soldiers in matching helmets marching in formation",
@@ -22757,6 +23709,13 @@
   "file": "cand/vratiti/4072464152.webp",
   "round": 5
  },
+ "vraćati": {
+  "prompt": "Cute 3D clay style icon of a friendly kid full figure handing a borrowed book back to another kid, a curved return arrow above, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a friendly kid full figure handing a borrowed book back to another kid, a curved return arrow above",
+  "file": "cand-redo/vraćati/2491667926.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "vredan": {
   "prompt": "Cute 3D clay style icon of a golden diamond on a velvet cushion, glittering, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a golden diamond on a velvet cushion, glittering",
@@ -22867,6 +23826,13 @@
   "subject": "a steaming hot cup of tea",
   "file": "cand/vruć/441148189.webp",
   "round": 5
+ },
+ "vruće": {
+  "prompt": "Cute 3D clay style icon of a friendly kid full figure sweating under a blazing hot sun, fanning the face, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a friendly kid full figure sweating under a blazing hot sun, fanning the face",
+  "file": "cand-redo/vruće/3996015636.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "vrućina": {
   "prompt": "Cute 3D clay style icon of a blazing sun over a dry sunbaked field, with wavy heat haze lines and a thermometer with a very high red column, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -22996,6 +23962,13 @@
   "subject": "a friendly toy elephant seen from behind, a bright arrow pointing to its tail",
   "file": "cand/zadnji/1151921865.webp",
   "round": 5
+ },
+ "zadnjica": {
+  "prompt": "Cute 3D clay style icon of a friendly kid full figure seen from behind sitting on a bench, a red heart patch on the seat of the jeans, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a friendly kid full figure seen from behind sitting on a bench, a red heart patch on the seat of the jeans",
+  "file": "cand-redo/zadnjica/3572284053.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "zadovoljstvo": {
   "prompt": "Cute 3D clay style icon of a smiling kid with closed eyes enjoying a big ice cream cone in the sun, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -23261,6 +24234,13 @@
   "file": "cand/zastrašivanje/1662693375.webp",
   "round": 5
  },
+ "zatim": {
+  "prompt": "Cute 3D clay style icon of a row of three cartoon panels: a seed in soil, then a sprout, then a flower, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a row of three cartoon panels: a seed in soil, then a sprout, then a flower",
+  "file": "cand-redo/zatim/3543498876.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "zato": {
   "prompt": "Cute 3D clay style icon of a small cube pushing a big arrow toward a light bulb, a bold arrow linking cause to result, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a small cube pushing a big arrow toward a light bulb, a bold arrow linking cause to result",
@@ -23362,6 +24342,13 @@
   "file": "cand/završiti/645263857.webp",
   "round": 5
  },
+ "začepiti": {
+  "prompt": "Cute 3D clay style icon of a cork stopper pushed into the neck of a glass bottle, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a cork stopper pushed into the neck of a glass bottle",
+  "file": "cand-redo/začepiti/1702914097.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "začin": {
   "prompt": "Cute 3D clay style icon of a rack of colorful small jars with spices, a wooden spoon and pepper corns and a chili, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a rack of colorful small jars with spices, a wooden spoon and pepper corns and a chili",
@@ -23426,6 +24413,13 @@
   "file": "cand/zemlja/1864705131.webp",
   "round": 5
  },
+ "zemljotres": {
+  "prompt": "Cute 3D clay style icon of a small house shaking with a big crack running through the ground beneath it, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a small house shaking with a big crack running through the ground beneath it",
+  "file": "cand-redo/zemljotres/3136919816.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "zet": {
   "prompt": "Cute 3D clay style icon of a smiling young man in a suit with a bouquet of flowers, full figure, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a smiling young man in a suit with a bouquet of flowers, full figure",
@@ -23436,6 +24430,13 @@
   "subject": "a friendly kid in full figure playfully poking a friend in the ribs with a cheeky grin, and the friend laughing with a speech bubble full of stars",
   "file": "cand/zezati/3636669635.webp",
   "round": 5
+ },
+ "zglob": {
+  "prompt": "Cute 3D clay style icon of a friendly hand close up with the wrist bent, the wrist joint wrapped in a bandage, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a friendly hand close up with the wrist bent, the wrist joint wrapped in a bandage",
+  "file": "cand-redo/zglob/3891085762.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "zgodan": {
   "prompt": "Cute 3D clay style icon of a handsome smiling man in full figure in a stylish jacket, with sparkles around him and a confident pose, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -23557,6 +24558,13 @@
   "prompt": "Cute 3D clay style icon of a friendly cartoon zombie in torn clothes, full figure, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid warm orange background, no text",
   "subject": "a friendly cartoon zombie in torn clothes, full figure",
   "file": "zombi_00001_.png"
+ },
+ "zrak": {
+  "prompt": "Cute 3D clay style icon of a single bright beam of sunlight shining down through a gap in the clouds, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a single bright beam of sunlight shining down through a gap in the clouds",
+  "file": "cand-redo/zrak/2649082981.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "zraka": {
   "prompt": "Cute 3D clay style icon of a single bright golden ray of sunlight shining down diagonally from behind a small cloud, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -23731,6 +24739,13 @@
   "file": "cand/čakra/588270655.webp",
   "round": 5
  },
+ "čar": {
+  "prompt": "Cute 3D clay style icon of a charming smiling girl full figure with sparkles and little hearts floating around her, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a charming smiling girl full figure with sparkles and little hearts floating around her",
+  "file": "cand-redo/čar/947687597.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "čarapa": {
   "prompt": "Cute 3D clay style icon of a single striped knitted sock, red and white stripes, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a single striped knitted sock, red and white stripes",
@@ -23746,6 +24761,13 @@
   "prompt": "Cute 3D clay style icon of a friendly wizard with a long beard, starry blue robe and pointed hat holding a wand, full figure, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a friendly wizard with a long beard, starry blue robe and pointed hat holding a wand, full figure",
   "file": "čarobnjak_00001_.png"
+ },
+ "čaršav": {
+  "prompt": "Cute 3D clay style icon of a white bed sheet hanging on a clothesline, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a white bed sheet hanging on a clothesline",
+  "file": "cand-redo/čaršav/2596486731.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "čas": {
   "prompt": "Cute 3D clay style icon of a friendly teacher at a blackboard with a pointer and a clock, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -23961,6 +24983,13 @@
   "subject": "a friendly kid sitting and reading an open book held in both hands, eyes looking at the pages",
   "file": "čitati_00001_.png"
  },
+ "čitav": {
+  "prompt": "Cute 3D clay style icon of a whole uncut round pizza, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a whole uncut round pizza",
+  "file": "cand-redo/čitav/856663283.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "čiviluk": {
   "prompt": "Cute 3D clay style icon of a wall coat rack with hooks holding jackets, a scarf and a hat, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a wall coat rack with hooks holding jackets, a scarf and a hat",
@@ -24118,6 +25147,13 @@
   "prompt": "Cute 3D clay style icon of a fresh ginger root with knobby branches, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a fresh ginger root with knobby branches",
   "file": "đumbir_00001_.png"
+ },
+ "šablon": {
+  "prompt": "Cute 3D clay style icon of a plastic stencil sheet with cut-out shapes of a star, a heart and a circle, and a paint brush, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a plastic stencil sheet with cut-out shapes of a star, a heart and a circle, and a paint brush",
+  "file": "cand-redo/šablon/423446997.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "šah": {
   "prompt": "Cute 3D clay style icon of a chess board with a king piece cornered by a knight and a bright arrow showing the attack, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -24704,6 +25740,13 @@
   "file": "cand/žargon/283436188.webp",
   "round": 5
  },
+ "žarište": {
+  "prompt": "Cute 3D clay style icon of a magnifying glass focusing a beam of sunlight to a single burning bright point on a dry leaf, smoke rising, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a magnifying glass focusing a beam of sunlight to a single burning bright point on a dry leaf, smoke rising",
+  "file": "cand-redo/žarište/3657869243.webp",
+  "round": 5,
+  "checked": "claude"
+ },
  "žarko": {
   "prompt": "Cute 3D clay style icon of a bright blazing sun with glowing red hot rays over a friendly kid wiping sweat in a desert, with heat waves, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
   "subject": "a bright blazing sun with glowing red hot rays over a friendly kid wiping sweat in a desert, with heat waves",
@@ -24953,6 +25996,13 @@
   "subject": "a rubber hand stamp pressing a round blue stamp mark on a paper sheet",
   "file": "cand/žig/1703174922.webp",
   "round": 5
+ },
+ "žila": {
+  "prompt": "Cute 3D clay style icon of an arm close up with blue veins visible on the inner forearm, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "an arm close up with blue veins visible on the inner forearm",
+  "file": "cand-redo/žila/566223867.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "žilav": {
   "prompt": "Cute 3D clay style icon of a friendly strong runner full figure with a determined face running up a hill with sweat drops, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
@@ -25233,6 +26283,13 @@
   "subject": "a friendly torso silhouette with a green gallbladder shape highlighted by a bright yellow arrow",
   "file": "cand/žuč/4163389816.webp",
   "round": 5
+ },
+ "žvaka": {
+  "prompt": "Cute 3D clay style icon of a friendly kid face blowing a big pink bubble gum bubble, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
+  "subject": "a friendly kid face blowing a big pink bubble gum bubble",
+  "file": "cand-redo/žvaka/787968049.webp",
+  "round": 5,
+  "checked": "claude"
  },
  "žvakati": {
   "prompt": "Cute 3D clay style icon of a friendly kid chewing a big sandwich, wearing a t-shirt and shorts, full figure, soft rounded shapes, smooth matte plasticine, gentle studio lighting, centered, isolated on a plain solid dark teal background, no text",
